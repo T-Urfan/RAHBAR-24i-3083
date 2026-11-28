@@ -11,7 +11,9 @@ from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib.utils import ImageReader
 from reportlab.platypus import (
+    Image,
     PageBreak,
     Paragraph,
     SimpleDocTemplate,
@@ -37,6 +39,7 @@ def main() -> int:
     parser.add_argument("--reviewed-evidence", type=Path)
     parser.add_argument("--student-name", default="")
     parser.add_argument("--roll-number", default="")
+    parser.add_argument("--screenshots-dir", type=Path)
     args = parser.parse_args()
 
     def evidence(filename: str) -> dict:
@@ -358,7 +361,9 @@ def main() -> int:
           "Ingestion and evaluation Jobs wrote reports to PVCs. A ConfigMap edit changed "
           "the recall gate check without rebuilding. An intentionally old release was "
           "rolled back, and the next trace identified the restored collection. Resource "
-          "metrics were collected. Human evidence and terminal screenshots remain pending.")
+          "metrics were collected. A Calico probe confirmed evaluator-labelled traffic "
+          "reached the API while an untrusted pod timed out. The latest terminal "
+          "screenshots are in the appendix.")
     else:
         p("Docker Desktop's Linux engine pipe was unavailable. Kubernetes had no active context "
           "or reachable API. Therefore image builds, pod health, NetworkPolicy enforcement, "
@@ -554,6 +559,33 @@ def main() -> int:
               "Its generation, faithfulness and live Kubernetes results remain pending.")
         p("Raw row-by-row coverage, grouped gaps and trace windows are in "
           "eval/results/a03-final-analysis-20261128-041441.")
+
+    if args.screenshots_dir:
+        screenshots = (
+            ("a03-cluster-live.png", "Live cluster workloads and persistent volumes",
+             ("The restarted Minikube node was ready; the API had 3/3 replicas, the "
+              "candidate 1/1, and all listed PVCs were bound.")),
+            ("a03-evaluation-gate.png", "Corrected-set evaluation and gate",
+             ("Four real-model runs shared the corrected golden hash. The evaluator Job "
+              "exited failed because the new answers lack manual faithfulness labels.")),
+            ("a03-rollout-trace.png", "Rollout history and saved rollback trace",
+             ("The live Deployment retained rollout history. The saved rollback response "
+              "answered seven business days and identified its trace ID.")),
+            ("a03-network-policy.png", "NetworkPolicy allow and deny probe",
+             ("An evaluator-labelled pod received HTTP 200 from the API readiness "
+              "endpoint. An untrusted pod timed out under the default-deny policy.")),
+        )
+        for filename, title, caption in screenshots:
+            path = args.screenshots_dir / filename
+            if not path.is_file():
+                raise FileNotFoundError(path)
+            page("TERMINAL SCREENSHOT", title)
+            width, height = ImageReader(str(path)).getSize()
+            scale = min(500 / width, 400 / height)
+            story.append(Image(str(path), width=width * scale,
+                               height=height * scale))
+            story.append(Spacer(1, 12))
+            p(caption)
 
     def footer(canvas, doc) -> None:
         width, _ = A4

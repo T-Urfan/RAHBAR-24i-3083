@@ -273,7 +273,7 @@ Parts A through E. The [Kubernetes runbook](k8s/README.md) covers Part F.
 An isolated Minikube run completed ingestion and two real-model evaluation repeats
 for each baseline and candidate on both batches. It also captured persistent
 traces, a ConfigMap gate check, and rollout undo. The [cluster evidence](eval/results/a03-cluster-evaluation-20261128-192957/)
-and [named nine-page report](output/pdf/RAHBAR-A03-Taha-Urfan-24I-3083.pdf)
+and [named thirteen-page report with terminal screenshots](output/pdf/RAHBAR-A03-Taha-Urfan-24I-3083.pdf)
 record the results. The corrected golden set includes eight student-supplied
 questions and eight reviewed synthetic questions. Four fresh cluster runs use
 the same golden hash. The gate remains closed because those new model answers
