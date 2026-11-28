@@ -32,18 +32,18 @@ check the entire Batch A corpus for the requested topic. Complete each row with 
 decision of **Accept** or **Revise**, and write a short note explaining what you verified
 or what needs changing. Leave the synthetic author classification intact.
 
-Reviewer name or identifier ____________________    Date ____________________
+Reviewer **Taha Urfan**    Date **2026-11-28**
 
 | Golden ID | Current question | Expected label to verify | Source | Decision | Human review note |
 |---|---|---|---|---|---|
-| `a3-transit` | Where does the evening shuttle depart? | Gate C, near the south car park | `transit.md`, Evening Shuttle, page 1 | ____ | ____ |
-| `a3-fieldwork` | Who signs the fieldwork risk form? | A supervisor | `fieldwork.md`, Fieldwork Safety, page 1 | ____ | ____ |
-| `a3-practice` | How late can someone arrive for a music practice reservation? | The reservation is released after ten minutes of lateness | `practice.md`, Music Practice Rooms, page 1 | ____ | ____ |
-| `a3-poster` | When are poster displays taken down? | Friday | `poster.md`, Poster Display, page 1 | ____ | ____ |
-| `a3-hard-1` | If I print double-sided, what weekly sheet limit still applies? | Twenty sheets. The policy does not specify any duplex rule. | `printing.md`, Print Credit, page 1 | ____ | ____ |
-| `a3-hard-2` | After being away for over a fortnight, could my parked bicycle already be removed? | Staff may remove abandoned cycles after fourteen days. Check whether the question sufficiently conveys the abandonment condition. | `parking.md`, Bicycle Parking, page 1 | ____ | ____ |
-| `a3-hard-3` | The driver asks for identification. Which place do I go to catch that ride? | Evening shuttle from Gate C. Check whether the clue identifies the subject clearly enough. | `transit.md`, Evening Shuttle, page 1 | ____ | ____ |
-| `a3-uncovered-1` | How do I apply for a diplomatic passport? | Abstain. There is no supporting source label. | Batch A corpus | ____ | ____ |
+| `a3-transit` | Where does the evening shuttle depart? | Gate C, near the south car park | `transit.md`, Evening Shuttle, page 1 | Accept | The transit policy confirms that the evening shuttle is located at Gate C near the south car park. |
+| `a3-fieldwork` | Who signs the fieldwork risk form? | A supervisor | `fieldwork.md`, Fieldwork Safety, page 1 | Accept | The fieldwork policy explicitly requires a supervisor to sign the risk form. |
+| `a3-practice` | How late can someone arrive for a music practice reservation? | The reservation is released after ten minutes of lateness | `practice.md`, Music Practice Rooms, page 1 | Accept | The practice policy confirms that reservations are released after ten minutes of lateness. |
+| `a3-poster` | When are poster displays taken down? | Friday | `poster.md`, Poster Display, page 1 | Accept | The poster policy specifies Friday. Accept for Batch A only. |
+| `a3-hard-1` | What weekly sheet limit is stated, and does the policy explain how double-sided printing counts? | Twenty sheets; the double-sided counting rule is unspecified. | `printing.md`, Print Credit, page 1 | Revise | The policy specifies twenty sheets per week but does not explain how double-sided printing is counted. |
+| `a3-hard-2` | After how long may staff remove an abandoned bicycle? | After fourteen days. | `parking.md`, Bicycle Parking, page 1 | Revise | The policy concerns abandoned bicycles, not every bicycle left for fourteen days. |
+| `a3-hard-3` | The driver asks for identification. Which place do I go to catch that ride? | Evening shuttle from Gate C. Check whether the clue identifies the subject clearly enough. | `transit.md`, Evening Shuttle, page 1 | Accept | The transit policy associates the driver's ID check with the evening shuttle from Gate C. |
+| `a3-uncovered-1` | How do I apply for a diplomatic passport? | Abstain. There is no supporting source label. | Batch A corpus | Accept | The Batch A corpus does not contain a diplomatic passport application procedure, so abstention is appropriate. |
 
 This worksheet reviews questions and their ground-truth labels. Model answer
 faithfulness is reviewed separately against actual outputs and retrieved context.

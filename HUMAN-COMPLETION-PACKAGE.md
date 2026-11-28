@@ -52,18 +52,18 @@ expected answer or source. For the unanswerable item, verify against the whole
 Batch A corpus. The poster entry is part of Batch A only. The Batch B policy
 withdrawal does not invalidate its Batch A label.
 
-Reviewer ____  Date ____
+Reviewer **Taha Urfan**  Date **2026-11-28**
 
 | Golden ID | Question | Expected answer or behavior | Source | Decision | Reason or correction |
 |---|---|---|---|---|---|
-| a3-transit | Where does the evening shuttle depart? | Gate C, near the south car park | [Evening Shuttle, page 1](eval/a03-data/batch-a/transit.md) | ____ | ____ |
-| a3-fieldwork | Who signs the fieldwork risk form? | A supervisor | [Fieldwork Safety, page 1](eval/a03-data/batch-a/fieldwork.md) | ____ | ____ |
-| a3-practice | How late can someone arrive for a music practice reservation? | The reservation is released after ten minutes of lateness | [Music Practice Rooms, page 1](eval/a03-data/batch-a/practice.md) | ____ | ____ |
-| a3-poster | When are poster displays taken down? | Friday | [Poster Display, page 1](eval/a03-data/batch-a/poster.md) | ____ | ____ |
-| a3-hard-1 | If I print double-sided, what weekly sheet limit still applies? | Twenty sheets. The policy does not specify any duplex rule. | [Print Credit, page 1](eval/a03-data/batch-a/printing.md) | ____ | ____ |
-| a3-hard-2 | After being away for over a fortnight, could my parked bicycle already be removed? | Staff may remove abandoned cycles after fourteen days. Check whether the question sufficiently conveys the abandonment condition. | [Bicycle Parking, page 1](eval/a03-data/batch-a/parking.md) | ____ | ____ |
-| a3-hard-3 | The driver asks for identification. Which place do I go to catch that ride? | Evening shuttle from Gate C. Check whether the clue identifies the subject clearly enough. | [Evening Shuttle, page 1](eval/a03-data/batch-a/transit.md) | ____ | ____ |
-| a3-uncovered-1 | How do I apply for a diplomatic passport? | Abstain. There is no supporting source label. | [Batch A manifest](eval/a03-data/batch-a.json) | ____ | ____ |
+| a3-transit | Where does the evening shuttle depart? | Gate C, near the south car park | [Evening Shuttle, page 1](eval/a03-data/batch-a/transit.md) | Accept | The transit policy confirms that the evening shuttle is located at Gate C near the south car park. |
+| a3-fieldwork | Who signs the fieldwork risk form? | A supervisor | [Fieldwork Safety, page 1](eval/a03-data/batch-a/fieldwork.md) | Accept | The fieldwork policy explicitly requires a supervisor to sign the risk form. |
+| a3-practice | How late can someone arrive for a music practice reservation? | The reservation is released after ten minutes of lateness | [Music Practice Rooms, page 1](eval/a03-data/batch-a/practice.md) | Accept | The practice policy confirms that reservations are released after ten minutes of lateness. |
+| a3-poster | When are poster displays taken down? | Friday | [Poster Display, page 1](eval/a03-data/batch-a/poster.md) | Accept | The poster policy specifies Friday. Accept for Batch A only. |
+| a3-hard-1 | What weekly sheet limit is stated, and does the policy explain how double-sided printing counts? | Twenty sheets; the double-sided counting rule is unspecified. | [Print Credit, page 1](eval/a03-data/batch-a/printing.md) | Revise | The policy specifies twenty sheets per week but does not explain how double-sided printing is counted. |
+| a3-hard-2 | After how long may staff remove an abandoned bicycle? | After fourteen days. | [Bicycle Parking, page 1](eval/a03-data/batch-a/parking.md) | Revise | The policy concerns abandoned bicycles, not every bicycle left for fourteen days. |
+| a3-hard-3 | The driver asks for identification. Which place do I go to catch that ride? | Evening shuttle from Gate C. Check whether the clue identifies the subject clearly enough. | [Evening Shuttle, page 1](eval/a03-data/batch-a/transit.md) | Accept | The transit policy associates the driver's ID check with the evening shuttle from Gate C. |
+| a3-uncovered-1 | How do I apply for a diplomatic passport? | Abstain. There is no supporting source label. | [Batch A manifest](eval/a03-data/batch-a.json) | Accept | The Batch A corpus does not contain a diplomatic passport application procedure, so abstention is appropriate. |
 
 TSV columns — `id, decision, review_note, correction, reviewer, date`.
 Genuinely reviewed records retain `author_type: synthetic` and get
@@ -80,7 +80,7 @@ retrieved context for each report being labeled and give a Supported or
 Unsupported decision and a short rationale. Useful context and trace IDs are in
 [the existing answer worksheet](docs/A03-ANSWER-REVIEW.md).
 
-Reviewer ____  Date ____
+Reviewer **Taha Urfan**  Date **2026-11-28**
 
 | Golden ID | Recorded answer | Cited policy | Trace ID | Decision | Rationale |
 |---|---|---|---|---|---|
@@ -131,7 +131,7 @@ candidate run. Batch A decisions do not transfer to Batch B or the candidate.
 Raw report path ____  
 Trace directory ____  
 Repeat, seed, model and pinned collection ____  
-Reviewer ____  Date ____
+Reviewer **Taha Urfan**  Date **2026-11-28**
 
 | Row | Golden ID and trace ID | Exact answer | Citations and supporting passage with version | Supported or Unsupported | Human rationale |
 |---|---|---|---|---|---|

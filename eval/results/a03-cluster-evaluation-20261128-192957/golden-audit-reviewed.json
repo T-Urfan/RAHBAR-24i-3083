@@ -1,0 +1,13 @@
+{
+  "questions": 33,
+  "with_doc_page_ground_truth": 20,
+  "hard": 5,
+  "unanswerable": 13,
+  "authorship": {
+    "synthetic": 25,
+    "human": 8
+  },
+  "human_written": 8,
+  "synthetic_human_reviewed": 8,
+  "passed": true
+}

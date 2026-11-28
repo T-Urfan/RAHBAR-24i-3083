@@ -1,0 +1,154 @@
+{
+  "timestamp": "2026-11-28T17:19:52.105615+00:00",
+  "passed": false,
+  "checks": [
+    {
+      "metric": "embedding.gap",
+      "passed": true,
+      "baseline": 0.372538673466934,
+      "candidate": 0.3725693046199975,
+      "limits": {
+        "min": 0.1,
+        "max_drop": 0.02
+      },
+      "failed": []
+    },
+    {
+      "metric": "embedding.max_repeat_delta",
+      "passed": true,
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "limits": {
+        "max": 0.0001
+      },
+      "failed": []
+    },
+    {
+      "metric": "embedding.p95_seconds",
+      "passed": true,
+      "baseline": 0.19641160004539415,
+      "candidate": 0.04274015800001507,
+      "limits": {
+        "max": 30.0
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.abstention_correctness",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.8,
+        "max_drop": 0.1
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.citation_validity",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.95,
+        "max_drop": 0.02
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.faithfulness",
+      "passed": false,
+      "error": "missing or nonnumeric metric"
+    },
+    {
+      "metric": "generation.latency_p95_seconds",
+      "passed": true,
+      "baseline": 23.637455299962312,
+      "candidate": 1.2923156439999275,
+      "limits": {
+        "max": 120.0
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.MRR",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.6,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.nDCG@5",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.65,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.recall@3",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.65,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.recall@5",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.75,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "robustness.recall@5_drop",
+      "passed": true,
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "limits": {
+        "max": 0.15
+      },
+      "failed": []
+    }
+  ],
+  "errors": [
+    "baseline and candidate evidence are missing or incomparable",
+    "both reports must contain complete Ollama runs and faithfulness review",
+    "both datasets must meet the golden authorship and review requirements"
+  ],
+  "candidate_configuration": {
+    "top_k": 6
+  },
+  "collection": "ragops-candidate-v20261128t142621359012-24012c",
+  "baseline_collection": "a03-windows-v20261127t214005706380-a83a80",
+  "baseline_configuration": {
+    "top_k": 5
+  },
+  "index_fingerprint": "f012a1aa200c44824f0a13c9fab52c612a91ea3bf5c15d807a1636a70581c247",
+  "models": {
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "shared_settings": {
+    "floor": 0.6,
+    "min_confidence": "medium",
+    "temperature": 0.1,
+    "context_limit": 4096,
+    "token_limit": 512,
+    "cache_enabled": false
+  }
+}

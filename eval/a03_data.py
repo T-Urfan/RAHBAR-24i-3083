@@ -78,8 +78,8 @@ UNANSWERABLE = [
     "What is the approved vaccination schedule for sheep?",
 ]
 HARD = [
-    ("If I print double-sided, what weekly sheet limit still applies?", "printing"),
-    ("After being away for over a fortnight, could my parked bicycle already be removed?",
+    ("What weekly sheet limit is stated, and does the policy explain how double-sided printing counts?", "printing"),
+    ("After how long may staff remove an abandoned bicycle?",
      "parking"),
     ("The driver asks for identification. Which place do I go to catch that ride?", "transit"),
     ("Who must approve my paperwork before I take a survey team off campus?", "fieldwork"),
