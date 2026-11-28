@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-11-28T17:20:43.523474+00:00",
+  "status": "BLOCKED",
+  "mode": "ollama",
+  "seed": 3083,
+  "configuration": {
+    "top_k": 5
+  },
+  "golden_audit": {
+    "questions": 33,
+    "with_doc_page_ground_truth": 20,
+    "hard": 5,
+    "unanswerable": 13,
+    "authorship": {
+      "synthetic": 25,
+      "human": 8
+    },
+    "human_written": 8,
+    "synthetic_human_reviewed": 8,
+    "passed": true
+  },
+  "golden_sha256": "625ab72c5b98a82d1248b38bd208f7e70d8e608207c44c85791114bc2dc12b84",
+  "pairs_sha256": "8061da81ed16b6a0e5758eb1cbc92a0da28d5ae94bd0b4a41b4eeed361678d37",
+  "models": {
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it"
+}

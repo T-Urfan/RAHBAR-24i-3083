@@ -1,0 +1,7 @@
+﻿NAME               READY   STATUS    RESTARTS   AGE   IP              NODE       NOMINATED NODE   READINESS GATES
+pod/ragops-files   1/1     Running   0          3s    10.244.120.75   minikube   <none>           <none>
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/ragops-lake      Bound    pvc-c504918d-0688-4e0a-9aa3-33065ac1f9c7   2Gi        RWO            standard       <unset>                 4s    Filesystem
+persistentvolumeclaim/ragops-results   Bound    pvc-5ac66f41-2cb4-4b9d-b2d8-f3225714ddf9   1Gi        RWO            standard       <unset>                 4s    Filesystem
+persistentvolumeclaim/ragops-traces    Bound    pvc-188b1c5a-cca8-4de0-8179-5d04e0ac0721   1Gi        RWO            standard       <unset>                 4s    Filesystem

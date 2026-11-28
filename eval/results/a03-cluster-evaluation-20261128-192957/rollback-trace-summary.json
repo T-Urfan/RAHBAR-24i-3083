@@ -1,0 +1,9 @@
+{
+  "trace_id": "e11ac287a20e4216b35ba79f4c792ef2",
+  "collection": "ragops-live-v20261128t142544372639-76b67a",
+  "index_version": "20261128t142544372639-76b67a",
+  "index_fingerprint": "f4cdd01cf3deb7d11eae15029b3f4a983937766c9fd45811372f22efee5049f7",
+  "embed_model": "nomic-embed-text",
+  "embed_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "generation_model": "llama3.2:3b"
+}

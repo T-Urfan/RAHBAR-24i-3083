@@ -11,7 +11,14 @@ from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
-from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import (
+    PageBreak,
+    Paragraph,
+    SimpleDocTemplate,
+    Spacer,
+    Table,
+    TableStyle,
+)
 
 NAVY = colors.HexColor("#142842")
 TEAL = colors.HexColor("#176450")
@@ -26,6 +33,10 @@ def main() -> int:
     parser.add_argument("--model-evidence", type=Path)
     parser.add_argument("--ingestion-evidence", type=Path)
     parser.add_argument("--analysis-evidence", type=Path)
+    parser.add_argument("--cluster-evidence", type=Path)
+    parser.add_argument("--reviewed-evidence", type=Path)
+    parser.add_argument("--student-name", default="")
+    parser.add_argument("--roll-number", default="")
     args = parser.parse_args()
 
     def evidence(filename: str) -> dict:
@@ -87,31 +98,41 @@ def main() -> int:
 
     p("CS4032  /  SOFTWARE CONSTRUCTION AND DEVELOPMENT  /  28 NOV 2026 PKT", "Eyebrow")
     p("RAHBAR Assignment 03", "Title")
-    p("Windows verification report", "Heading1")
+    p("Kubernetes verification draft" if args.cluster_evidence else
+      "Windows verification report", "Heading1")
     if args.analysis_evidence:
         p("Pages 2 through 6 preserve the historical local diagnostic. See pages 7 and 8 "
           "for current model evidence, coverage analysis and remaining blockers.")
-    p('Names and roll numbers remain pending before submission.')
-    p("This checkpoint exercises the A03 layer on the existing RAHBAR pipeline and records "
-      "what ran on Windows. Native Chroma persisted the audit collections. Lexical vectors "
-      "and synthetic documents made local data and retrieval checks reproducible. "
-      "The canonical Ollama and Kubernetes requirements remain pending.")
+    if args.student_name and args.roll_number:
+        p(f"Student: {args.student_name}  |  Roll number: {args.roll_number}")
+    else:
+        p('Student name and roll number remain pending before submission.')
+    if args.cluster_evidence:
+        p("This draft combines the historical Windows diagnostic on pages 2 through 6 "
+          "with current Kubernetes and real-model evidence on pages 7 and 8. The live "
+          "API, persistent storage, ingestion and evaluation Jobs, traces and rollback "
+          "were exercised in the isolated cluster namespace.")
+    else:
+        p("This checkpoint exercises the A03 layer on the existing RAHBAR pipeline and records "
+          "what ran on Windows. Native Chroma persisted the audit collections. Lexical vectors "
+          "and synthetic documents made local data and retrieval checks reproducible. "
+          "The canonical Ollama and Kubernetes requirements remain pending.")
     status_rows = [
         ["A  Document verification and update", "PARTIAL",
-         f"{sum(a['active_counts'].values())} initial chunks. "
+         (f"{sum(a['active_counts'].values())} initial chunks. "
          f"{sum(rerun['embedded_chunks'].values())} repeat chunk embeddings. Archive restore passed. "
-         "Ollama semantic duplicate check pending."],
+         "Ollama semantic duplicate check pending.")],
         ["B  Offline evaluation", "BLOCKED",
-         f"{audit['questions']} labeled synthetic questions available. Ollama inventory is empty. "
-         "Human-authored items and human review are pending."],
+         (f"{audit['questions']} labeled synthetic questions available. Ollama inventory is empty. "
+         "Human-authored items and human review are pending.")],
         ["C  Candidate release", "PARTIAL",
-         f"Shadow cloned in native Chroma. Incomplete-run gate returned {gate['passed']}. "
-         "Model-qualified gate and rollout remain pending."],
+         (f"Shadow cloned in native Chroma. Incomplete-run gate returned {gate['passed']}. "
+         "Model-qualified gate and rollout remain pending.")],
         ["D  Trace and guardrail", "PASS locally",
          "Exact submitted prompt captured. The fixture instruction was excluded."],
         ["E  Drift and coverage", "PARTIAL",
-         f"Lexical coverage {coverage['before']['coverage_rate']:.0%} to "
-         f"{coverage['after']['coverage_rate']:.0%}. Model drift comparison pending."],
+         (f"Lexical coverage {coverage['before']['coverage_rate']:.0%} to "
+         f"{coverage['after']['coverage_rate']:.0%}. Model drift comparison pending.")],
         ["F  Kubernetes", "BLOCKED", "Manifests passed static validation. Live cluster evidence pending."],
         ["G  Submission", "PARTIAL", "Cluster screenshot appendix and confirmed contribution details pending."],
     ]
@@ -130,10 +151,39 @@ def main() -> int:
             ["F  Kubernetes", "BLOCKED", "Static manifests validated. Live proof pending."],
             ["G  Submission", "PARTIAL", "Human details and cluster screenshot appendix pending."],
         ]
+    if args.cluster_evidence:
+        status_rows = [
+            ["A  Document verification and update", "PASS",
+             ("Kubernetes Jobs verified 12 initial chunks, zero on unchanged rerun, "
+             "five quarantines and deletion. Archive restore passed locally.")],
+            ["B  Offline evaluation", "PARTIAL",
+             ("Eight real-model cluster runs completed across both batches. "
+             "Student authorship and manual faithfulness remain pending.")],
+            ["C  Candidate release", "PARTIAL",
+             ("Top-k 6 qualified on measured metrics, but the release gate rejected "
+             "missing human evidence. Bad rollout and undo were exercised.")],
+            ["D  Trace and guardrail", "PASS locally",
+             ("Cluster trace, prompt reconstruction, injection exclusion and "
+             "time-window summary captured.")],
+            ["E  Drift and coverage", "PARTIAL",
+             ("40-query coverage and Batch B generation measured. Six added "
+             "questions remain synthetic until reviewed.")],
+            ["F  Kubernetes", "PARTIAL",
+             ("Deployments, StatefulSet, PVCs, Jobs, ConfigMap check, metrics "
+             "and rollout undo verified. Passing release gate is pending.")],
+            ["G  Submission", "PARTIAL",
+             ("Member details, contribution facts, human reviews and "
+             "terminal screenshot appendix pending.")],
+        ]
     table(["Requirement", "Status", "Observed result or acceptance gap"], status_rows,
           [154, 92, 257])
-    p('Raw evidence is in ' "eval/results/a03-windows-verified/, eval/results/a03-validation/ "
-      "and traces/a03-windows-verified/. The A02 evidence directory was retained separately.")
+    if args.cluster_evidence:
+        p("Current raw evidence is in eval/results/a03-cluster-deploy-20261128-192151/ "
+          "and eval/results/a03-cluster-evaluation-20261128-192957/. Earlier local "
+          "diagnostics remain under eval/results/a03-windows-verified/.")
+    else:
+        p('Raw evidence is in ' "eval/results/a03-windows-verified/, eval/results/a03-validation/ "
+          "and traces/a03-windows-verified/. The A02 evidence directory was retained separately.")
 
     page("PART A", "Data verification and updates")
     failures = [row for row in b["documents"] if row["status"] == "QUARANTINED"]
@@ -150,17 +200,23 @@ def main() -> int:
       "A read-only upload is separate from the working copy moved to quarantine.")
     table(["Run", "Published state"], [
         ["Batch A", f"{sum(a['active_counts'].values())} chunks from {len(a['documents'])} documents."],
-        ["Identical rerun", f"{sum(rerun['embedded_chunks'].values())} chunks re-embedded. "
-                            "The same collection remained active."],
-        ["Batch B", f"{sum(b['active_counts'].values())} chunks. The equipment version was replaced, "
-                    f"and poster had {b['active_counts']['poster']} active chunks."],
-        ["Restore", f"Archived equipment bytes republished with a later version. "
-                    f"{restored['embedded_chunks']['equipment']} equipment chunk was encoded."],
+        ["Identical rerun", (f"{sum(rerun['embedded_chunks'].values())} chunks re-embedded. "
+                            "The same collection remained active.")],
+        ["Batch B", (f"{sum(b['active_counts'].values())} chunks. The equipment version was replaced, "
+                    f"and poster had {b['active_counts']['poster']} active chunks.")],
+        ["Restore", (f"Archived equipment bytes republished with a later version. "
+                    f"{restored['embedded_chunks']['equipment']} equipment chunk was encoded.")],
     ], [162, 341])
-    p("Duplicate checks accounted for three quarantines. The planted instruction passed document "
-      "verification because its bytes, metadata and policy text were structurally valid. "
-      "The retrieval-time instruction guard caught it. Real Ollama similarity, unrelated-document "
-      "false positive rates and near-copy threshold calibration are still open.")
+    if args.cluster_evidence:
+        p("Duplicate checks accounted for three quarantines. The planted instruction "
+          "passed verification because its bytes and metadata were structurally valid. "
+          "The cluster retrieval guard excluded it from the prompt. Nomic similarity "
+          "was exercised on both batches.")
+    else:
+        p("Duplicate checks accounted for three quarantines. The planted instruction passed document "
+          "verification because its bytes, metadata and policy text were structurally valid. "
+          "The retrieval-time instruction guard caught it. Real Ollama similarity, unrelated-document "
+          "false positive rates and near-copy threshold calibration are still open.")
     p("Previous collections retain the snapshot they served. Live retrieval uses the active "
       "version and its superseded filter. Deleting the archive would remove the exact prior "
       "bytes and prevent reproduction or restoration of the original policy.")
@@ -179,14 +235,25 @@ def main() -> int:
       "answerable questions. Batch B adds several policy documents and changes the equipment "
       "version. Recall@5 dropped across batches. The shadow tests an isolated top-k change on "
       "the same document and vector fingerprint.")
-    p("The Ollama suite measures cosine gap and repeat variance on 15 paraphrase and 15 unrelated "
-      "pairs, seeded clean and typo retrieval, and model faithfulness, citation validity, "
-      "abstention and latency. Both Windows invocations stopped before scoring because neither "
-      "model was installed. There is no model-backed module-to-end-to-end comparison.")
-    p('The release is on hold. The gate rejected the incomplete reports. Its initial '
-      "rules constrain recall and ranking drops to five percentage points, require 85% "
-      "faithfulness and cap p95 at 120 seconds. Those are policy targets. A genuine pass and a "
-      "degraded candidate comparison require completed model runs and human review.")
+    if args.cluster_evidence:
+        p("The later Kubernetes Jobs measured all three levels with real Nomic and Llama "
+          "models. Their results are on page 7. The embedding cosine gap was 0.373, "
+          "and repeated embeddings had zero difference.")
+    else:
+        p("The Ollama suite measures cosine gap and repeat variance on 15 paraphrase and 15 unrelated "
+          "pairs, seeded clean and typo retrieval, and model faithfulness, citation validity, "
+          "abstention and latency. Both Windows invocations stopped before scoring because neither "
+          "model was installed. There is no model-backed module-to-end-to-end comparison.")
+    if args.cluster_evidence:
+        p("The release gate rejected the complete model runs because human faithfulness "
+          "and student question evidence are pending. Its policy requires at least 85% "
+          "faithfulness and caps p95 at 120 seconds. The top-k 6 candidate passed all "
+          "available measured checks, with no retrieval gain over top-k 5.")
+    else:
+        p('The release is on hold. The gate rejected the incomplete reports. Its initial '
+          "rules constrain recall and ranking drops to five percentage points, require 85% "
+          "faithfulness and cap p95 at 120 seconds. Those are policy targets. A genuine pass and a "
+          "degraded candidate comparison require completed model runs and human review.")
     p("Faithfulness is the least certain planned metric. Reviewers can disagree about partially "
       "grounded answers and the sample is small. Labels are bound to the answer hash and citations. "
       "The synthetic golden questions still need group authorship and human review evidence.")
@@ -215,13 +282,19 @@ def main() -> int:
         ["12 previously uncovered"] + [f"{coverage[stage]['by_group']['uncovered']:.1%}"
                                        for stage in ("before", "after")],
     ], [233, 135, 135])
-    p("Term-frequency cosine at 0.40 measures lexical overlap. The update adds one labeled "
-      "question in each of six uncovered topics and removes the deleted poster question. "
-      "Novel-topic coverage rose while in-domain coverage fell by one query. The separate "
-      "model-backed Batch B drift and Part B root-cause demonstrations are pending.")
+    if args.cluster_evidence:
+        p("Term-frequency cosine at 0.40 measures lexical overlap. Six synthetic questions "
+          "raise coverage across initially uncovered topics. The later Batch B model run "
+          "measured 100% recall on its version-aware questions. The original golden set "
+          "fell to 95% recall because its withdrawn poster answer was no longer retrievable.")
+    else:
+        p("Term-frequency cosine at 0.40 measures lexical overlap. The update adds one labeled "
+          "question in each of six uncovered topics and removes the deleted poster question. "
+          "Novel-topic coverage rose while in-domain coverage fell by one query. The separate "
+          "model-backed Batch B drift and Part B root-cause demonstrations are pending.")
 
     page("RAGOPS FIGURE 3  /  TABLE 2", "Lifecycle and quality mapping")
-    table(["Stage", "Implementation", "Remaining evidence"], [
+    lifecycle_rows = [
         ["Ingest and verify", "indexer/pipeline/ragops.py stages and verifies the manifest.",
          "Live ingestion Job and semantic model check."],
         ["Update data lake", "RAGOps PVC layout for archive and quarantine; raw file hashes.",
@@ -234,14 +307,40 @@ def main() -> int:
          "Live Deployment and rollback trace."],
         ["Check coverage", "eval/a03.py lexical nearest-question coverage and topic gaps.",
          "Batch B model-level drift measurements."],
-    ], [99, 206, 198])
-    table(["Quality", "Measure or policy", "Evidence"], [
+    ]
+    if args.cluster_evidence:
+        lifecycle_rows = [
+            ["Ingest and verify", "indexer/pipeline/ragops.py in the ingestion Job.",
+             "Cluster verification report and quarantine."],
+            ["Update data lake", "Archive and quarantine on the lake PVC.",
+             "PVC read from a second pod; restore verified locally."],
+            ["Update retrieval source", "Versioned Chroma collections and shadow Job.",
+             "Batch A and B publications; controlled undo."],
+            ["Offline test", "eval/a03.py in the evaluator Job.",
+             "Eight model runs; human faithfulness pending."],
+            ["Live test", "JSONL traces, metrics and deliberate bad rollout.",
+             "Trace after undo and prompt reconstruction."],
+            ["Check coverage", "40 queries and six added synthetic labels.",
+             "Batch B suite and original-set drift measured."],
+        ]
+    table(["Stage", "Implementation", "Evidence or remaining work"], lifecycle_rows,
+          [99, 206, 198])
+    quality_rows = [
         ["Adaptability", "0 chunk embeddings on an unchanged rerun", "02-unchanged.json"],
         ["Monitorability", "Coverage at least 85% and stage p95", "coverage-closure.json; 06-trace-window.json"],
         ["Observability", "Flag the planted context injection", "trace-lookup.json"],
         ["Traceability", "Resolve a trace ID to exact prompt messages", "trace-lookup.json"],
         ["Reliability", "Zero unavailable replicas during rollout", "Schema only; live check pending"],
-    ], [118, 200, 185])
+    ]
+    if args.cluster_evidence:
+        quality_rows = [
+            ["Adaptability", "0 embeddings on unchanged rerun", "ingestion-unchanged.txt"],
+            ["Monitorability", "Coverage 85%; stage p95", "trace-window.json"],
+            ["Observability", "Flag planted instruction", "injection-prompt-reconstruction.json"],
+            ["Traceability", "Restore exact prompt by trace ID", "traces-final/"],
+            ["Reliability", "Rolling update and undo", "rollback-status.txt"],
+        ]
+    table(["Quality", "Measure or policy", "Evidence"], quality_rows, [118, 200, 185])
     p("Xu et al., RAGOps: Operating and Managing Retrieval Augmented Generation "
       "Pipelines, arXiv:2506.03401. Assignment 03 PDF governs the submission requirements.")
 
@@ -254,23 +353,113 @@ def main() -> int:
       "the ingestion schedule may advance. The design pins both evaluated deployments to "
       "immutable, independently named collections with a matching fingerprint. Promotion "
       "checks both reviewed repeats and the current policy before it updates the live Deployment.")
-    p("Docker Desktop's Linux engine pipe was unavailable. Kubernetes had no active context "
-      "or reachable API. Therefore image builds, pod health, NetworkPolicy enforcement, "
-      "PVC survival, gate ConfigMap A/B comparison, resource measurements and rollout/undo "
-      "have no live evidence. Resource requests and limits are initial budgets.")
+    if args.cluster_evidence:
+        p("The isolated Minikube namespace ran the API, candidate, Chroma, Redis and UI. "
+          "Ingestion and evaluation Jobs wrote reports to PVCs. A ConfigMap edit changed "
+          "the recall gate check without rebuilding. An intentionally old release was "
+          "rolled back, and the next trace identified the restored collection. Resource "
+          "metrics were collected. Human evidence and terminal screenshots remain pending.")
+    else:
+        p("Docker Desktop's Linux engine pipe was unavailable. Kubernetes had no active context "
+          "or reachable API. Therefore image builds, pod health, NetworkPolicy enforcement, "
+          "PVC survival, gate ConfigMap A/B comparison, resource measurements and rollout/undo "
+          "have no live evidence. Resource requests and limits are initial budgets.")
     p("Contribution record", "Heading2")
-    p("The approved two-account workflow is documented in the project history. Names, roll "
-      "numbers and actual individual contributions require student confirmation. "
-      "No repository commits or GitHub actions were made during this checkpoint.")
+    p("The approved two-account workflow is documented in the project history. "
+      "Individual contribution details for both students still require confirmation. "
+      "The human review records are attributed to Taha Urfan.")
     p("AI use", "Heading2")
-    p("Codex assisted with implementation, synthetic fixtures, local test execution and report "
-      "preparation. The report uses measured Windows artifacts. Human authorship, answer "
-      "review and live cluster evidence remain pending.")
+    if args.cluster_evidence:
+        p("Codex assisted with implementation, synthetic fixtures, cluster test execution "
+          "and report preparation. Eight questions supplied by the student and eight "
+          "human baseline-answer reviews are recorded. New candidate answers still "
+          "require separate manual faithfulness review.")
+    else:
+        p("Codex assisted with implementation, synthetic fixtures, local test execution and report "
+          "preparation. The report uses measured Windows artifacts. Human authorship, answer "
+          "review and live cluster evidence remain pending.")
     p("Screenshot appendix", "Heading2")
-    p("Pending the required cluster run. The operator recipes in k8s/README.md identify the "
-      "ingestion, evaluation, gate, traces, rollout, rollback and monitoring captures.")
+    if args.cluster_evidence:
+        p("The required uncropped terminal screenshots are pending. Saved commands, Job "
+          "logs and JSON reports are under eval/results/a03-cluster-evaluation-20261128-192957.")
+    else:
+        p("Pending the required cluster run. The operator recipes in k8s/README.md identify the "
+          "ingestion, evaluation, gate, traces, rollout, rollback and monitoring captures.")
 
-    if args.model_evidence:
+    if args.cluster_evidence:
+        cluster = args.cluster_evidence
+        first, second = [json.loads((cluster / "model-job" /
+                                     f"baseline-{i}.json").read_text(encoding="utf-8"))
+                         for i in (1, 2)]
+        candidate = json.loads((cluster / "model-job" / "candidate-1.json").read_text(
+            encoding="utf-8"))
+        batch_b = json.loads((cluster / "batch-b-job" / "baseline-1.json").read_text(
+            encoding="utf-8"))
+        gate = json.loads((cluster / "model-job" / "gate.json").read_text(encoding="utf-8"))
+        strict = json.loads((cluster / "strict-job" / "gate.json").read_text(encoding="utf-8"))
+        page("CURRENT CLUSTER EVIDENCE", "Kubernetes evaluation and release")
+        p("The live Kubernetes evaluation Job ran two baseline and two top-k 6 candidate "
+          "repeats with real Nomic embeddings and Llama 3.2 generation. A second Job ran "
+          "the same four repeats against the Batch B index and version-aware questions.")
+        table(["Observed metric", "Baseline 1", "Baseline 2", "Candidate 1"], [
+            ["Recall@5"] + [f"{r['retrieval']['recall@5']:.0%}"
+                              for r in (first, second, candidate)],
+            ["Citation validity"] + [f"{r['generation']['citation_validity']:.0%}"
+                                     for r in (first, second, candidate)],
+            ["Correct abstentions"] + [f"{r['generation']['abstention_correctness']:.0%}"
+                                       for r in (first, second, candidate)],
+            ["P95 API latency"] + [f"{r['generation']['latency_p95_seconds']:.2f} s"
+                                     for r in (first, second, candidate)],
+            ["Human faithfulness", "Pending", "Pending", "Pending"],
+        ], [160, 110, 110, 109])
+        p(f"Batch B recall@5, citation validity and abstention correctness were "
+          f"{batch_b['retrieval']['recall@5']:.0%}, "
+          f"{batch_b['generation']['citation_validity']:.0%} and "
+          f"{batch_b['generation']['abstention_correctness']:.0%}. "
+          "The original golden set falls to 95% retrieval recall on the Batch B index "
+          "because the poster policy was withdrawn.")
+        p("Every measured threshold passed for the earlier top-k 6 candidate, but the release "
+          "gate rejected that historical run because its dataset and manual review evidence "
+          "were incomplete. No passing release decision is claimed. "
+          f"The gate returned {gate['passed']} on the normal policy. A ConfigMap edit "
+          "raised the recall@5 minimum to 1.01, and the matching check failed without "
+          f"an image rebuild. The strict gate also returned {strict['passed']}.")
+        p("A controlled bad rollout served the old equipment policy, answering five "
+          "business days. Kubernetes rollout undo restored the Batch B collection. "
+          "The next answer was seven business days. Trace "
+          "e11ac287a20e4216b35ba79f4c792ef2 records the restored collection and "
+          "Nomic embedding digest. The planted instruction in injection.md was retrieved "
+          "and excluded from the prompt. Raw Jobs, traces and rollout outputs are in "
+          "eval/results/a03-cluster-evaluation-20261128-192957.")
+        if args.reviewed_evidence:
+            current = [json.loads((args.reviewed_evidence / f"{name}.json").read_text(
+                encoding="utf-8")) for name in
+                ("baseline-1", "baseline-2", "candidate-1", "candidate-2")]
+            current_gate = json.loads((args.reviewed_evidence / "gate.json").read_text(
+                encoding="utf-8"))
+            page("CORRECTED GOLDEN SET", "Comparable evaluation rerun")
+            p("The corrected golden set contains 33 questions: 25 synthetic and eight "
+              "supplied by the student. All four cluster evaluations used the same "
+              f"golden SHA-256 {current[0]['golden_sha256']}. "
+              "Each dataset audit passed. The eight student questions remain abstention "
+              "cases because their FAST policy sources are absent from this corpus.")
+            table(["Run", "Top k", "Recall@5", "Abstention", "Faithfulness"], [
+                [name, str(report["configuration"]["top_k"]),
+                 f"{report['retrieval']['recall@5']:.0%}",
+                 f"{report['generation']['abstention_correctness']:.1%}",
+                 "Pending manual review"]
+                for name, report in zip(("Baseline 1", "Baseline 2", "Candidate 1",
+                                         "Candidate 2"), current, strict=True)
+            ], [110, 55, 100, 105, 120])
+            p("Both baseline repeats incorrectly answered student abstention question D11 "
+              "from an unrelated bursary passage. Both candidate repeats abstained. "
+              "The previous eight-answer human review applies to an older baseline report "
+              "and was not transferred to these new answers.")
+            p("The corrected-set release gate returned "
+              f"{'PASS' if current_gate['passed'] else 'FAIL'}. "
+              "Its remaining failure is missing manual faithfulness labels for the new "
+              "baseline and candidate reports; all other measured checks passed.")
+    elif args.model_evidence:
         model_root = args.model_evidence
         first, second = [
             json.loads((model_root / "evaluation-dual" / f"k5-repeat-{i}.json").read_text(
@@ -354,9 +543,15 @@ def main() -> int:
           f"query-to-trace matches and {sum(r['verified_prompt_attempts'] for r in checks)} "
           "verified prompt digests and seeds. Per repeat, the trace recorded 24% abstention "
           "and every cache outcome was a skip under the evaluation configuration.")
-        p(f"Post-Batch-B generation was held before launch with "
-          f"{admission['physical_available_bytes'] / 2**30:.2f} GiB of physical RAM available. "
-          "Its generation, faithfulness and live Kubernetes results remain pending.")
+        if args.cluster_evidence:
+            p("The later Kubernetes run completed four real-model evaluations on Batch A "
+              "and four on Batch B. Student-supplied questions and eight original baseline "
+              "human answer reviews are now recorded. The corrected-set rerun above still "
+              "requires its own manual faithfulness review.")
+        else:
+            p(f"Post-Batch-B generation was held before launch with "
+              f"{admission['physical_available_bytes'] / 2**30:.2f} GiB of physical RAM available. "
+              "Its generation, faithfulness and live Kubernetes results remain pending.")
         p("Raw row-by-row coverage, grouped gaps and trace windows are in "
           "eval/results/a03-final-analysis-20261128-041441.")
 
@@ -366,7 +561,8 @@ def main() -> int:
         canvas.line(46, 48, width - 46, 48)
         canvas.setFillColor(MUTED)
         canvas.setFont("Helvetica", 9)
-        canvas.drawString(46, 33, "RAHBAR  /  A03 WINDOWS VERIFICATION")
+        canvas.drawString(46, 33, "RAHBAR  /  A03 VERIFICATION" if args.cluster_evidence
+                          else "RAHBAR  /  A03 WINDOWS VERIFICATION")
         canvas.drawRightString(width - 46, 33, str(doc.page))
 
     args.output.parent.mkdir(parents=True, exist_ok=True)

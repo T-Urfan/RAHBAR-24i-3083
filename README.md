@@ -268,12 +268,16 @@ if the index was built with another model ([ADR 0004](docs/adr/0004-llm-provider
 
 ## Assignment 03 RAGOps
 
-The A03 Windows diagnostics run native Chroma, two ingestion batches, archive recovery,
-synthetic request tracing and dataset coverage. The [A03 verification guide](docs/A03-VERIFICATION.md)
-lists the exact commands and evidence for Parts A through E. The
-[Kubernetes runbook](k8s/README.md) covers Part F, including PVCs, ingestion and
-evaluation Jobs, candidate promotion and rollback. Live model and cluster checks remain
-pending on this Windows workstation.
+The [A03 verification guide](docs/A03-VERIFICATION.md) lists the commands for
+Parts A through E. The [Kubernetes runbook](k8s/README.md) covers Part F.
+An isolated Minikube run completed ingestion and two real-model evaluation repeats
+for each baseline and candidate on both batches. It also captured persistent
+traces, a ConfigMap gate check, and rollout undo. The [cluster evidence](eval/results/a03-cluster-evaluation-20261128-192957/)
+and [named nine-page report](output/pdf/RAHBAR-A03-Taha-Urfan-24I-3083.pdf)
+record the results. The corrected golden set includes eight student-supplied
+questions and eight reviewed synthetic questions. Four fresh cluster runs use
+the same golden hash. The gate remains closed because those new model answers
+still require separate manual faithfulness assessment.
 
 The A02 evaluator continues to use `eval/golden.yaml`. A03 uses
 `eval/golden.jsonl`, the fixtures in `eval/a03-data/` and its own release

@@ -1,0 +1,10 @@
+﻿NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api             3/3     3            3           159m
+deployment.apps/api-candidate   1/1     1            1           159m
+
+NAME                      READY   AGE
+statefulset.apps/chroma   1/1     159m
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/ragops-results   Bound    pvc-5ac66f41-2cb4-4b9d-b2d8-f3225714ddf9   1Gi        RWO            standard       <unset>                 3h10m
+persistentvolumeclaim/ragops-traces    Bound    pvc-188b1c5a-cca8-4de0-8179-5d04e0ac0721   1Gi        RWO            standard       <unset>                 3h10m

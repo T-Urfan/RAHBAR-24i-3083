@@ -1,0 +1,3 @@
+{"timestamp": "2026-11-28T13:24:25.372971+00:00", "phase": "preflight_start", "minimum_physical_available_bytes": 4831838208, "window_seconds": 30, "sample_seconds": 5}
+{"timestamp": "2026-11-28T13:24:25.373478+00:00", "physical_available_bytes": 867450880, "physical_total_bytes": 16312553472, "commit_available_bytes": 2711863296, "system_drive_free_bytes": 16082472960, "model_drive_free_bytes": 37455495168, "phase": "preflight_sample", "elapsed_seconds": 0.0}
+{"timestamp": "2026-11-28T13:24:25.373478+00:00", "phase": "preflight", "outcome": "FAIL", "reason": "available physical RAM 867450880 bytes is below 4831838208 bytes", "elapsed_seconds": 0.0, "physical_available_bytes": 867450880}

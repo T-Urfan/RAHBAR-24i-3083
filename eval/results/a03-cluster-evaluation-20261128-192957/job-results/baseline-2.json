@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-11-28T14:30:35.395236+00:00",
+  "status": "BLOCKED",
+  "mode": "ollama",
+  "seed": 3083,
+  "configuration": {
+    "top_k": 5
+  },
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/data/golden.jsonl'"
+}

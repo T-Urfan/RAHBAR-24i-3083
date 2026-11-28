@@ -1,0 +1,283 @@
+{
+  "mean_by_type": {
+    "paraphrase": 0.786788932021349,
+    "unrelated": 0.4142196274013516
+  },
+  "gap": 0.37256930461999743,
+  "p50_seconds": 0.026994649997504894,
+  "p50_seconds_per_input": 0.013497324998752447,
+  "p95_seconds": 0.06681200000457466,
+  "max_repeat_delta": 0.0,
+  "samples": [
+    {
+      "type": "paraphrase",
+      "left": "How long may a student borrow an equipment kit?",
+      "right": "What is the permitted loan length for equipment kits?",
+      "cosine": 0.7822662944174722,
+      "seconds": 0.0958251999982167,
+      "seconds_per_input": 0.04791259999910835,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "How long may a student borrow an equipment kit?",
+      "right": "How do I apply for a diplomatic passport?",
+      "cosine": 0.31152656298859116,
+      "seconds": 0.06681200000457466,
+      "seconds_per_input": 0.03340600000228733,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "How long can students reserve the media studio?",
+      "right": "What is the limit on a media studio booking?",
+      "cosine": 0.7489546691745924,
+      "seconds": 0.03378869999869494,
+      "seconds_per_input": 0.01689434999934747,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "How long can students reserve the media studio?",
+      "right": "What is the veterinary clinic fee for a rabbit?",
+      "cosine": 0.39319772126838165,
+      "seconds": 0.0313460000033956,
+      "seconds_per_input": 0.0156730000016978,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "What is the deadline for the bursary application?",
+      "right": "When must a student submit a bursary application?",
+      "cosine": 0.8617411705059765,
+      "seconds": 0.054152099997736514,
+      "seconds_per_input": 0.027076049998868257,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "What is the deadline for the bursary application?",
+      "right": "When are earthquake insurance premiums due?",
+      "cosine": 0.4915832907339109,
+      "seconds": 0.05704140000307234,
+      "seconds_per_input": 0.02852070000153617,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "Which day is campus garden orientation?",
+      "right": "On what weekday does the garden hold volunteer orientation?",
+      "cosine": 0.8356435933634643,
+      "seconds": 0.05694140000559855,
+      "seconds_per_input": 0.028470700002799276,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "Which day is campus garden orientation?",
+      "right": "Can ocean kayaks be purchased with a meal voucher?",
+      "cosine": 0.3331404416839057,
+      "seconds": 0.026732300000730902,
+      "seconds_per_input": 0.013366150000365451,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "How many pages of print credit are granted each week?",
+      "right": "What is the weekly printing allowance for students?",
+      "cosine": 0.7438434996226966,
+      "seconds": 0.024787199996353593,
+      "seconds_per_input": 0.012393599998176796,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "How many pages of print credit are granted each week?",
+      "right": "What is the approved vaccination schedule for sheep?",
+      "cosine": 0.4705606927799324,
+      "seconds": 0.022066899997298606,
+      "seconds_per_input": 0.011033449998649303,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "How long can a bicycle remain in the parking shelter before removal?",
+      "right": "After how many days can abandoned bicycles be removed?",
+      "cosine": 0.7919044257602584,
+      "seconds": 0.026039500000479165,
+      "seconds_per_input": 0.013019750000239583,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "How long can a bicycle remain in the parking shelter before removal?",
+      "right": "How do I apply for a diplomatic passport?",
+      "cosine": 0.28654661261839764,
+      "seconds": 0.03356039999925997,
+      "seconds_per_input": 0.016780199999629986,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "When does access to the night laboratory end?",
+      "right": "At what time does the night lab close?",
+      "cosine": 0.8384628825286038,
+      "seconds": 0.03400330000295071,
+      "seconds_per_input": 0.017001650001475355,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "When does access to the night laboratory end?",
+      "right": "What is the veterinary clinic fee for a rabbit?",
+      "cosine": 0.47375551800854326,
+      "seconds": 0.030748799996217713,
+      "seconds_per_input": 0.015374399998108856,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "What is the loan duration for library course reserves?",
+      "right": "How much time can I keep a book from course reserves?",
+      "cosine": 0.7605843632685391,
+      "seconds": 0.024684100004378706,
+      "seconds_per_input": 0.012342050002189353,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "What is the loan duration for library course reserves?",
+      "right": "When are earthquake insurance premiums due?",
+      "cosine": 0.46310748747296687,
+      "seconds": 0.02448279999953229,
+      "seconds_per_input": 0.012241399999766145,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "Where does the evening shuttle depart?",
+      "right": "From which gate can students board the night shuttle?",
+      "cosine": 0.716468192820063,
+      "seconds": 0.026449099997989833,
+      "seconds_per_input": 0.013224549998994917,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "Where does the evening shuttle depart?",
+      "right": "Can ocean kayaks be purchased with a meal voucher?",
+      "cosine": 0.3880915979095444,
+      "seconds": 0.02679649999481626,
+      "seconds_per_input": 0.01339824999740813,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "Who signs the fieldwork risk form?",
+      "right": "Whose signature is needed on a fieldwork risk form?",
+      "cosine": 0.9165975633929104,
+      "seconds": 0.04223490000003949,
+      "seconds_per_input": 0.021117450000019744,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "Who signs the fieldwork risk form?",
+      "right": "What is the approved vaccination schedule for sheep?",
+      "cosine": 0.521327445006234,
+      "seconds": 0.027450300003692973,
+      "seconds_per_input": 0.013725150001846487,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "How late can someone arrive for a music practice reservation?",
+      "right": "When is a missed music practice reservation given away?",
+      "cosine": 0.7929251524114788,
+      "seconds": 0.02430649999587331,
+      "seconds_per_input": 0.012153249997936655,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "How late can someone arrive for a music practice reservation?",
+      "right": "How do I apply for a diplomatic passport?",
+      "cosine": 0.40779564949298747,
+      "seconds": 0.02567819999967469,
+      "seconds_per_input": 0.012839099999837345,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "When are poster displays taken down?",
+      "right": "On which day are the posters removed from display?",
+      "cosine": 0.8645903771299567,
+      "seconds": 0.02719280000019353,
+      "seconds_per_input": 0.013596400000096764,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "When are poster displays taken down?",
+      "right": "What is the veterinary clinic fee for a rabbit?",
+      "cosine": 0.374735689479301,
+      "seconds": 0.025204800003848504,
+      "seconds_per_input": 0.012602400001924252,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "What is the permitted loan length for equipment kits?",
+      "right": "When must borrowed equipment be returned?",
+      "cosine": 0.6662972272081806,
+      "seconds": 0.03275910000229487,
+      "seconds_per_input": 0.016379550001147436,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "What is the permitted loan length for equipment kits?",
+      "right": "When are earthquake insurance premiums due?",
+      "cosine": 0.4487089265949671,
+      "seconds": 0.028654699999606237,
+      "seconds_per_input": 0.014327349999803118,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "What is the limit on a media studio booking?",
+      "right": "What duration is available per media studio reservation?",
+      "cosine": 0.7904994928161212,
+      "seconds": 0.02574790000653593,
+      "seconds_per_input": 0.012873950003267964,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "What is the limit on a media studio booking?",
+      "right": "Can ocean kayaks be purchased with a meal voucher?",
+      "cosine": 0.41223303164496783,
+      "seconds": 0.023252099999808706,
+      "seconds_per_input": 0.011626049999904353,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "paraphrase",
+      "left": "When must a student submit a bursary application?",
+      "right": "When does the scholarship bursary form close?",
+      "cosine": 0.6910550758999215,
+      "seconds": 0.02678590000141412,
+      "seconds_per_input": 0.01339295000070706,
+      "repeat_delta": 0.0
+    },
+    {
+      "type": "unrelated",
+      "left": "When must a student submit a bursary application?",
+      "right": "What is the approved vaccination schedule for sheep?",
+      "cosine": 0.4369837433376424,
+      "seconds": 0.026772299999720417,
+      "seconds_per_input": 0.013386149999860208,
+      "repeat_delta": 0.0
+    }
+  ]
+}

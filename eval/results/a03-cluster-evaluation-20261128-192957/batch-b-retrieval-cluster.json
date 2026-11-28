@@ -1,0 +1,152 @@
+{
+  "collection": "ragops-live-v20261128t142544372639-76b67a",
+  "questions": 20,
+  "metrics": {
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "MRR": 1.0,
+    "nDCG@5": 1.0
+  },
+  "rows": [
+    {
+      "id": "a3-equipment",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-studio",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-bursary",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-garden",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-printing",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-parking",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-lab",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-library",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-transit",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-fieldwork",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-practice",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-alt-equipment",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-alt-studio",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-alt-bursary",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-hard-1",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-hard-2",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-hard-3",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-hard-4",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-hard-5",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    {
+      "id": "a3-injected-context",
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    }
+  ]
+}

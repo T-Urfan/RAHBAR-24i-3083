@@ -1,0 +1,5 @@
+﻿NAME                    STATUS   COMPLETIONS   DURATION   AGE
+job.batch/ragops-eval   Failed   0/1           7s         7s
+
+NAME                    READY   STATUS   RESTARTS   AGE
+pod/ragops-eval-jbmzf   0/1     Error    0          7s

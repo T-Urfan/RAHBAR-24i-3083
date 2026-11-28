@@ -1,0 +1,13 @@
+﻿NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api             3/3     3            3           5m52s
+deployment.apps/api-candidate   1/1     1            1           5m52s
+deployment.apps/redis           1/1     1            1           5m52s
+deployment.apps/ui              1/1     1            1           5m52s
+
+NAME                      READY   AGE
+statefulset.apps/chroma   1/1     5m52s
+
+NAME                   STATUS     COMPLETIONS   DURATION   AGE
+job.batch/ingest-a-1   Failed     0/1           5m43s      5m43s
+job.batch/ingest-b-1   Complete   1/1           11s        2m24s
+job.batch/shadow-a     Complete   1/1           9s         106s

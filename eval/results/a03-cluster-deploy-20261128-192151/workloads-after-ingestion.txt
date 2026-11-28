@@ -1,0 +1,64 @@
+﻿NAME                                 READY   STATUS      RESTARTS        AGE
+pod/api-56b86bf9fc-4vhsp             0/1     Running     2 (4m19s ago)   4m45s
+pod/api-56b86bf9fc-6xzzf             0/1     Running     2 (4m19s ago)   4m45s
+pod/api-56b86bf9fc-tdz2f             0/1     Running     2 (4m21s ago)   4m45s
+pod/api-candidate-7479f97cc5-r7tx4   0/1     Running     2 (4m20s ago)   4m45s
+pod/api-candidate-7f5bf94b59-hcp5j   0/1     Running     0               16s
+pod/api-df9bd656b-cq2jb              0/1     Running     0               78s
+pod/chroma-0                         1/1     Running     0               4m45s
+pod/ingest-a-1-wbxhb                 0/1     Error       0               4m36s
+pod/ingest-b-1-2plwl                 0/1     Completed   0               77s
+pod/ragops-files                     1/1     Running     1 (5m10s ago)   35m
+pod/redis-55c877bcfd-gkcg9           1/1     Running     0               4m45s
+pod/shadow-a-sdmnz                   0/1     Completed   0               39s
+pod/ui-54c6896f48-g5ljm              1/1     Running     0               4m45s
+
+NAME                    TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/api             ClusterIP   10.104.91.231    <none>        8000/TCP   4m46s
+service/api-candidate   ClusterIP   10.110.112.215   <none>        8000/TCP   4m46s
+service/chroma          ClusterIP   10.102.111.189   <none>        8000/TCP   4m46s
+service/redis           ClusterIP   10.110.0.201     <none>        6379/TCP   4m46s
+service/ui              ClusterIP   10.100.81.190    <none>        8080/TCP   4m46s
+
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api             0/3     1            0           4m45s
+deployment.apps/api-candidate   0/1     1            0           4m45s
+deployment.apps/redis           1/1     1            1           4m45s
+deployment.apps/ui              1/1     1            1           4m45s
+
+NAME                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/api-56b86bf9fc             3         3         0       4m45s
+replicaset.apps/api-candidate-7479f97cc5   1         1         0       4m45s
+replicaset.apps/api-candidate-7f5bf94b59   1         1         0       16s
+replicaset.apps/api-df9bd656b              1         1         0       78s
+replicaset.apps/redis-55c877bcfd           1         1         1       4m45s
+replicaset.apps/ui-54c6896f48              1         1         1       4m45s
+
+NAME                      READY   AGE
+statefulset.apps/chroma   1/1     4m45s
+
+NAME                                      REFERENCE        TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/api   Deployment/api   cpu: <unknown>/70%   3         8         3          4m44s
+
+NAME                          SCHEDULE     TIMEZONE   SUSPEND   ACTIVE   LAST SCHEDULE   AGE
+cronjob.batch/ragops-eval     15 5 * * *   <none>     True      0        <none>          4m45s
+cronjob.batch/ragops-ingest   15 3 * * *   <none>     True      0        <none>          4m45s
+
+NAME                   STATUS     COMPLETIONS   DURATION   AGE
+job.batch/ingest-a-1   Failed     0/1           4m36s      4m36s
+job.batch/ingest-b-1   Complete   1/1           11s        77s
+job.batch/shadow-a     Complete   1/1           9s         39s
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/corpus           Bound    pvc-86f58dee-e0b0-4ce3-99ef-2028e1f113fd   1Gi        RWO            standard       <unset>                 4m45s
+persistentvolumeclaim/data-chroma-0    Bound    pvc-7b033fad-2c02-4aa3-9e02-4b5185628f0b   2Gi        RWO            standard       <unset>                 4m45s
+persistentvolumeclaim/ragops-lake      Bound    pvc-c504918d-0688-4e0a-9aa3-33065ac1f9c7   2Gi        RWO            standard       <unset>                 35m
+persistentvolumeclaim/ragops-results   Bound    pvc-5ac66f41-2cb4-4b9d-b2d8-f3225714ddf9   1Gi        RWO            standard       <unset>                 35m
+persistentvolumeclaim/ragops-traces    Bound    pvc-188b1c5a-cca8-4de0-8179-5d04e0ac0721   1Gi        RWO            standard       <unset>                 35m
+persistentvolumeclaim/redis-data       Bound    pvc-2722fb42-2ad6-402a-8f7d-4ae6b1473e05   1Gi        RWO            standard       <unset>                 4m45s
+
+NAME                         DATA   AGE
+configmap/kube-root-ca.crt   1      35m
+configmap/ragops-policy      1      4m46s
+configmap/ragops-release     5      4m46s
+configmap/rahbar-config      21     4m46s

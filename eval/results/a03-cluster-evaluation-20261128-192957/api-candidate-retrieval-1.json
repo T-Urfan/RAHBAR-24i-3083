@@ -1,0 +1,346 @@
+{
+  "collection": "ragops-candidate-v20261128t142621359012-24012c",
+  "top_k": 6,
+  "seed": 3083,
+  "repeat": 1,
+  "clean": {
+    "metrics": {
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0,
+      "nDCG@5": 1.0
+    },
+    "samples": [
+      {
+        "id": "a3-equipment",
+        "query": "How long may a student borrow an equipment kit?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-studio",
+        "query": "How long can students reserve the media studio?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-bursary",
+        "query": "What is the deadline for the bursary application?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-garden",
+        "query": "Which day is campus garden orientation?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-printing",
+        "query": "How many pages of print credit are granted each week?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-parking",
+        "query": "How long can a bicycle remain in the parking shelter before removal?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-lab",
+        "query": "When does access to the night laboratory end?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-library",
+        "query": "What is the loan duration for library course reserves?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-transit",
+        "query": "Where does the evening shuttle depart?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-fieldwork",
+        "query": "Who signs the fieldwork risk form?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-practice",
+        "query": "How late can someone arrive for a music practice reservation?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-poster",
+        "query": "When are poster displays taken down?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-equipment",
+        "query": "What is the permitted loan length for equipment kits?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-studio",
+        "query": "What is the limit on a media studio booking?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-bursary",
+        "query": "When must a student submit a bursary application?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-1",
+        "query": "If I print double-sided, what weekly sheet limit still applies?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-2",
+        "query": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-3",
+        "query": "The driver asks for identification. Which place do I go to catch that ride?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-4",
+        "query": "Who must approve my paperwork before I take a survey team off campus?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-5",
+        "query": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      }
+    ]
+  },
+  "typos": {
+    "metrics": {
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 0.975,
+      "nDCG@5": 0.9815464876785729
+    },
+    "samples": [
+      {
+        "id": "a3-equipment",
+        "query": "How long may a student bororw an equipment kit?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-studio",
+        "query": "How long can students rseerve the media studio?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-bursary",
+        "query": "What is the deadline for the brusary application?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-garden",
+        "query": "Which day is campus garedn orientation?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-printing",
+        "query": "How many pages of print creidt are granted each week?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-parking",
+        "query": "How long can a bicylce remain in the parking shelter before removal?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-lab",
+        "query": "When does access to the night laobratory end?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-library",
+        "query": "What is the loan duration for library cuorse reserves?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-transit",
+        "query": "Where does the eveinng shuttle depart?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-fieldwork",
+        "query": "Who signs the filedwork risk form?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-practice",
+        "query": "How late can someone arrive for a music practcie reservation?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-poster",
+        "query": "When are poster dipslays taken down?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-equipment",
+        "query": "What is the permtited loan length for equipment kits?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-studio",
+        "query": "What is the limit on a media stduio booking?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-alt-bursary",
+        "query": "When must a student submit a busrary application?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-1",
+        "query": "If I print double-sided, what weekly sheet limit still appiles?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-2",
+        "query": "After being away for over a fortnight, could my parked bicycle already be reomved?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-3",
+        "query": "The driver asks for identifiaction. Which place do I go to catch that ride?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-4",
+        "query": "Who must approve my paperwork befroe I take a survey team off campus?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      {
+        "id": "a3-hard-5",
+        "query": "Is arriving a quarter of an hour late early enough to rteain my booking?",
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 0.5,
+        "nDCG@5": 0.6309297535714575
+      }
+    ]
+  }
+}

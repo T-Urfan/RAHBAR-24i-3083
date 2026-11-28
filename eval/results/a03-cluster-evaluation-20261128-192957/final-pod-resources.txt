@@ -1,0 +1,9 @@
+﻿NAME                            CPU(cores)   MEMORY(bytes)   
+api-57b868b654-5xq7v            4m           70Mi            
+api-57b868b654-cfmqw            4m           74Mi            
+api-57b868b654-wl4n2            4m           71Mi            
+api-candidate-747ccdd78-7pk2b   5m           72Mi            
+chroma-0                        3m           47Mi            
+ragops-files                    0m           2Mi             
+redis-55c877bcfd-gkcg9          14m          13Mi            
+ui-54c6896f48-g5ljm             1m           3Mi             
