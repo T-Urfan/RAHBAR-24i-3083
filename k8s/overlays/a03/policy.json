@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "embedding.gap": {"min": 0.10, "max_drop": 0.02},
+    "embedding.p95_seconds": {"max": 30},
+    "embedding.max_repeat_delta": {"max": 0.0001},
+    "retrieval.recall@3": {"min": 0.65, "max_drop": 0.05},
+    "retrieval.recall@5": {"min": 0.75, "max_drop": 0.05},
+    "retrieval.MRR": {"min": 0.60, "max_drop": 0.05},
+    "retrieval.nDCG@5": {"min": 0.65, "max_drop": 0.05},
+    "robustness.recall@5_drop": {"max": 0.15},
+    "generation.citation_validity": {"min": 0.95, "max_drop": 0.02},
+    "generation.abstention_correctness": {"min": 0.80, "max_drop": 0.10},
+    "generation.faithfulness": {"min": 0.85, "max_drop": 0.05},
+    "generation.latency_p95_seconds": {"max": 120}
+  }
+}

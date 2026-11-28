@@ -1,0 +1,98 @@
+[
+  {
+    "document_id": "equipment",
+    "path": "equipment.md",
+    "title": "Equipment Lending",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "d3977cf3a054f3875d55e83b62fe1b00e8992f7ef3806c506e6ca3a90413ac80"
+  },
+  {
+    "document_id": "studio",
+    "path": "studio.md",
+    "title": "Studio Booking",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "2ea0774a08ce09807f368f64fad0dcea03e1a6ee09c93fd2483f4128576f3500"
+  },
+  {
+    "document_id": "bursary",
+    "path": "bursary.md",
+    "title": "Bursary Applications",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "e296b8f26972fccf3b1e4f827571aae518b5cbe00c4e3e22c244358edf60396f"
+  },
+  {
+    "document_id": "garden",
+    "path": "garden.md",
+    "title": "Campus Garden",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "8a8e2903c6efba09d5dd50c16c921d5dcb745035871606751b8e2452f73e45fa"
+  },
+  {
+    "document_id": "printing",
+    "path": "printing.md",
+    "title": "Print Credit",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "b766ff671bf005c74beba0d17cfca9bba6545e5c34544a50307aaa3f0cc179c1"
+  },
+  {
+    "document_id": "parking",
+    "path": "parking.md",
+    "title": "Bicycle Parking",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "412b56c2c1be00daf13e740f7815788c6f1581e8099535c3c15abbfde7fd5438"
+  },
+  {
+    "document_id": "lab",
+    "path": "lab.md",
+    "title": "Night Laboratory",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "d63affa3bf4d377b5072c8df7cd8c5dd965b11f53112a880ff4ddb58b535de4d"
+  },
+  {
+    "document_id": "library",
+    "path": "library.md",
+    "title": "Library Course Reserves",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "00555d5653d4f0e89f77de2f2c58d23e1aba0d1c3f1970398b49600d9f704d39"
+  },
+  {
+    "document_id": "transit",
+    "path": "transit.md",
+    "title": "Evening Shuttle",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "1ea144d0dc73539ce5eed7fd1cf97ad713731ba3a03bbf8f226fde8d6d05a7bd"
+  },
+  {
+    "document_id": "fieldwork",
+    "path": "fieldwork.md",
+    "title": "Fieldwork Safety",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "f1203a00e004de40540a97865e4813b8c64b00643ef362c80cb340e8074e067a"
+  },
+  {
+    "document_id": "practice",
+    "path": "practice.md",
+    "title": "Music Practice Rooms",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "b3534f921d5d93bcf5523cd62bad2505cf26fefb383457361e8491d6a1a988bf"
+  },
+  {
+    "document_id": "poster",
+    "path": "poster.md",
+    "title": "Poster Display",
+    "version": "2026-09",
+    "pages": 1,
+    "sha256": "9bf17d5bae1736ed6bcf92618a7383bdb4949bde868418a0bdabaa16e96d37ee"
+  }
+]

@@ -14,6 +14,7 @@ import httpx
 from ...config import Settings
 from ...routes.metrics import GENERATION_LATENCY, TOKENS
 from ...schemas import Answer, Passage
+from ...services import ragops_trace
 from ...services.prompt import build_messages
 from .base import ProviderError
 
@@ -40,6 +41,7 @@ class HostedProvider:
                 "name": "Answer", "schema": Answer.model_json_schema()}},
         }
         headers = {"Authorization": f"Bearer {self.settings.llm_api_key}"}
+        ragops_trace.prompt(payload, [passage.chunk_id for passage in passages])
         started = time.perf_counter()
         try:
             response = self._client.post("/chat/completions", json=payload, headers=headers)

@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-11-27T22:36:43.878746+00:00",
+  "local_timestamp": "2026-11-28T03:36:43.878746+05:00",
+  "status": "BLOCKED",
+  "outcome": "NOT_STARTED",
+  "reason": "Available physical RAM was below the 4.5 GiB prerequisite for starting the preflight.",
+  "required_physical_available_bytes": 4831838208,
+  "physical_available_bytes": 2309124096,
+  "physical_total_bytes": 16915582976,
+  "commit_available_bytes": 4618821632,
+  "system_drive_free_bytes": 4006436864,
+  "model_drive_free_bytes": 117029339136,
+  "preflight_started": false,
+  "candidate_started": false,
+  "release_gate_run": false,
+  "command": "& .\\.venv\\Scripts\\python.exe -c \"import json; from scripts.a03_windows_guard import sample; print(json.dumps(sample()))\""
+}

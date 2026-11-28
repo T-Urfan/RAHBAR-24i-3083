@@ -4,6 +4,7 @@
 !indexer/pipeline/**
 !corpus/fetch.py
 !corpus/sources.yaml
+!corpus/MANIFEST.md
 !eval/fixtures/**
 **/__pycache__
 **/*.pyc

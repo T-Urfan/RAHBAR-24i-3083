@@ -1,0 +1,17 @@
+{
+  "endpoint": "http://127.0.0.1:51709",
+  "batch": "batch-a",
+  "seed": 3083,
+  "top_k": [
+    5,
+    6,
+    1
+  ],
+  "runs_per_top_k": 2,
+  "baseline_collection": "a03-windows-v20261127t213250031013-0e6265",
+  "candidate_collection": "a03-shadow-v20261127t213256073564-54f634",
+  "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+  "temperature": 0.1,
+  "generation_context": 2048,
+  "host": "Windows native Chroma and real Ollama"
+}

@@ -1,0 +1,7 @@
+Command: python -B scripts/check_submission.py
+Exit: 0
+
+warn  secret-shaped files in history, but all look like templates: k8s/base/secret.placeholder.yaml
+warn  authorship: T-Urfan 41(97%), Momin Shafique 1(2%) - one partner wrote 2% of the commits
+warn  readiness does not look like it checks for a NON-EMPTY collection - required
+166 passed · 3 warnings · 0 failures

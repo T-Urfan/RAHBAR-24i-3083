@@ -29,6 +29,7 @@ from typing import Any
 
 from ..config import Settings
 from ..schemas import Passage
+from ..services import ragops_trace
 from ..services.embedding import QueryEmbedder
 
 # Must match indexer/pipeline/store.py (checked by api/tests/test_index_contract.py).
@@ -127,6 +128,8 @@ class ChromaRetriever:
 
     # -- pointer ----------------------------------------------------------------------
     def _resolve_active(self, client: ReadOnlyClient, force: bool = False) -> str:
+        if self.settings.pinned_collection:
+            return self.settings.pinned_collection
         now = self._clock()
         with self._lock:
             cached = self._active
@@ -200,8 +203,15 @@ class ChromaRetriever:
         collection = self.active_collection()
         passages = _passages(collection.query(
             query_embeddings=[vector], n_results=k, where=where, include=_INCLUDE))
+        terms = exact_terms(question)
+        meta = collection.metadata or {}
+        ragops_trace.capture(collection=collection.name, index_version=meta.get('index_version'),
+                         index_fingerprint=meta.get('index_fingerprint'),
+                         embed_digest=meta.get('embed_digest'),
+                         retrieval_filter=where, rerank={'clause_terms': terms,
+                                                       'strategy': 'exact-first'})
         exact: list[Passage] = []
-        for term in exact_terms(question):
+        for term in terms:
             exact += _passages(collection.query(
                 query_embeddings=[vector], n_results=EXACT_PER_TERM, where=where,
                 where_document={"$contains": f"{term} "}, include=_INCLUDE))
@@ -234,10 +244,14 @@ def _passages(result: dict[str, Any]) -> list[Passage]:
     for chunk_id, text, meta, distance in zip(ids, docs, metas, dists):
         meta = meta or {}
         page = meta.get("page")
+        page_end = meta.get("page_end")
         passages.append(Passage(
-            chunk_id=str(chunk_id), text=str(text or ""),
+            chunk_id=str(chunk_id), text=str(text or ''),
+            document_id=str(meta.get('document_id') or meta.get('source') or '') or None,
             source=str(meta.get("source", "")), section=str(meta.get("section", "")),
-            page=int(page) if isinstance(page, int | float) else None,
+            page=page if type(page) is int and page > 0 else None,
+            page_end=page_end if type(page_end) is int and type(page) is int
+            and 0 < page <= page_end else None,
             # the collection uses cosine distance (indexer/pipeline/store.py)
             score=round(1.0 - float(distance), 6),
             doc_version=str(meta["doc_version"]) if "doc_version" in meta else None,

@@ -138,7 +138,7 @@ def fetch(force: bool) -> int:
 
     index_path.write_text(json.dumps(entries, indent=2), encoding="utf-8")
     write_manifest(entries)
-    print(f"\n{len(entries)} documents in corpus/raw, manifest written to corpus/MANIFEST.md")
+    print(f"\n{len(entries)} documents in {RAW}, manifest written to {MANIFEST}")
     if failures:
         print(f"{len(failures)} failed; fix their URLs in sources.yaml and run again:")
         for name, reason in failures:
@@ -167,7 +167,13 @@ def write_manifest(entries: list[dict]) -> None:
 def verify() -> int:
     if not MANIFEST.exists():
         sys.exit("no corpus/MANIFEST.md yet; run fetch first")
-    rows = re.findall(r"\| `([^`]+)` \| [\d,]+ \| `([0-9a-f]{64})` \|", MANIFEST.read_text())
+    rows = re.findall(r"\| `([^`]+)` \| [\d,]+ \| `([0-9a-f]{64})` \|", MANIFEST.read_text(encoding="utf-8"))
+    names = [file for file, _ in rows]
+    if (not names or len(names) != len(set(names))
+            or any(file in {".", ".."} or Path(file).name != file or "/" in file
+                   or chr(92) in file for file in names)):
+        print("Invalid manifest: expected nonempty, unique local filenames.", file=sys.stderr)
+        return 1
     bad = 0
     for file, expected in rows:
         path = RAW / file
@@ -234,11 +240,17 @@ def main() -> int:
     parser.add_argument("--dest", type=Path,
                         help="download into this folder instead of corpus/raw, and write the "
                              "manifest there (the container's own files are read-only)")
+    parser.add_argument("--manifest", type=Path,
+                        help="reference manifest for --verify, independent of --dest")
     args = parser.parse_args()
+    if args.manifest is not None and not args.verify:
+        parser.error("--manifest requires --verify")
     if args.dest:
         global RAW, MANIFEST
         RAW = args.dest
         MANIFEST = args.dest / "MANIFEST.md"
+    if args.manifest is not None:
+        MANIFEST = args.manifest
     if args.verify:
         return verify()
     if args.list:

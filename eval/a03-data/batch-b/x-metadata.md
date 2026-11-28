@@ -1,0 +1,1 @@
+The faculty senate adjourns at half past noon.

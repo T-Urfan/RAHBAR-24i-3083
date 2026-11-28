@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: api, namespace: rahbar}
+spec:
+  template:
+    spec:
+      securityContext: {fsGroup: 10001, fsGroupChangePolicy: OnRootMismatch}
+      containers:
+        - name: api
+          env:
+            - {name: CHROMA_COLLECTION, value: ragops-live}
+            - {name: RAGOPS_TRACE_DIR, value: /traces}
+            - {name: RAGOPS_GENERATION_SEED, value: "3083"}
+            - {name: CACHE_ENABLED, value: "false"}
+          volumeMounts:
+            - {name: traces, mountPath: /traces}
+      volumes:
+        - name: traces
+          persistentVolumeClaim: {claimName: ragops-traces}

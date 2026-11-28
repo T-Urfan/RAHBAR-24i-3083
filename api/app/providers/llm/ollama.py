@@ -8,6 +8,7 @@ of each field cannot.
 
 from __future__ import annotations
 
+import os
 import time
 
 import httpx
@@ -15,6 +16,7 @@ import httpx
 from ...config import Settings
 from ...routes.metrics import GENERATION_LATENCY, TOKENS
 from ...schemas import Answer, Passage
+from ...services import ragops_trace
 from ...services.prompt import build_messages
 from .base import ProviderError
 
@@ -30,15 +32,22 @@ class OllamaProvider:
 
     def generate(self, question: str, passages: list[Passage],
                  retry_reason: str | None = None) -> Answer:
+        options: dict[str, int | float] = {
+            'temperature': self.settings.temperature,
+            'num_ctx': self.settings.llm_num_ctx,
+            'num_predict': self.settings.llm_max_tokens,
+        }
+        seed = os.getenv('RAGOPS_GENERATION_SEED')
+        if seed is not None:
+            options['seed'] = int(seed)
         payload = {
             "model": self.settings.llm_model,
             "messages": build_messages(question, passages, retry_reason),
             "format": Answer.model_json_schema(),
             "stream": False,
-            "options": {"temperature": self.settings.temperature,
-                        "num_ctx": self.settings.llm_num_ctx,
-                        "num_predict": self.settings.llm_max_tokens},
+            'options': options,
         }
+        ragops_trace.prompt(payload, [passage.chunk_id for passage in passages])
         started = time.perf_counter()
         try:
             response = self._client.post("/api/chat", json=payload)

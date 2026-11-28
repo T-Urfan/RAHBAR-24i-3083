@@ -1,0 +1,172 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 459.0
+python_gc_objects_collected_total{generation="1"} 26.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 146.0
+python_gc_collections_total{generation="1"} 13.0
+python_gc_collections_total{generation="2"} 1.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="10",version="3.12.10"} 1.0
+# HELP rahbar_requests_total HTTP requests
+# TYPE rahbar_requests_total counter
+rahbar_requests_total{path="/healthz",status="200"} 1.0
+rahbar_requests_total{path="/readyz",status="200"} 1.0
+rahbar_requests_total{path="unmatched",status="200"} 1.0
+rahbar_requests_total{path="/api/ask",status="200"} 1.0
+rahbar_requests_total{path="/api/ask",status="422"} 1.0
+# HELP rahbar_requests_created HTTP requests
+# TYPE rahbar_requests_created gauge
+rahbar_requests_created{path="/healthz",status="200"} 1.7958090537661297e+09
+rahbar_requests_created{path="/readyz",status="200"} 1.7958090537722635e+09
+rahbar_requests_created{path="unmatched",status="200"} 1.7958090538958716e+09
+rahbar_requests_created{path="/api/ask",status="200"} 1.7958090539015796e+09
+rahbar_requests_created{path="/api/ask",status="422"} 1.7958090539063377e+09
+# HELP rahbar_request_seconds HTTP request latency
+# TYPE rahbar_request_seconds histogram
+rahbar_request_seconds_bucket{le="0.05",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="0.1",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="0.25",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="0.5",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="1.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="2.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="5.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="10.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="30.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="60.0",path="/healthz"} 1.0
+rahbar_request_seconds_bucket{le="+Inf",path="/healthz"} 1.0
+rahbar_request_seconds_count{path="/healthz"} 1.0
+rahbar_request_seconds_sum{path="/healthz"} 0.004688600020017475
+rahbar_request_seconds_bucket{le="0.05",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="0.1",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="0.25",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="0.5",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="1.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="2.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="5.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="10.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="30.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="60.0",path="/readyz"} 1.0
+rahbar_request_seconds_bucket{le="+Inf",path="/readyz"} 1.0
+rahbar_request_seconds_count{path="/readyz"} 1.0
+rahbar_request_seconds_sum{path="/readyz"} 0.003965799987781793
+rahbar_request_seconds_bucket{le="0.05",path="unmatched"} 0.0
+rahbar_request_seconds_bucket{le="0.1",path="unmatched"} 0.0
+rahbar_request_seconds_bucket{le="0.25",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="0.5",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="1.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="2.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="5.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="10.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="30.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="60.0",path="unmatched"} 1.0
+rahbar_request_seconds_bucket{le="+Inf",path="unmatched"} 1.0
+rahbar_request_seconds_count{path="unmatched"} 1.0
+rahbar_request_seconds_sum{path="unmatched"} 0.11993179999990389
+rahbar_request_seconds_bucket{le="0.05",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="0.1",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="0.25",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="0.5",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="1.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="2.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="5.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="10.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="30.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="60.0",path="/api/ask"} 2.0
+rahbar_request_seconds_bucket{le="+Inf",path="/api/ask"} 2.0
+rahbar_request_seconds_count{path="/api/ask"} 2.0
+rahbar_request_seconds_sum{path="/api/ask"} 0.005357200047001243
+# HELP rahbar_request_seconds_created HTTP request latency
+# TYPE rahbar_request_seconds_created gauge
+rahbar_request_seconds_created{path="/healthz"} 1.7958090537661297e+09
+rahbar_request_seconds_created{path="/readyz"} 1.7958090537722635e+09
+rahbar_request_seconds_created{path="unmatched"} 1.7958090538958716e+09
+rahbar_request_seconds_created{path="/api/ask"} 1.7958090539015796e+09
+# HELP rahbar_asks_in_flight Questions being answered right now
+# TYPE rahbar_asks_in_flight gauge
+rahbar_asks_in_flight 0.0
+# HELP rahbar_embed_seconds Question embedding latency
+# TYPE rahbar_embed_seconds histogram
+rahbar_embed_seconds_bucket{le="0.05"} 0.0
+rahbar_embed_seconds_bucket{le="0.1"} 0.0
+rahbar_embed_seconds_bucket{le="0.25"} 0.0
+rahbar_embed_seconds_bucket{le="0.5"} 0.0
+rahbar_embed_seconds_bucket{le="1.0"} 0.0
+rahbar_embed_seconds_bucket{le="2.0"} 0.0
+rahbar_embed_seconds_bucket{le="5.0"} 0.0
+rahbar_embed_seconds_bucket{le="10.0"} 0.0
+rahbar_embed_seconds_bucket{le="30.0"} 0.0
+rahbar_embed_seconds_bucket{le="60.0"} 0.0
+rahbar_embed_seconds_bucket{le="120.0"} 0.0
+rahbar_embed_seconds_bucket{le="+Inf"} 0.0
+rahbar_embed_seconds_count 0.0
+rahbar_embed_seconds_sum 0.0
+# HELP rahbar_embed_seconds_created Question embedding latency
+# TYPE rahbar_embed_seconds_created gauge
+rahbar_embed_seconds_created 1.7958090531601925e+09
+# HELP rahbar_retrieval_seconds Chroma query latency
+# TYPE rahbar_retrieval_seconds histogram
+rahbar_retrieval_seconds_bucket{le="0.05"} 1.0
+rahbar_retrieval_seconds_bucket{le="0.1"} 1.0
+rahbar_retrieval_seconds_bucket{le="0.25"} 1.0
+rahbar_retrieval_seconds_bucket{le="0.5"} 1.0
+rahbar_retrieval_seconds_bucket{le="1.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="2.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="5.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="10.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="30.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="60.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="120.0"} 1.0
+rahbar_retrieval_seconds_bucket{le="+Inf"} 1.0
+rahbar_retrieval_seconds_count 1.0
+rahbar_retrieval_seconds_sum 5.539995618164539e-05
+# HELP rahbar_retrieval_seconds_created Chroma query latency
+# TYPE rahbar_retrieval_seconds_created gauge
+rahbar_retrieval_seconds_created 1.7958090531601925e+09
+# HELP rahbar_generation_seconds LLM call latency, per attempt
+# TYPE rahbar_generation_seconds histogram
+# HELP rahbar_retrieval_top_score Similarity of the best passage
+# TYPE rahbar_retrieval_top_score histogram
+rahbar_retrieval_top_score_bucket{le="0.2"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.3"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.4"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.5"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.55"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.6"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.65"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.7"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.75"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.8"} 0.0
+rahbar_retrieval_top_score_bucket{le="0.9"} 0.0
+rahbar_retrieval_top_score_bucket{le="1.0"} 1.0
+rahbar_retrieval_top_score_bucket{le="+Inf"} 1.0
+rahbar_retrieval_top_score_count 1.0
+rahbar_retrieval_top_score_sum 0.91
+# HELP rahbar_retrieval_top_score_created Similarity of the best passage
+# TYPE rahbar_retrieval_top_score_created gauge
+rahbar_retrieval_top_score_created 1.7958090531601925e+09
+# HELP rahbar_cache_lookups_total Semantic cache lookups
+# TYPE rahbar_cache_lookups_total counter
+rahbar_cache_lookups_total{result="skip"} 1.0
+# HELP rahbar_cache_lookups_created Semantic cache lookups
+# TYPE rahbar_cache_lookups_created gauge
+rahbar_cache_lookups_created{result="skip"} 1.7958090539015796e+09
+# HELP rahbar_cache_hit_ratio Cache hits / lookups since start
+# TYPE rahbar_cache_hit_ratio gauge
+rahbar_cache_hit_ratio 0.0
+# HELP rahbar_abstentions_total Questions declined
+# TYPE rahbar_abstentions_total counter
+# HELP rahbar_fallbacks_total Canned fallback answers
+# TYPE rahbar_fallbacks_total counter
+# HELP rahbar_generation_retries_total Generation retries after a rejection
+# TYPE rahbar_generation_retries_total counter
+# HELP rahbar_tokens_per_request LLM tokens per request
+# TYPE rahbar_tokens_per_request histogram

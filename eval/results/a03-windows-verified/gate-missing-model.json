@@ -1,0 +1,84 @@
+{
+  "timestamp": "2026-11-27T20:42:14.607365+00:00",
+  "passed": false,
+  "checks": [
+    {
+      "metric": "embedding.gap",
+      "passed": false,
+      "error": "'embedding'"
+    },
+    {
+      "metric": "embedding.max_repeat_delta",
+      "passed": false,
+      "error": "'embedding'"
+    },
+    {
+      "metric": "embedding.p95_seconds",
+      "passed": false,
+      "error": "'embedding'"
+    },
+    {
+      "metric": "generation.abstention_correctness",
+      "passed": false,
+      "error": "'generation'"
+    },
+    {
+      "metric": "generation.citation_validity",
+      "passed": false,
+      "error": "'generation'"
+    },
+    {
+      "metric": "generation.faithfulness",
+      "passed": false,
+      "error": "'generation'"
+    },
+    {
+      "metric": "generation.latency_p95_seconds",
+      "passed": false,
+      "error": "'generation'"
+    },
+    {
+      "metric": "retrieval.MRR",
+      "passed": false,
+      "error": "'retrieval'"
+    },
+    {
+      "metric": "retrieval.nDCG@5",
+      "passed": false,
+      "error": "'retrieval'"
+    },
+    {
+      "metric": "retrieval.recall@3",
+      "passed": false,
+      "error": "'retrieval'"
+    },
+    {
+      "metric": "retrieval.recall@5",
+      "passed": false,
+      "error": "'retrieval'"
+    },
+    {
+      "metric": "robustness.recall@5_drop",
+      "passed": false,
+      "error": "'robustness'"
+    }
+  ],
+  "errors": [
+    "baseline and candidate evidence are missing or incomparable",
+    "a valid top_k change is the only supported candidate difference",
+    "both reports must contain complete Ollama runs and faithfulness review",
+    "both datasets must meet the golden authorship and review requirements",
+    "invalid evidence fingerprints"
+  ],
+  "candidate_configuration": {
+    "top_k": 5
+  },
+  "collection": null,
+  "baseline_collection": null,
+  "baseline_configuration": {
+    "top_k": 5
+  },
+  "index_fingerprint": null,
+  "models": null,
+  "shared_settings": null
+}

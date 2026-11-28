@@ -1,0 +1,6 @@
+{"ts": "2026-11-27T21:31:18Z", "logger": "rahbar.indexer", "msg": "collection created", "collection": "a03-windows-v20261127t213117977228-124285", "embed_model": "nomic-embed-text", "dimension": 768}
+{"ts": "2026-11-27T21:31:24Z", "logger": "rahbar.indexer", "msg": "index activated", "active": "a03-windows-v20261127t213117977228-124285", "previous": null, "count": 12, "embed_model": "nomic-embed-text", "dimension": 768}
+{"ts": "2026-11-27T21:31:24Z", "logger": "rahbar.indexer", "msg": "collection created", "collection": "a03-shadow-v20261127t213124230599-a5ab96", "embed_model": "nomic-embed-text", "dimension": 768}
+{"ts": "2026-11-27T21:31:24Z", "logger": "rahbar.indexer", "msg": "index activated", "active": "a03-shadow-v20261127t213124230599-a5ab96", "previous": null, "count": 12, "embed_model": "nomic-embed-text", "dimension": 768}
+INFO:     Started server process [27688]
+START 2026-11-27T21:31:26.191629+00:00 k5-repeat-1.json

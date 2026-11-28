@@ -25,3 +25,7 @@ the checker, or a look at the actual output.
 
 **What the owner must be able to explain:** everything. `docs/VIVA-GUIDE.md` walks through
 each part with the file to open.
+
+## 28 November 2026 - Codex assistance
+
+Codex implemented and tested the A02 evaluator and corpus fixes in the fresh checkout, recorded the actual Windows and loopback evidence, and drafted the A02 local verification report. The report separates this work from the archived project results and the pending live deployment. The instructor-approved GitHub arrangement uses two accounts belonging to the same student. No new commit, review, or contribution is attributed to either account for this work.

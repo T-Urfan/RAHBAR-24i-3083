@@ -1,0 +1,40 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - volumes.yaml
+  - evidence-pods.yaml
+  - candidate.yaml
+  - policies.yaml
+  - ingestion.yaml
+  - evaluation-cron.yaml
+generatorOptions:
+  disableNameSuffixHash: true
+configMapGenerator:
+  - name: ragops-policy
+    namespace: rahbar
+    files: [policy.json]
+  - name: ragops-release
+    namespace: rahbar
+    literals:
+      - LIVE_API=http://api:8000
+      - CANDIDATE_API=http://api-candidate:8000
+      - BASELINE_K=5
+      - CANDIDATE_K=6
+      - INGEST_MANIFEST=/lake/incoming/current.json
+patches:
+  - path: live.yaml
+  - target: {kind: Job, name: indexer}
+    patch: |-
+      $patch: delete
+      apiVersion: batch/v1
+      kind: Job
+      metadata:
+        name: indexer
+  - target: {kind: CronJob, name: reindex}
+    patch: |-
+      $patch: delete
+      apiVersion: batch/v1
+      kind: CronJob
+      metadata:
+        name: reindex

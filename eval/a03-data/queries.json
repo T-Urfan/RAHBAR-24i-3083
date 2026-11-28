@@ -1,0 +1,202 @@
+[
+  {
+    "query": "How long may a student borrow an equipment kit?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "How long can students reserve the media studio?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "What is the deadline for the bursary application?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Which day is campus garden orientation?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "How many pages of print credit are granted each week?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "How long can a bicycle remain in the parking shelter before removal?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "When does access to the night laboratory end?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "What is the loan duration for library course reserves?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Where does the evening shuttle depart?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Who signs the fieldwork risk form?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "How late can someone arrive for a music practice reservation?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "When are poster displays taken down?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "What is the permitted loan length for equipment kits?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "What is the limit on a media studio booking?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "When must a student submit a bursary application?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "If I print double-sided, what weekly sheet limit still applies?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "After being away for over a fortnight, could my parked bicycle already be removed?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "The driver asks for identification. Which place do I go to catch that ride?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Who must approve my paperwork before I take a survey team off campus?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Is arriving a quarter of an hour late early enough to retain my booking?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "On what weekday does the garden hold volunteer orientation?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "What is the weekly printing allowance for students?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "After how many days can abandoned bicycles be removed?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "At what time does the night lab close?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "How much time can I keep a book from course reserves?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "From which gate can students board the night shuttle?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Whose signature is needed on a fieldwork risk form?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "When is a missed music practice reservation given away?",
+    "group": "in-domain",
+    "topic": "existing-policy"
+  },
+  {
+    "query": "Do lecture recordings have captions from accessibility services?",
+    "group": "uncovered",
+    "topic": "accessibility"
+  },
+  {
+    "query": "Who receives lecture video captioning requests?",
+    "group": "uncovered",
+    "topic": "accessibility"
+  },
+  {
+    "query": "When is cafeteria food scrap compost collected?",
+    "group": "uncovered",
+    "topic": "compost"
+  },
+  {
+    "query": "Which day is pickup for food scrap compost caddies?",
+    "group": "uncovered",
+    "topic": "compost"
+  },
+  {
+    "query": "Can I replace my own 3D printer nozzle?",
+    "group": "uncovered",
+    "topic": "repair"
+  },
+  {
+    "query": "Who handles 3D printer nozzle maintenance?",
+    "group": "uncovered",
+    "topic": "repair"
+  },
+  {
+    "query": "Does outdoor sport continue during a lightning alert?",
+    "group": "uncovered",
+    "topic": "weather"
+  },
+  {
+    "query": "What should athletes do when a lightning alert is issued?",
+    "group": "uncovered",
+    "topic": "weather"
+  },
+  {
+    "query": "How many digits are in the parcel locker pickup code?",
+    "group": "uncovered",
+    "topic": "parcel"
+  },
+  {
+    "query": "Do parcel locker pickups require a collection code?",
+    "group": "uncovered",
+    "topic": "parcel"
+  },
+  {
+    "query": "Which room hosts the language exchange workshop?",
+    "group": "uncovered",
+    "topic": "language"
+  },
+  {
+    "query": "Where is the language exchange conversation workshop held?",
+    "group": "uncovered",
+    "topic": "language"
+  }
+]

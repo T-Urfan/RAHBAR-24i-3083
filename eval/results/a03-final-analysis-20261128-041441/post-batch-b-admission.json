@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-11-27T23:13:44.413485+00:00",
+  "physical_available_bytes": 2108407808,
+  "physical_total_bytes": 16915582976,
+  "commit_available_bytes": 5921705984,
+  "system_drive_free_bytes": 3933601792,
+  "model_drive_free_bytes": 114137841664,
+  "reference_safe_start_bytes": 4831838208,
+  "status": "BLOCKED",
+  "generation_started": false,
+  "reason": "Low available physical RAM compared with the proven Windows inference admission margin."
+}

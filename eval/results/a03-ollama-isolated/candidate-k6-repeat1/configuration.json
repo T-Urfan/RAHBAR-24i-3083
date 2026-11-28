@@ -1,0 +1,18 @@
+{
+  "endpoint": "http://127.0.0.1:62909",
+  "batch": "batch-a",
+  "seed": 3083,
+  "top_k": [
+    6
+  ],
+  "runs_per_top_k": 1,
+  "baseline_top_k": 5,
+  "first_repeat": 1,
+  "baseline_results": "eval\\results\\a03-ollama-isolated\\evaluation-dual",
+  "baseline_collection": "a03-windows-v20261127t214005706380-a83a80",
+  "candidate_collection": "a03-shadow-v20261127t214011466042-254c1a",
+  "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+  "temperature": 0.1,
+  "generation_context": 2048,
+  "host": "Windows native Chroma and real Ollama"
+}

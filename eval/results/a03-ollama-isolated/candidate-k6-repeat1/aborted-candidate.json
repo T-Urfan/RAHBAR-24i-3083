@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-11-27T22:01:26.770890+00:00",
+  "status": "BLOCKED",
+  "mode": "ollama",
+  "seed": 3083,
+  "configuration": {
+    "top_k": 6
+  },
+  "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+  "pairs_sha256": "8061da81ed16b6a0e5758eb1cbc92a0da28d5ae94bd0b4a41b4eeed361678d37",
+  "models": {
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "collection": "a03-shadow-v20261127t214011466042-254c1a",
+  "index_fingerprint": "48b012606fe81524150945fc37ee3fffe94ca9c4bb3f566c8af989177e529f50",
+  "shared_settings": {
+    "floor": 0.6,
+    "min_confidence": "medium",
+    "temperature": 0.1,
+    "context_limit": 2048,
+    "token_limit": 512,
+    "cache_enabled": false
+  },
+  "golden_audit": {
+    "questions": 25,
+    "with_doc_page_ground_truth": 20,
+    "hard": 5,
+    "unanswerable": 5,
+    "authorship": {
+      "synthetic": 25
+    },
+    "human_written": 0,
+    "synthetic_human_reviewed": 0,
+    "passed": false
+  },
+  "completed_clean_queries": 17,
+  "required_clean_queries": 25,
+  "trace_ids": [
+    "01c91f7c75de4a75b0b65250197db07b",
+    "5eb79421bcd544b1bc9de34d23218527",
+    "178d7c770d59452a8f098ecad859a753",
+    "0ff0f156a2c04a4fbeaddc63f9b131d5",
+    "67e519d24f074f50acba9f861f3b4bff",
+    "e3e76fc7aa904d0d976a63116c2b11a3",
+    "fc9429eabeee425585f901a0e1e6f1fe",
+    "2265a03e9ae740df8379b16fa982379a",
+    "f237104d521b4e928c41ca6e0301b4cf",
+    "482c518932ab4af89df9e574f8e62ac4",
+    "bbae03d6296346789cea2bf4fbd82242",
+    "4e355ae8f5274c9aa79c5cf2b64b4de3",
+    "1e7d4fd8f3844c47a97c0b0d7741e6e9",
+    "eb81927e1c6b463e9d64e594edcc9263",
+    "15882312b15f4545a186e4b85676301f",
+    "b87d68d2879e444e853038ec9d6f128d",
+    "f593790bf4e84fdbb684499f4a1033cf"
+  ],
+  "guard": {
+    "timestamp": "2026-11-27T22:01:26.770890+00:00",
+    "physical_available_bytes": 493072384,
+    "physical_total_bytes": 16915582976,
+    "commit_available_bytes": 3479580672,
+    "system_drive_free_bytes": 3960467456,
+    "model_drive_free_bytes": 117202944000,
+    "phase": "guard",
+    "reason": "low memory or disk space",
+    "pid": 43612
+  },
+  "note": "Aborted candidate. No full-suite metrics were computed from this incomplete run."
+}

@@ -1,0 +1,26 @@
+Working directory: indexer
+Command: "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Scripts\python.exe" -B -m pytest -q -rs -p no:cacheprovider --basetemp "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\pytest-indexer-0dec9aab728a43409133b95431625d7a" --cov=pipeline --cov-fail-under=60
+Exit: 0
+
+........................................................................ [ 56%]
+........................................................                 [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                   Stmts   Miss  Cover
+------------------------------------------
+pipeline\__init__.py       0      0   100%
+pipeline\chunk.py        224      8    96%
+pipeline\clean.py        136      0   100%
+pipeline\config.py        62      1    98%
+pipeline\dummy.py         23      0   100%
+pipeline\embed.py         87      3    97%
+pipeline\extract.py      448     28    94%
+pipeline\log.py            5      0   100%
+pipeline\models.py        27      0   100%
+pipeline\run.py          145      7    95%
+pipeline\store.py        164      7    96%
+------------------------------------------
+TOTAL                   1321     54    96%
+Required test coverage of 60% reached. Total coverage: 95.91%
+128 passed in 19.64s

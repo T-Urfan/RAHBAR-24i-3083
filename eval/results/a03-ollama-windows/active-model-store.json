@@ -1,0 +1,13 @@
+﻿{
+    "server_models_setting":  "OLLAMA_MODELS:C:\\\\Users\\\\SuperBrands\\\\.ollama\\\\models",
+    "configured_user_models_setting":  "D:\\OllamaModels",
+    "available_c_bytes":  3915177984,
+    "available_d_bytes":  121317163008,
+    "d_model_store_entries":  1,
+    "installed_models":  [
+
+                         ],
+    "checked":  "2026-11-28T02:04:09.5362950+05:00",
+    "result":  "The client embedding-model pull was cancelled after detecting the running service uses C:. The generation pull did not start.",
+    "server_startup_log":  "time=2026-11-24T06:10:45.053+05:00"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "real Chroma/Redis clients pointed to reserved non-listening loopback sockets",
+  "health_http": 200,
+  "health": {
+    "status": "alive"
+  },
+  "ready_http": 503,
+  "ready": {
+    "status": "not ready",
+    "failed": [
+      "chroma",
+      "redis"
+    ],
+    "checks": {
+      "chroma": "unreachable: ValueError: Could not connect to a Chroma server. Are you sure it is running?",
+      "redis": "unreachable: TimeoutError: Timeout connecting to server"
+    }
+  }
+}

@@ -18,7 +18,7 @@ HITS = [
      "meta": {"source": "rules-2023.pdf", "section": "Warning", "page": 7,
               "doc_version": "2023-08", "superseded": True}},
     {"id": "new-1", "text": "CGPA 2.00 avoids warning.", "distance": 0.25,
-     "meta": {"source": "rules-2026.pdf", "section": "5.4 Warning", "page": 24,
+     "meta": {"source": "rules-2026.pdf", "section": "5.4 Warning", "page": 24, "page_end": 25,
               "doc_version": "2026-06", "superseded": False, "clauses": "5.4,5.5"}},
     {"id": "new-2", "text": "Probation follows.", "distance": 0.40,
      "meta": {"source": "rules-2026.pdf", "section": "5.5 Probation", "page": 25,
@@ -44,6 +44,7 @@ def test_retrieve_excludes_superseded_and_converts_distance_to_similarity() -> N
     assert coll.calls[0]["query_embeddings"] == [[0.5, 0.5, 0.0]]
     assert passages[0].score == pytest.approx(0.75)
     assert passages[0].page == 24 and passages[0].section == "5.4 Warning"
+    assert [p.page_end for p in passages] == [25, None]
     assert passages[0].doc_version == "2026-06" and passages[0].superseded is False
     assert passages[0].clauses == ["5.4", "5.5"] and passages[1].clauses == []
     assert embedder.calls == ["What CGPA avoids warning?"]

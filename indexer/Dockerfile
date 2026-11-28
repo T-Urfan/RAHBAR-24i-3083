@@ -19,7 +19,7 @@ ENV PATH=/venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
 COPY --from=build /venv /venv
 WORKDIR /app
 COPY indexer/pipeline ./pipeline
-COPY corpus/fetch.py corpus/sources.yaml ./corpus/
+COPY corpus/fetch.py corpus/sources.yaml corpus/MANIFEST.md ./corpus/
 # only the three fixture documents: the README and golden set must not be indexed
 COPY eval/fixtures/academic-rules-2023.md eval/fixtures/academic-rules-2026.md eval/fixtures/fees-2026.md ./fixtures/
 USER 10001:10001

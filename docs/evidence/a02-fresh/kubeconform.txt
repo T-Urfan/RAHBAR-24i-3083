@@ -1,0 +1,10 @@
+﻿v0.6.7
+Overlay dev
+Summary: 30 resources found parsing stdin - Valid: 30, Invalid: 0, Errors: 0, Skipped: 0
+exit=0
+Overlay ci
+Summary: 33 resources found parsing stdin - Valid: 33, Invalid: 0, Errors: 0, Skipped: 0
+exit=0
+Overlay prod
+Summary: 30 resources found parsing stdin - Valid: 30, Invalid: 0, Errors: 0, Skipped: 0
+exit=0

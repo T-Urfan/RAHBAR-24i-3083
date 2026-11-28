@@ -1,0 +1,5 @@
+Working directory: .
+Command: "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Scripts\python.exe" -B -m ruff check --no-cache api indexer eval corpus
+Exit: 0
+
+All checks passed!

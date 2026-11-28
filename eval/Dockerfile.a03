@@ -1,0 +1,9 @@
+FROM python:3.12.10-slim-bookworm
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1
+RUN pip install httpx==0.28.1 PyYAML==6.0.2
+WORKDIR /app
+COPY eval/a03.py eval/a03_job.py eval/run_eval.py ./eval/
+COPY eval/a03-data/embedding-pairs.json eval/a03-data/batch-b-questions.jsonl ./data/
+COPY eval/golden.jsonl ./data/golden.jsonl
+USER 10001:10001
+ENTRYPOINT ["python", "-m", "eval.a03"]

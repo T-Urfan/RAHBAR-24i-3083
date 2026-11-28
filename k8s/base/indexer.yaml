@@ -46,7 +46,12 @@ spec:
         - name: fetch-corpus
           image: rahbar-indexer:dev
           imagePullPolicy: IfNotPresent
-          command: ["python", "/app/corpus/fetch.py", "--dest", "/corpus"]
+          command:
+            - sh
+            - -ec
+            - |
+              python /app/corpus/fetch.py --dest /corpus
+              python /app/corpus/fetch.py --verify --dest /corpus --manifest /app/corpus/MANIFEST.md
           volumeMounts:
             - {name: corpus, mountPath: /corpus}
           resources:
@@ -132,7 +137,12 @@ spec:
             - name: fetch-corpus
               image: rahbar-indexer:dev
               imagePullPolicy: IfNotPresent
-              command: ["python", "/app/corpus/fetch.py", "--dest", "/corpus"]
+              command:
+                - sh
+                - -ec
+                - |
+                  python /app/corpus/fetch.py --dest /corpus
+                  python /app/corpus/fetch.py --verify --dest /corpus --manifest /app/corpus/MANIFEST.md
               volumeMounts:
                 - {name: corpus, mountPath: /corpus}
               resources:

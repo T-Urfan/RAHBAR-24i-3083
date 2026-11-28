@@ -1,0 +1,12 @@
+[
+  {
+    "name": "docker-engine",
+    "command": [
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 1
+  }
+]

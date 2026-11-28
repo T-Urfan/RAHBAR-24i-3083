@@ -1,0 +1,9 @@
+{
+  "status": "ready",
+  "checks": {
+    "chroma": "ok",
+    "collection": "a03-windows-v20261127t213117977228-124285: 12 chunks",
+    "embed_model": "ok: nomic-embed-text (dimension 768)",
+    "redis": "skipped (REDIS_HOST is not set)"
+  }
+}

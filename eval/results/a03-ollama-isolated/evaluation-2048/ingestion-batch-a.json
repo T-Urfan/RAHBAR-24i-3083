@@ -1,0 +1,287 @@
+{
+  "created": "2026-11-27T21:32:43.077405+00:00",
+  "profile": {
+    "chunk_size": 400,
+    "chunk_overlap": 50,
+    "chunk_strategy": "structure",
+    "ocr_enabled": true,
+    "ocr_lang": "eng",
+    "ocr_dpi": 300,
+    "min_text_chars": 25,
+    "embed_model": "nomic-embed-text",
+    "pipeline_revision": 1,
+    "embed_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+  },
+  "semantic_threshold": 0.94,
+  "status": "PUBLISHED",
+  "report_file": "reports/20261127T213243077405Z-519089be.json",
+  "documents": [
+    {
+      "row": 1,
+      "document_id": "bursary",
+      "path": "bursary.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "e296b8f26972fccf3b1e4f827571aae518b5cbe00c4e3e22c244358edf60396f",
+      "dedupe_embedding": "computed",
+      "closest_document": null,
+      "similarity": 0.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 2,
+      "document_id": "equipment",
+      "path": "equipment.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "d3977cf3a054f3875d55e83b62fe1b00e8992f7ef3806c506e6ca3a90413ac80",
+      "dedupe_embedding": "computed",
+      "closest_document": "bursary",
+      "similarity": 0.631276,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 3,
+      "document_id": "fieldwork",
+      "path": "fieldwork.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "f1203a00e004de40540a97865e4813b8c64b00643ef362c80cb340e8074e067a",
+      "dedupe_embedding": "computed",
+      "closest_document": "bursary",
+      "similarity": 0.533776,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 4,
+      "document_id": "garden",
+      "path": "garden.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "8a8e2903c6efba09d5dd50c16c921d5dcb745035871606751b8e2452f73e45fa",
+      "dedupe_embedding": "computed",
+      "closest_document": "bursary",
+      "similarity": 0.543389,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 5,
+      "document_id": "lab",
+      "path": "lab.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "d63affa3bf4d377b5072c8df7cd8c5dd965b11f53112a880ff4ddb58b535de4d",
+      "dedupe_embedding": "computed",
+      "closest_document": "equipment",
+      "similarity": 0.61311,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 6,
+      "document_id": "library",
+      "path": "library.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "00555d5653d4f0e89f77de2f2c58d23e1aba0d1c3f1970398b49600d9f704d39",
+      "dedupe_embedding": "computed",
+      "closest_document": "equipment",
+      "similarity": 0.712496,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 7,
+      "document_id": "parking",
+      "path": "parking.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "412b56c2c1be00daf13e740f7815788c6f1581e8099535c3c15abbfde7fd5438",
+      "dedupe_embedding": "computed",
+      "closest_document": "library",
+      "similarity": 0.595437,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 8,
+      "document_id": "poster",
+      "path": "poster.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "9bf17d5bae1736ed6bcf92618a7383bdb4949bde868418a0bdabaa16e96d37ee",
+      "dedupe_embedding": "computed",
+      "closest_document": "garden",
+      "similarity": 0.629126,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 9,
+      "document_id": "practice",
+      "path": "practice.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "b3534f921d5d93bcf5523cd62bad2505cf26fefb383457361e8491d6a1a988bf",
+      "dedupe_embedding": "computed",
+      "closest_document": "lab",
+      "similarity": 0.708311,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 10,
+      "document_id": "printing",
+      "path": "printing.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "b766ff671bf005c74beba0d17cfca9bba6545e5c34544a50307aaa3f0cc179c1",
+      "dedupe_embedding": "computed",
+      "closest_document": "poster",
+      "similarity": 0.644222,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 11,
+      "document_id": "studio",
+      "path": "studio.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "2ea0774a08ce09807f368f64fad0dcea03e1a6ee09c93fd2483f4128576f3500",
+      "dedupe_embedding": "computed",
+      "closest_document": "practice",
+      "similarity": 0.749118,
+      "status": "ACCEPTED"
+    },
+    {
+      "row": 12,
+      "document_id": "transit",
+      "path": "transit.md",
+      "checks": {
+        "quality": "PASS",
+        "completeness": "PASS",
+        "recency": "PASS",
+        "exact": "PASS",
+        "semantic": "PASS"
+      },
+      "reasons": [],
+      "sha256": "1ea144d0dc73539ce5eed7fd1cf97ad713731ba3a03bbf8f226fde8d6d05a7bd",
+      "dedupe_embedding": "computed",
+      "closest_document": "lab",
+      "similarity": 0.634401,
+      "status": "ACCEPTED"
+    }
+  ],
+  "previous_collection": null,
+  "collection": "a03-windows-v20261127t213250031013-0e6265",
+  "added": [
+    "bursary",
+    "equipment",
+    "fieldwork",
+    "garden",
+    "lab",
+    "library",
+    "parking",
+    "poster",
+    "practice",
+    "printing",
+    "studio",
+    "transit"
+  ],
+  "deleted": [],
+  "changed": [],
+  "unchanged": [],
+  "retained_previous": [],
+  "embedded_chunks": {
+    "bursary": 1,
+    "equipment": 1,
+    "fieldwork": 1,
+    "garden": 1,
+    "lab": 1,
+    "library": 1,
+    "parking": 1,
+    "poster": 1,
+    "practice": 1,
+    "printing": 1,
+    "studio": 1,
+    "transit": 1
+  },
+  "previous_counts": {},
+  "archived_versions": [],
+  "index_version": "20261127t213250031013-0e6265",
+  "active_counts": {
+    "bursary": 1,
+    "equipment": 1,
+    "fieldwork": 1,
+    "garden": 1,
+    "lab": 1,
+    "library": 1,
+    "parking": 1,
+    "poster": 1,
+    "practice": 1,
+    "printing": 1,
+    "studio": 1,
+    "transit": 1
+  }
+}

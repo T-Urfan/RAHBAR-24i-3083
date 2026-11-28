@@ -1,0 +1,5 @@
+﻿Client Version: v1.36.1
+Kustomize Version: v5.8.1
+kubectl kustomize k8s/overlays/dev | exit 0 | 30 resources
+kubectl kustomize k8s/overlays/ci | exit 0 | 33 resources
+kubectl kustomize k8s/overlays/prod | exit 0 | 30 resources

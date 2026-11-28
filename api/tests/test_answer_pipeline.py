@@ -20,7 +20,7 @@ from app.services.prompt import ABSTAIN_TEXT
 
 RULES = Passage(chunk_id="rules-0019-a", text="Minimum CGPA required to avoid academic warning "
                 "is 2.00.", source="academic-rules-handbook-jun-2026.pdf",
-                section="Academic Warning/Probation", page=24, score=0.71,
+                section="Academic Warning/Probation", page=24, page_end=25, score=0.71,
                 doc_version="2026-06", superseded=False)
 FEES = Passage(chunk_id="fees-0001-b", text="| Tuition per credit hour | Rs 12,000 |",
                source="fee-structure.html", section="Fee Structure", page=1, score=0.62,
@@ -97,6 +97,7 @@ def test_answers_with_citations_that_name_retrieved_passages() -> None:
     assert r.answered_from_context is True
     assert r.citations == [cite]
     assert [x.chunk_id for x in r.retrieved] == [RULES.chunk_id, FEES.chunk_id]
+    assert r.retrieved[0].page_end == 25
 
 
 def test_abstains_below_the_relevance_floor_without_calling_the_model() -> None:

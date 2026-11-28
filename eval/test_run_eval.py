@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
+
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -95,30 +98,112 @@ def test_summarise_reports_overall_and_by_type() -> None:
     assert [q["id"] for q in s["per_question"]] == ["q1", "q2", "q3"]
 
 
-def test_gate_passes_a_clean_run() -> None:
-    results = {"recall@5": 0.8, "abstention_correctness": 1.0, "citation_validity": 1.0}
-    assert ev.gate(results, {"recall@5": 0.82}) == []
+def gate_inputs() -> tuple[dict, dict, list[dict]]:
+    rows = sample_rows()
+    report = {**ev.summarise(rows), "questions": len(rows), "citation_validity": 0.95}
+    return report, {**report, "recall@5": 0.55}, rows
+
+
+def test_gate_passes_at_threshold_boundaries() -> None:
+    report, baseline, golden = gate_inputs()
+    assert ev.gate(report, baseline, golden) == []
 
 
 def test_gate_fails_on_a_recall_drop_of_more_than_five_points() -> None:
-    results = {"recall@5": 0.76, "abstention_correctness": 1.0, "citation_validity": 1.0}
-    assert ev.gate(results, {"recall@5": 0.80}) == []                 # 4 points: allowed
-    failures = ev.gate({**results, "recall@5": 0.74}, {"recall@5": 0.80})
+    report, baseline, golden = gate_inputs()
+    failures = ev.gate(report, {**baseline, "recall@5": 0.5501}, golden)
     assert len(failures) == 1 and "recall@5" in failures[0]
 
 
 def test_gate_fails_when_any_must_abstain_question_is_answered() -> None:
-    rows = sample_rows()
+    _, baseline, rows = gate_inputs()
     rows[2]["response"] = answered([], [])
-    failures = ev.gate(ev.summarise(rows), None)
+    report = {**ev.summarise(rows), "questions": len(rows)}
+    failures = ev.gate(report, baseline, rows)
     assert any("abstention" in f and "q3" in f for f in failures)
 
 
 def test_gate_fails_below_95_percent_citation_validity() -> None:
-    failures = ev.gate(ev.summarise(sample_rows()), None)
-    assert any("citation validity" in f for f in failures)
+    _, baseline, rows = gate_inputs()
+    report = {**ev.summarise(rows), "questions": len(rows)}
+    assert any("citation validity" in f for f in ev.gate(report, baseline, rows))
 
 
-def test_no_baseline_means_no_recall_gate() -> None:
-    assert ev.gate({"recall@5": 0.1, "abstention_correctness": 1.0,
-                    "citation_validity": 1.0}, None) == []
+@pytest.mark.parametrize("key,value", [
+    ("recall@3", None), ("recall@5", float("nan")), ("recall@5", float("inf")),
+    ("abstention_correctness", True), ("citation_validity", 1.1),
+    ("citations", 0), ("questions", 2), ("must_abstain_questions", 0),
+    ("per_question", []),
+])
+def test_gate_rejects_invalid_report(key: str, value: object) -> None:
+    report, baseline, golden = gate_inputs()
+    with pytest.raises(ValueError, match="candidate"):
+        ev.gate({**report, key: value}, baseline, golden)
+
+
+def test_gate_rejects_missing_or_mismatched_baseline() -> None:
+    report, baseline, golden = gate_inputs()
+    with pytest.raises(ValueError, match="baseline"):
+        ev.gate(report, {}, golden)
+    invalid_rows = [*baseline["per_question"][:2], {**baseline["per_question"][2], "id": "other"}]
+    with pytest.raises(ValueError, match="baseline"):
+        ev.gate(report, {**baseline, "per_question": invalid_rows}, golden)
+
+
+@pytest.mark.parametrize("page", [24, "24"])
+def test_match_inclusive_page_range_and_require_metadata(page: int | str) -> None:
+    golden = {"source": RULES, "page": page}
+    assert ev.passage_matches(golden, {**ref(RULES, "Section", 22), "page_end": 24})
+    assert not ev.passage_matches(golden, ref(RULES, "Section", 22))
+    assert not ev.passage_matches(golden, {"source": RULES, "page_end": 24})
+    assert ev.citation_validity({
+        "citations": [{**golden, "section": "Section"}],
+        "retrieved": [{**ref(RULES, "Section", 22), "page_end": 24}],
+    }) == 1.0
+
+
+@pytest.mark.parametrize("page", [True, 0, -1, 2.5, "2-3", ""])
+def test_load_golden_rejects_an_invalid_page(tmp_path: Path, page: object) -> None:
+    path = tmp_path / "golden.jsonl"
+    path.write_text(json.dumps({
+        "id": "q1", "question": "What is the rule?", "relevant": [{"source": RULES, "page": page}],
+    }), encoding="utf-8")
+    with pytest.raises(ValueError, match=r"golden.jsonl:1: page"):
+        ev.load_golden(path)
+
+
+def test_load_golden_keeps_yaml_and_normalizes_jsonl(tmp_path: Path) -> None:
+    assert len(ev.load_golden(ev.HERE / "golden.yaml")) == 21
+    assert len(ev.load_golden(ev.HERE / "fixtures/golden.fixture.yaml")) == 6
+    path = tmp_path / "golden.jsonl"
+    path.write_text("\n" + json.dumps({
+        "id": "q1", "question": "What is the rule?", "relevant": [{"source": RULES, "page": "24"}],
+    }), encoding="utf-8")
+    assert ev.load_golden(path)[0]["relevant"][0]["page"] == 24
+
+
+def test_load_golden_reports_invalid_jsonl_line(tmp_path: Path) -> None:
+    path = tmp_path / "golden.jsonl"
+    path.write_text("\n{", encoding="utf-8")
+    with pytest.raises(ValueError, match="golden.jsonl:2:"):
+        ev.load_golden(path)
+
+
+def test_rank_scores_match_overlapping_labels_independently_of_order() -> None:
+    broad = {"source": RULES, "page": 24}
+    precise = {"source": RULES, "page": 24, "section": "Target"}
+    retrieved = [
+        {**ref(RULES, "Target", 24), "chunk_id": "precise"},
+        {**ref(RULES, "Other", 24), "chunk_id": "broad"},
+    ]
+    assert ev.rank_scores([broad, precise], retrieved) == (1.0, 1.0)
+    assert ev.rank_scores([precise, broad, broad], retrieved) == (1.0, 1.0)
+    assert ev.rank_scores([broad, precise], [retrieved[0], retrieved[0]])[1] < 1.0
+
+
+def test_rank_scores_keep_first_relevant_raw_rank() -> None:
+    relevant = [{"source": RULES, "page": "24"}]
+    retrieved = [
+        {**ref("other.pdf", "Other", 1), "chunk_id": f"miss-{i}"} for i in range(5)
+    ] + [{**ref(RULES, "Target", 24), "chunk_id": "hit"}]
+    assert ev.rank_scores(relevant, retrieved) == (1 / 6, 0.0)

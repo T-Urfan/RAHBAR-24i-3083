@@ -273,7 +273,7 @@ in ENGINEERING-NOTES.md, question 4, with the cluster's `kubectl top` output in
 
 ## How the documents reach the Job
 
-The FAST-NUCES files may not be committed. The indexer image carries `corpus/fetch.py` and
+The FAST-NUCES files may not be committed. The indexer image carries `corpus/fetch.py`, the tracked `corpus/MANIFEST.md`, and
 `corpus/sources.yaml`; the Job's init container runs `fetch.py --dest /corpus` onto the
 `corpus` PVC (one request at a time, a 2 s pause, files already on the volume are reused),
 then the indexer reads `/corpus`. In CI the corpus is the three fixture documents baked into
@@ -331,3 +331,19 @@ embeddings and the stub provider. The fixture's hostel question scores 0.559, un
 floor, so abstention is tested without a model. The fixture golden set's sections are
 produced exactly by the chunker; `test_fixture_sections_match_the_golden_set_exactly`
 guards this.
+
+### Result validation and page spans
+
+The evaluator reports recall@3 and recall@5 both overall and by question type. A page-qualified gold
+label also requires the page to lie in the retrieved chunk's inclusive page span. Older chunks
+provide a single page. Decimal strings in JSONL are normalized to positive page integers.
+
+MRR uses the first matching retrieval rank. nDCG@5 counts each distinct gold label and retrieved
+chunk once, and uses augmenting paths to match overlapping labels without changing higher-ranked
+hits. The original A02 recall definition remains unchanged. Both latency percentiles measure
+end-to-end API requests.
+
+The candidate and baseline must match the golden question IDs, abstention flags, and sample counts
+before threshold scoring. The gate requires recall, citation, and abstention measurements. Its A02
+thresholds are a maximum recall@5 drop of 0.05, citation validity of at least 0.95, and correct
+abstention for every must-abstain question. A failing candidate never updates the baseline.

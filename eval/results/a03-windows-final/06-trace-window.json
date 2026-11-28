@@ -1,0 +1,19 @@
+{
+  "start": "2026-11-27T20:38:30.528051+00:00",
+  "until": "2026-11-27T20:38:35.655715+00:00",
+  "queries": 3,
+  "top1_score_distribution": {
+    "0.6_to_0.8": 2,
+    "below_0.4": 1
+  },
+  "top1_p50": 0.667813,
+  "abstention_rate": 0.3333333333333333,
+  "cache_hit_rate": 0.0,
+  "injected_passages": 2,
+  "p95_ms": {
+    "embed": 0.3,
+    "generate": 6.6,
+    "retrieve": 6.1,
+    "total": 11.2
+  }
+}
