@@ -298,6 +298,9 @@ def _manual(path: Path | None, rows: list[dict]) -> tuple[float | None, int]:
         if (key in seen or not response or not response["answered_from_context"]
                 or type(item.get("faithful")) is not bool or not item.get("reviewer")
                 or not item.get("rationale")
+                or item.get("review_provenance") == "ai_draft"
+                or item.get("human_confirmed") is False
+                or str(item.get("reviewer", "")).lower().startswith("ai-assisted")
                 or hashlib.sha256(response["answer"].encode()).hexdigest()
                 != item.get("answer_sha256") or response["citations"] != item.get("citations")):
             raise ValueError(f"missing, duplicate or mismatched human review for {key}")
