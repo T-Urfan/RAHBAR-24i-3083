@@ -59,7 +59,7 @@ jobs:
       - name: pytest indexer (coverage gate 60%)
         run: cd indexer && pytest -q -rs --cov=pipeline --cov-report=term --cov-fail-under=60
       - name: pytest eval and corpus
-        run: pytest -q -rs eval corpus
+        run: python -m pytest -q -rs eval corpus
 
   # The real OCR test, with the native Tesseract binary. Tesseract comes from conda-forge,
   # not from the runner's Ubuntu apt mirrors (their DNS failed on our CI runs).
