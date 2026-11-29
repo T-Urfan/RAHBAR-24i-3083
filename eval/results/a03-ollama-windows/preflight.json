@@ -1,0 +1,14 @@
+﻿{
+    "checked":  "2026-11-28T01:58:09.0740404+05:00",
+    "ollama_version":  "ollama version is 0.40.17",
+    "model_directory":  "D:\\OllamaModels",
+    "d_free_bytes":  121317830656,
+    "c_free_bytes":  4121075712,
+    "ram_visible_kib":  16519124,
+    "ram_free_kib":  2501876,
+    "virtual_free_kib":  5598632,
+    "registry_models":  {
+                            "llama3.2:3b":  "2.0 GB",
+                            "nomic-embed-text":  "274 MB"
+                        }
+}

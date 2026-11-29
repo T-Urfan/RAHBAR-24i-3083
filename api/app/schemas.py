@@ -22,9 +22,11 @@ class Passage(BaseModel):
 
     chunk_id: str
     text: str
+    document_id: str | None = None
     source: str
     section: str
     page: int | None = None
+    page_end: int | None = None
     score: float = Field(description="Similarity, higher is closer (1 - cosine distance).")
     doc_version: str | None = None
     superseded: bool = False
@@ -51,9 +53,11 @@ class RetrievedRef(BaseModel):
     """What the response says was retrieved. eval/run_eval.py scores against this."""
 
     chunk_id: str
+    document_id: str | None = None
     source: str
     section: str
     page: int | None = None
+    page_end: int | None = None
     score: float
     doc_version: str | None = None
     superseded: bool = False
@@ -73,3 +77,4 @@ class AskResponse(BaseModel):
     # Additive (ADR 0003): true when this answer came from the semantic cache. The UI
     # shows a cache chip for it.
     cached: bool = False
+    trace_id: str | None = None

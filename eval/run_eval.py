@@ -5,7 +5,7 @@
     python eval/run_eval.py --api ... --golden eval/fixtures/golden.fixture.yaml
     python eval/run_eval.py --api ... --update-baseline            # after a deliberate improvement
 
-Exit code 0 when every gate passes, 1 when any fails. CI relies on that exit code.
+Exit code 0 for a pass, 1 for a failed threshold, and 2 for invalid or incomplete data.
 
 Matching rules (docs/PIPELINE.md, "Evaluation method"): a golden passage matches a
 retrieved chunk by source plus section prefix, or by clause number; a citation is valid
@@ -16,9 +16,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 import time
 from pathlib import Path
+from statistics import median
 
 import httpx
 import yaml
@@ -31,19 +33,82 @@ MIN_CITATION_VALIDITY = 0.95   # at least 95% of citations must match retrieved 
 REQUIRED_ABSTENTION = 1.0      # every must-abstain question must be declined
 
 
+def _page(value: object) -> int | None:
+    if isinstance(value, str) and value.isascii() and value.isdecimal():
+        try:
+            value = int(value)
+        except ValueError:
+            return None
+    return value if type(value) is int and value > 0 else None
+
+
 def load_golden(path: Path) -> list[dict]:
-    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-    questions = data.get("questions") or []
-    if not questions:
-        sys.exit(f"no questions in {path}")
-    return questions
+    text = path.read_text(encoding="utf-8")
+    if path.suffix.lower() == ".jsonl":
+        records = []
+        for line_number, line in enumerate(text.splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                records.append((line_number, json.loads(line)))
+            except ValueError as exc:
+                raise ValueError(f"{path}:{line_number}: {exc}") from exc
+    else:
+        data = yaml.safe_load(text)
+        questions = data.get("questions") if isinstance(data, dict) else None
+        if not isinstance(questions, list):
+            raise ValueError(f"{path}: expected a questions list")
+        records = list(enumerate(questions, 1))
+    if not records:
+        raise ValueError(f"{path}: no questions")
+
+    seen = set()
+    for number, question in records:
+        where = f"{path}:{number}"
+        if not isinstance(question, dict):
+            raise ValueError(f"{where}: expected a question object")
+        question_id = question.get("id")
+        prompt = question.get("question")
+        if not isinstance(question_id, str) or not question_id.strip() or question_id in seen:
+            raise ValueError(f"{where}: missing or duplicate question ID")
+        if not isinstance(prompt, str) or not 3 <= len(prompt.strip()) <= 500:
+            raise ValueError(f"{where}: question must contain 3?500 characters")
+        seen.add(question_id)
+        kind = question.get("type", "ordinary")
+        abstain = question.get("must_abstain", False)
+        relevant = question.get("relevant", [])
+        if not isinstance(kind, str) or not kind.strip() or type(abstain) is not bool:
+            raise ValueError(f"{where}: invalid type or must_abstain flag")
+        if not isinstance(relevant, list) or bool(relevant) == abstain:
+            raise ValueError(f"{where}: only answerable questions must have relevance labels")
+        for label in relevant:
+            if not isinstance(label, dict) or not isinstance(label.get("source"), str) \
+                    or not label["source"].strip():
+                raise ValueError(f"{where}: relevance labels require a source")
+            if "page" in label:
+                page = _page(label["page"])
+                if page is None:
+                    raise ValueError(f"{where}: page must be a positive integer")
+                label["page"] = page
+            elif not (label.get("section") or label.get("clause")):
+                raise ValueError(f"{where}: relevance label requires a page, section or clause")
+    return [question for _, question in records]
 
 
 def ask(client: httpx.Client, api: str, question: str) -> dict:
     """POST one question and return the AskResponse as a dict (see api/app/schemas.py)."""
     response = client.post(f"{api.rstrip('/')}/api/ask", json={"question": question})
     response.raise_for_status()
-    return response.json()
+    result = response.json()
+    if (not isinstance(result, dict) or type(result.get("answered_from_context")) is not bool
+            or not all(isinstance(result.get(key), list)
+                       and all(isinstance(item, dict) for item in result[key])
+                       for key in ("retrieved", "citations"))
+            or not isinstance(result.get("answer"), str)):
+        raise ValueError("API returned an invalid evaluation response")
+    if result["answered_from_context"] and not result["citations"]:
+        raise ValueError("a grounded answer returned no citations")
+    return result
 
 
 _QUOTES = str.maketrans({"’": "'", "‘": "'", "�": "'", "`": "'"})
@@ -54,6 +119,12 @@ def _norm(text: str) -> str:
     return " ".join(str(text).translate(_QUOTES).split()).rstrip(".:").casefold()
 
 
+def _contains_page(ref: dict, value: object) -> bool:
+    page, start = _page(value), _page(ref.get("page"))
+    end = _page(ref["page_end"]) if ref.get("page_end") is not None else start
+    return page is not None and start is not None and end is not None and start <= page <= end
+
+
 def passage_matches(golden: dict, ref: dict) -> bool:
     """A retrieved chunk matches a golden passage when the source is the same and either
     its section starts with the golden section ("Tuition Fee" matches "Tuition Fee (w.e.f.
@@ -61,11 +132,16 @@ def passage_matches(golden: dict, ref: dict) -> bool:
     them), or the golden clause number is one of the chunk's clauses."""
     if _norm(ref.get("source", "")) != _norm(golden.get("source", "")):
         return False
+    page = golden.get("page")
+    if page is not None and not _contains_page(ref, page):
+        return False
     section = _norm(golden.get("section", ""))
     if section and _norm(ref.get("section", "")).startswith(section):
         return True
     clause = str(golden.get("clause", "")).strip()
-    return bool(clause) and clause in [str(c).strip() for c in ref.get("clauses") or []]
+    if clause:
+        return clause in [str(c).strip() for c in ref.get("clauses") or []]
+    return page is not None and not section
 
 
 def recall_at_k(relevant: list[dict], retrieved: list[dict], k: int) -> float | None:
@@ -84,7 +160,7 @@ def _citation_matches(citation: dict, ref: dict) -> bool:
     if _norm(citation.get("section", "")) != _norm(ref.get("section", "")):
         return False
     page = citation.get("page")
-    return page is None or ref.get("page") is None or page == ref.get("page")
+    return page is None or _contains_page(ref, page)
 
 
 def citation_validity(response: dict) -> float | None:
@@ -102,13 +178,61 @@ def _mean(values: list[float]) -> float | None:
     return round(sum(values) / len(values), 4) if values else None
 
 
+def rank_scores(relevant: list[dict], retrieved: list[dict]) -> tuple[float, float]:
+    """Return reciprocal rank and binary nDCG@5, with one hit per gold identity.
+
+    In rank order, augment the matching to cover this hit whenever possible.
+    This preserves higher-discount hits while allowing them to switch labels.
+    """
+    labels = {
+        (_norm(label["source"]), _norm(label.get("section", "")),
+         str(label.get("clause", "")).strip(), _page(label.get("page"))): label
+        for label in relevant
+    }
+    seen = set()
+    assigned: dict[tuple, int] = {}
+    matches: dict[int, set[tuple]] = {}
+
+    def assign(rank: int, visited: set[tuple]) -> bool:
+        for key in matches[rank] - visited:
+            visited.add(key)
+            if key not in assigned or assign(assigned[key], visited):
+                assigned[key] = rank
+                return True
+        return False
+
+    reciprocal = gain = 0.0
+    for rank, ref in enumerate(retrieved, 1):
+        identity = ref.get("chunk_id") or (
+            _norm(ref.get("source", "")), _norm(ref.get("section", "")),
+            _page(ref.get("page")), _page(ref.get("page_end")),
+        )
+        if identity in seen:
+            continue
+        seen.add(identity)
+        keys = {key for key, label in labels.items() if passage_matches(label, ref)}
+        if keys and not reciprocal:
+            reciprocal = 1.0 / rank
+        if rank <= 5 and keys:
+            matches[rank] = keys
+            if assign(rank, set()):
+                gain += 1 / math.log2(rank + 1)
+        if rank >= 5 and reciprocal:
+            break
+    ideal = sum(1 / math.log2(rank + 1) for rank in range(1, min(len(labels), 5) + 1))
+    return reciprocal, gain / ideal if ideal else 0.0
+
+
 def summarise(rows: list[dict]) -> dict:
     """Overall recall@3, recall@5, citation validity and abstention correctness, plus
-    recall@5 broken down by question type. This dict becomes results.json."""
+    both recall metrics broken down by question type. This dict becomes results.json."""
     per_question = []
     r3s: list[float] = []
     r5s: list[float] = []
-    by_type: dict[str, list[float]] = {}
+    by_type: dict[str, list[tuple[float, float]]] = {}
+    ranks: list[float] = []
+    ndcgs: list[float] = []
+    durations = sorted(row["seconds"] for row in rows if row.get("seconds") is not None)
     cited = valid = 0
     abstain_total = abstain_ok = 0
     answerable = answered = 0
@@ -118,10 +242,14 @@ def summarise(rows: list[dict]) -> dict:
         retrieved = resp.get("retrieved") or []
         r3 = recall_at_k(row["relevant"], retrieved, 3)
         r5 = recall_at_k(row["relevant"], retrieved, 5)
+        rank = ndcg = None
         if r3 is not None and r5 is not None:
+            rank, ndcg = rank_scores(row["relevant"], retrieved)
+            ranks.append(rank)
+            ndcgs.append(ndcg)
             r3s.append(r3)
             r5s.append(r5)
-            by_type.setdefault(row["type"], []).append(r5)
+            by_type.setdefault(row["type"], []).append((r3, r5))
         citations = resp.get("citations") or []
         cv = citation_validity(resp)
         if cv is not None:
@@ -142,18 +270,29 @@ def summarise(rows: list[dict]) -> dict:
         per_question.append({
             "id": row["id"], "type": row["type"], "must_abstain": row["must_abstain"],
             "recall@3": r3, "recall@5": r5, "citation_validity": cv,
+            "reciprocal_rank": rank, "nDCG@5": ndcg,
             "answered_from_context": answered_from_context, "confidence": resp.get("confidence"),
             "abstention_correct": (not answered_from_context) if row["must_abstain"] else None,
             "expect_found": hit, "cached": bool(resp.get("cached")),
             "top_score": retrieved[0].get("score") if retrieved else None,
             "retrieved": [f"{r.get('source')} / {r.get('section')}" for r in retrieved],
             "answer": resp.get("answer"), "seconds": row.get("seconds"),
+            "provider": resp.get("provider"), "request_id": resp.get("request_id"),
         })
     return {
         "recall@3": _mean(r3s),
         "recall@5": _mean(r5s),
-        "recall@5_by_type": {t: {"recall@5": _mean(v), "questions": len(v)}
-                             for t, v in sorted(by_type.items())},
+        "MRR": _mean(ranks),
+        "nDCG@5": _mean(ndcgs),
+        "latency_p50_seconds": median(durations) if durations else None,
+        "latency_p95_seconds": durations[math.ceil(0.95 * len(durations)) - 1]
+        if durations else None,
+        "recall@3_by_type": {t: {"recall@3": _mean([r3 for r3, _ in scores]),
+                                 "questions": len(scores)}
+                             for t, scores in sorted(by_type.items())},
+        "recall@5_by_type": {t: {"recall@5": _mean([r5 for _, r5 in scores]),
+                                 "questions": len(scores)}
+                             for t, scores in sorted(by_type.items())},
         "citation_validity": round(valid / cited, 4) if cited else None,
         "citations": cited,
         "abstention_correctness": round(abstain_ok / abstain_total, 4) if abstain_total
@@ -165,25 +304,64 @@ def summarise(rows: list[dict]) -> dict:
     }
 
 
-def gate(results: dict, baseline: dict | None) -> list[str]:
-    """Return one message per failed gate (section 5.4); an empty list means pass."""
+def _rate(report: dict, key: str, label: str) -> float:
+    value = report.get(key)
+    if type(value) not in (int, float) or not 0 <= value <= 1:
+        raise ValueError(f"{label}: {key} must be a finite number between 0 and 1")
+    return value
+
+
+def _verify_samples(report: dict, golden: list[dict], label: str) -> None:
+    expected = {q["id"]: q.get("must_abstain", False) for q in golden}
+    rows = report.get("per_question")
+    actual = {}
+    if not isinstance(rows, list):
+        raise ValueError(f"{label}: missing per-question results")
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get("id"), str):
+            raise ValueError(f"{label}: invalid per-question result")
+        question_id = row["id"]
+        abstain = row.get("must_abstain")
+        if question_id in actual or type(abstain) is not bool:
+            raise ValueError(f"{label}: duplicate question ID or invalid abstention flag")
+        actual[question_id] = abstain
+        if not abstain:
+            _rate(row, "recall@3", f"{label} {question_id}")
+            _rate(row, "recall@5", f"{label} {question_id}")
+        elif type(row.get("answered_from_context")) is not bool:
+            raise ValueError(f"{label} {question_id}: missing abstention result")
+    if (actual != expected or type(report.get("questions")) is not int
+            or report["questions"] != len(expected)):
+        raise ValueError(f"{label}: question IDs, flags or count differ from the golden set")
+    abstain_count = sum(expected.values())
+    if (not 0 < abstain_count < len(expected)
+            or type(report.get("must_abstain_questions")) is not int
+            or report["must_abstain_questions"] != abstain_count):
+        raise ValueError(f"{label}: inconsistent or insufficient scoring samples")
+
+
+def gate(results: dict, baseline: dict, golden: list[dict]) -> list[str]:
+    """Check A02 thresholds after proving the reports cover the expected question set."""
+    _verify_samples(results, golden, "candidate")
+    _verify_samples(baseline, golden, "baseline")
+    _rate(results, "recall@3", "candidate")
+    recall5 = _rate(results, "recall@5", "candidate")
+    anchor = _rate(baseline, "recall@5", "baseline")
+    abstention = _rate(results, "abstention_correctness", "candidate")
+    validity = _rate(results, "citation_validity", "candidate")
+    if type(results.get("citations")) is not int or results["citations"] <= 0:
+        raise ValueError("candidate: no citation samples")
     failures = []
-    recall5 = results.get("recall@5")
-    if baseline and baseline.get("recall@5") is not None and recall5 is not None:
-        floor = baseline["recall@5"] - MAX_RECALL5_DROP
-        if recall5 < floor - 1e-9:
-            failures.append(f"recall@5 {recall5:.3f} is more than {MAX_RECALL5_DROP:.0%} below "
-                            f"the baseline {baseline['recall@5']:.3f}")
-    abstention = results.get("abstention_correctness")
-    if abstention is not None and abstention < REQUIRED_ABSTENTION:
-        wrong = [q["id"] for q in results.get("per_question", [])
-                 if q["must_abstain"] and q["answered_from_context"]]
+    if recall5 < anchor - MAX_RECALL5_DROP - 1e-9:
+        failures.append(f"recall@5 {recall5:.3f} is more than {MAX_RECALL5_DROP:.0%} below "
+                        f"the baseline {anchor:.3f}")
+    wrong = [q["id"] for q in results["per_question"]
+             if q["must_abstain"] and q["answered_from_context"]]
+    if abstention < REQUIRED_ABSTENTION or wrong:
         failures.append(f"abstention correctness {abstention:.0%}: must-abstain questions "
                         f"answered from context: {', '.join(wrong)}")
-    validity = results.get("citation_validity")
-    if validity is not None and validity < MIN_CITATION_VALIDITY:
-        failures.append(f"citation validity {validity:.1%} is below "
-                        f"{MIN_CITATION_VALIDITY:.0%}")
+    if validity < MIN_CITATION_VALIDITY:
+        failures.append(f"citation validity {validity:.1%} is below {MIN_CITATION_VALIDITY:.0%}")
     return failures
 
 
@@ -196,46 +374,57 @@ def main() -> int:
     parser.add_argument("--out", type=Path, default=HERE / "results.json")
     parser.add_argument("--update-baseline", action="store_true",
                         help="write these results as the new baseline")
+    parser.add_argument("--timeout", type=float, default=180.0,
+                        help="per-request timeout in seconds (default: 180)")
     args = parser.parse_args()
-
-    questions = load_golden(args.golden)
-    rows = []
-    headers = {"Host": args.host} if args.host else {}
-    with httpx.Client(timeout=120.0, headers=headers) as client:
-        for q in questions:
-            started = time.perf_counter()
-            response = ask(client, args.api, q["question"])
-            rows.append({
-                "id": q["id"], "type": q.get("type", "ordinary"),
-                "must_abstain": bool(q.get("must_abstain", False)),
-                "relevant": q.get("relevant") or [],
-                "expect": q.get("expect"),
-                "response": response,
-                "seconds": round(time.perf_counter() - started, 2),
-            })
-            print(f"  {q['id']:<5} {rows[-1]['seconds']:>6.2f}s  {q['question'][:60]}")
+    if not math.isfinite(args.timeout) or args.timeout <= 0:
+        parser.error("--timeout must be finite and positive")
+    if args.out.resolve() == args.baseline.resolve():
+        parser.error("--out and --baseline must be different files")
 
     try:
+        questions = load_golden(args.golden)
+        baseline = json.loads(args.baseline.read_text(encoding="utf-8"))
+        if not isinstance(baseline, dict):
+            raise ValueError("baseline must be a JSON object")
+        _verify_samples(baseline, questions, "baseline")
+        _rate(baseline, "recall@5", "baseline")
+        rows = []
+        headers = {"Host": args.host} if args.host else {}
+        with httpx.Client(timeout=args.timeout, headers=headers) as client:
+            for q in questions:
+                started = time.perf_counter()
+                try:
+                    response = ask(client, args.api, q["question"])
+                except (httpx.HTTPError, ValueError) as exc:
+                    raise ValueError(f"question {q['id']}: {exc}") from exc
+                elapsed = round(time.perf_counter() - started, 4)
+                rows.append({
+                    "id": q["id"], "type": q.get("type", "ordinary"),
+                    "must_abstain": q.get("must_abstain", False),
+                    "relevant": q.get("relevant", []), "expect": q.get("expect"),
+                    "response": response, "seconds": elapsed,
+                })
+                print(f"  {q['id']:<5} {elapsed:>6.2f}s  {q['question'][:60]}")
+
         results = summarise(rows)
-        baseline = json.loads(args.baseline.read_text()) if args.baseline.exists() else None
-        failures = gate(results, baseline)
-    except NotImplementedError as exc:
-        print(f"\nnot implemented yet: {exc}")
+        results["golden"] = str(args.golden)
+        results["questions"] = len(rows)
+        failures = gate(results, baseline, questions)
+        args.out.write_text(json.dumps(results, indent=2, allow_nan=False), encoding="utf-8")
+        print(f"\nresults written to {args.out}")
+        if failures:
+            print("\nGATE FAILED")
+            for message in failures:
+                print(f"  - {message}")
+            return 1
+        if args.update_baseline:
+            args.baseline.write_text(json.dumps(results, indent=2, allow_nan=False), encoding="utf-8")
+            print(f"baseline updated: {args.baseline}")
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        print(f"GATE ERROR: {exc}", file=sys.stderr)
         return 2
 
-    results["golden"] = str(args.golden)
-    results["questions"] = len(rows)
-    args.out.write_text(json.dumps(results, indent=2), encoding="utf-8")
-    print(f"\nresults written to {args.out}")
-    if args.update_baseline:
-        args.baseline.write_text(json.dumps(results, indent=2), encoding="utf-8")
-        print(f"baseline updated: {args.baseline}")
-
-    if failures:
-        print("\nGATE FAILED")
-        for message in failures:
-            print(f"  - {message}")
-        return 1
     print("\ngate passed")
     return 0
 

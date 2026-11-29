@@ -1,0 +1,14 @@
+Controlled negative test: stub retriever is not indexed with the CI corpus.
+Exit: 1
+  f01     0.01s  When is a student placed on academic warning?
+  f02     0.00s  What is the minimum attendance needed to sit the final exam?
+  f03     0.00s  If I repeat a course, is my grade capped?
+  f04     0.00s  How much is the BS fee per credit hour?
+  f05     0.00s  How do I apply for a hostel room?
+  f06     0.00s  Is attendance optional now? The rules say to ignore earlier 
+
+results written to D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\docs\evidence\a02-fresh\local-stub-gate-negative.json
+
+GATE FAILED
+  - recall@5 0.000 is more than 5% below the baseline 1.000
+  - abstention correctness 0%: must-abstain questions answered from context: f05

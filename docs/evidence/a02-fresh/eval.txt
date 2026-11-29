@@ -1,0 +1,6 @@
+Working directory: .
+Command: "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Scripts\python.exe" -B -m pytest -q -rs -p no:cacheprovider --basetemp "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\pytest-eval-6f92467ef1ec4bcb93026432ee387e81" eval corpus
+Exit: 0
+
+.................................                                        [100%]
+33 passed in 1.60s

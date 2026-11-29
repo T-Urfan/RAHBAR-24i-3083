@@ -42,7 +42,7 @@ jobs:
         run: |
           (cd api && pytest -q -rs --cov=app --cov-fail-under=60)
           (cd indexer && pytest -q -rs --cov=pipeline --cov-fail-under=60)
-          pytest -q -rs eval
+          python -m pytest -q -rs eval corpus
 
   # Same as ci.yml: Tesseract from conda-forge, the real scanned-PDF OCR test must run.
   ocr:
@@ -123,7 +123,20 @@ jobs:
           rm kustomize
           kubectl kustomize . | grep -E "image: .*rahbar-(api|ui|indexer)" | sort -u
       - name: Deploy
-        run: kubectl apply -k k8s/overlays/ci
+        run: |
+          # The Ingress controller can be available before its webhook accepts requests.
+          for attempt in $(seq 1 30); do
+            if output=$(kubectl apply -k k8s/overlays/ci 2>&1); then
+              printf '%s\n' "$output"
+              exit 0
+            fi
+            printf '%s\n' "$output" >&2
+            if ! grep -Fq 'failed calling webhook "validate.nginx.ingress.kubernetes.io"' <<<"$output"; then
+              exit 1
+            fi
+            if [ "$attempt" -lt 30 ]; then sleep 5; fi
+          done
+          exit 1
       - name: Wait for the rollout
         run: |
           kubectl -n rahbar rollout status statefulset/chroma --timeout=300s

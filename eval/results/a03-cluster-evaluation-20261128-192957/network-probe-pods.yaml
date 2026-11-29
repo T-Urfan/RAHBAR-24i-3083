@@ -1,0 +1,54 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: a03-netprobe-allowed
+  namespace: rahbar-handoff-a03
+  labels:
+    app.kubernetes.io/name: ragops-evaluator
+spec:
+  restartPolicy: Never
+  automountServiceAccountToken: false
+  containers:
+    - name: probe
+      image: rahbar-eval:a03-handoff
+      imagePullPolicy: Never
+      command:
+        - python
+        - -c
+        - |
+          import httpx
+          response = httpx.get('http://api:8000/readyz', timeout=5)
+          print(f'ALLOWED status={response.status_code}', flush=True)
+          assert response.status_code == 200
+      resources:
+        requests: {cpu: 10m, memory: 32Mi}
+        limits: {cpu: 100m, memory: 96Mi}
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: a03-netprobe-denied
+  namespace: rahbar-handoff-a03
+  labels:
+    app.kubernetes.io/name: a03-untrusted-probe
+spec:
+  restartPolicy: Never
+  automountServiceAccountToken: false
+  containers:
+    - name: probe
+      image: rahbar-eval:a03-handoff
+      imagePullPolicy: Never
+      command:
+        - python
+        - -c
+        - |
+          import httpx
+          try:
+              response = httpx.get('http://api:8000/readyz', timeout=5)
+          except httpx.RequestError as error:
+              print(f'BLOCKED {type(error).__name__}', flush=True)
+          else:
+              raise SystemExit(f'UNEXPECTED status={response.status_code}')
+      resources:
+        requests: {cpu: 10m, memory: 32Mi}
+        limits: {cpu: 100m, memory: 96Mi}

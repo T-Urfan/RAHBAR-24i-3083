@@ -7,3 +7,10 @@
 *.pdf binary
 *.png binary
 *.jpg binary
+
+# Preserve exact bytes of recorded evidence and hash-pinned evaluation inputs.
+/eval/results/** -text
+/docs/evidence/** -text
+/traces/** -text
+/eval/golden.jsonl -text
+/eval/a03-data/** -text

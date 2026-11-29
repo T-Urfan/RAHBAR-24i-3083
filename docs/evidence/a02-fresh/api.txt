@@ -1,0 +1,49 @@
+Working directory: api
+Command: "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Scripts\python.exe" -B -m pytest -q -rs -p no:cacheprovider --basetemp "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\pytest-api-93c28f1de52b42679a06ba4da4ac4681" --cov=app --cov-fail-under=60
+Exit: 0
+
+........................................................................ [ 51%]
+...................................................................      [100%]
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                            Stmts   Miss  Cover
+---------------------------------------------------
+app\__init__.py                     0      0   100%
+app\config.py                      68      3    96%
+app\logjson.py                     25      1    96%
+app\main.py                        61      3    95%
+app\providers\__init__.py           0      0   100%
+app\providers\llm\__init__.py      15      2    87%
+app\providers\llm\base.py           7      0   100%
+app\providers\llm\hosted.py        31      0   100%
+app\providers\llm\ollama.py        27      0   100%
+app\providers\llm\stub.py           9      1    89%
+app\retrieval\__init__.py          11      1    91%
+app\retrieval\base.py               6      0   100%
+app\retrieval\chroma.py           132      1    99%
+app\retrieval\stub.py               7      0   100%
+app\routes\__init__.py              0      0   100%
+app\routes\ask.py                  11      0   100%
+app\routes\health.py               12      0   100%
+app\routes\metrics.py              29      0   100%
+app\schemas.py                     45      0   100%
+app\services\__init__.py            0      0   100%
+app\services\answer.py            152      3    98%
+app\services\cache.py             106      2    98%
+app\services\citations.py          38      1    97%
+app\services\embedding.py          56      0   100%
+app\services\pin.py                13      1    92%
+app\services\prompt.py             23      0   100%
+app\services\readiness.py          71      0   100%
+app\services\versioning.py          9      0   100%
+---------------------------------------------------
+TOTAL                             964     19    98%
+Required test coverage of 60% reached. Total coverage: 98.03%
+139 passed, 1 warning in 23.13s

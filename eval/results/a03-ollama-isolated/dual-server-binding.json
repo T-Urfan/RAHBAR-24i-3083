@@ -1,0 +1,15 @@
+﻿{
+    "checked":  "2026-11-28T02:40:54.9177399+05:00",
+    "process_id":  53196,
+    "address":  "127.0.0.1",
+    "port":  11435,
+    "storage_from_server_log":  "OLLAMA_MODELS:D:\\\\OllamaModels",
+    "isolated_model_names":  [
+                                 "llama3.2:3b",
+                                 "nomic-embed-text:latest"
+                             ],
+    "established_existing_service_pid":  4012,
+    "existing_inventory":  [
+
+                           ]
+}

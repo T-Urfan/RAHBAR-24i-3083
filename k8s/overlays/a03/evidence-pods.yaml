@@ -1,0 +1,37 @@
+# Operator access to PVCs for uploading inputs/reviews and exporting evidence.
+# No Service, Chroma permission, token, or egress. Intended for an isolated demo namespace.
+apiVersion: v1
+kind: Pod
+metadata: {name: ragops-files, namespace: rahbar}
+spec:
+  automountServiceAccountToken: false
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 10001
+    runAsGroup: 10001
+    fsGroup: 10001
+    fsGroupChangePolicy: OnRootMismatch
+    seccompProfile: {type: RuntimeDefault}
+  containers:
+    - name: files
+      image: rahbar-indexer:dev
+      imagePullPolicy: IfNotPresent
+      command: [sleep, "infinity"]
+      resources:
+        requests: {cpu: 20m, memory: 32Mi}
+        limits: {cpu: 100m, memory: 96Mi}
+      securityContext:
+        allowPrivilegeEscalation: false
+        readOnlyRootFilesystem: true
+        capabilities: {drop: [ALL]}
+      volumeMounts:
+        - {name: lake, mountPath: /lake}
+        - {name: results, mountPath: /results}
+        - {name: traces, mountPath: /traces, readOnly: true}
+  volumes:
+    - name: lake
+      persistentVolumeClaim: {claimName: ragops-lake}
+    - name: results
+      persistentVolumeClaim: {claimName: ragops-results}
+    - name: traces
+      persistentVolumeClaim: {claimName: ragops-traces}

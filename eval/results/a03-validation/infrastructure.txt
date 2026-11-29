@@ -1,0 +1,27 @@
+﻿
+docker : failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is 
+correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file 
+specified.
+At line:3 char:8
++ $out=@(docker info --format '{{.ServerVersion}}' 2>&1; kubectl config ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (failed to conne...file specified.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+kubectl : error: current-context is not set
+At line:3 char:56
++ ... {{.ServerVersion}}' 2>&1; kubectl config current-context 2>&1; kubect ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: current-context is not set:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+kubectl : Unable to connect to the server: dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it.
+At line:3 char:93
++ ... ntext 2>&1; kubectl get --raw /version --request-timeout=4s 2>&1; oll ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Unable to conne...ely refused it.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ollama version is 0.40.17
+NAME    ID    SIZE    MODIFIED 

@@ -1,0 +1,77 @@
+﻿NAME                                READY   STATUS      RESTARTS      AGE
+pod/api-57b868b654-5xq7v            1/1     Running     0             12m
+pod/api-57b868b654-cfmqw            1/1     Running     0             12m
+pod/api-57b868b654-wl4n2            1/1     Running     0             12m
+pod/api-candidate-747ccdd78-7pk2b   1/1     Running     0             19m
+pod/chroma-0                        1/1     Running     2 (35m ago)   152m
+pod/ingest-a-1-wbxhb                0/1     Error       0             152m
+pod/ragops-eval-batch-b-njztv       0/1     Error       0             17m
+pod/ragops-eval-jbmzf               0/1     Error       0             144m
+pod/ragops-eval-model-1-5twnf       0/1     Error       0             24m
+pod/ragops-eval-retry-qgvfz         0/1     Error       0             143m
+pod/ragops-eval-strict-2-4bfxn      0/1     Error       0             9m15s
+pod/ragops-files                    1/1     Running     3 (35m ago)   3h3m
+pod/redis-55c877bcfd-gkcg9          1/1     Running     2 (35m ago)   152m
+pod/shadow-a-sdmnz                  0/1     Completed   0             148m
+pod/shadow-b-wkn72                  0/1     Completed   0             20m
+pod/ui-54c6896f48-g5ljm             1/1     Running     3 (17m ago)   152m
+
+NAME                    TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/api             ClusterIP   10.104.91.231    <none>        8000/TCP   152m
+service/api-candidate   ClusterIP   10.110.112.215   <none>        8000/TCP   152m
+service/chroma          ClusterIP   10.102.111.189   <none>        8000/TCP   152m
+service/redis           ClusterIP   10.110.0.201     <none>        6379/TCP   152m
+service/ui              ClusterIP   10.100.81.190    <none>        8080/TCP   152m
+
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api             3/3     3            3           152m
+deployment.apps/api-candidate   1/1     1            1           152m
+deployment.apps/redis           1/1     1            1           152m
+deployment.apps/ui              1/1     1            1           152m
+
+NAME                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/api-56b86bf9fc             0         0         0       152m
+replicaset.apps/api-579557599              0         0         0       12m
+replicaset.apps/api-57b868b654             3         3         3       33m
+replicaset.apps/api-7985c4d548             0         0         0       147m
+replicaset.apps/api-candidate-55989d77c    0         0         0       147m
+replicaset.apps/api-candidate-7479f97cc5   0         0         0       152m
+replicaset.apps/api-candidate-747ccdd78    1         1         1       19m
+replicaset.apps/api-candidate-7f5bf94b59   0         0         0       148m
+replicaset.apps/api-df9bd656b              0         0         0       149m
+replicaset.apps/redis-55c877bcfd           1         1         1       152m
+replicaset.apps/ui-54c6896f48              1         1         1       152m
+
+NAME                      READY   AGE
+statefulset.apps/chroma   1/1     152m
+
+NAME                                      REFERENCE        TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/api   Deployment/api   cpu: 4%/70%   3         3         3          152m
+
+NAME                          SCHEDULE     TIMEZONE   SUSPEND   ACTIVE   LAST SCHEDULE   AGE
+cronjob.batch/ragops-eval     15 5 * * *   <none>     True      0        <none>          152m
+cronjob.batch/ragops-ingest   15 3 * * *   <none>     True      0        <none>          152m
+
+NAME                             STATUS     COMPLETIONS   DURATION   AGE
+job.batch/ingest-a-1             Failed     0/1           152m       152m
+job.batch/ragops-eval            Failed     0/1           144m       144m
+job.batch/ragops-eval-batch-b    Failed     0/1           17m        17m
+job.batch/ragops-eval-model-1    Failed     0/1           24m        24m
+job.batch/ragops-eval-retry      Failed     0/1           143m       143m
+job.batch/ragops-eval-strict-2   Failed     0/1           9m15s      9m15s
+job.batch/shadow-a               Complete   1/1           9s         148m
+job.batch/shadow-b               Complete   1/1           14s        20m
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/corpus           Bound    pvc-86f58dee-e0b0-4ce3-99ef-2028e1f113fd   1Gi        RWO            standard       <unset>                 152m
+persistentvolumeclaim/data-chroma-0    Bound    pvc-7b033fad-2c02-4aa3-9e02-4b5185628f0b   2Gi        RWO            standard       <unset>                 152m
+persistentvolumeclaim/ragops-lake      Bound    pvc-c504918d-0688-4e0a-9aa3-33065ac1f9c7   2Gi        RWO            standard       <unset>                 3h3m
+persistentvolumeclaim/ragops-results   Bound    pvc-5ac66f41-2cb4-4b9d-b2d8-f3225714ddf9   1Gi        RWO            standard       <unset>                 3h3m
+persistentvolumeclaim/ragops-traces    Bound    pvc-188b1c5a-cca8-4de0-8179-5d04e0ac0721   1Gi        RWO            standard       <unset>                 3h3m
+persistentvolumeclaim/redis-data       Bound    pvc-2722fb42-2ad6-402a-8f7d-4ae6b1473e05   1Gi        RWO            standard       <unset>                 152m
+
+NAME                         DATA   AGE
+configmap/kube-root-ca.crt   1      3h3m
+configmap/ragops-policy      1      152m
+configmap/ragops-release     5      152m
+configmap/rahbar-config      21     152m

@@ -1,0 +1,16 @@
+{
+  "version": "0.40.17",
+  "health_http": 200,
+  "installed_models": [],
+  "required_models": {
+    "nomic-embed-text": {
+      "show_http": 404,
+      "installed": false
+    },
+    "llama3.2:3b": {
+      "show_http": 404,
+      "installed": false
+    }
+  },
+  "scope": "version, inventory, and local model metadata checks"
+}

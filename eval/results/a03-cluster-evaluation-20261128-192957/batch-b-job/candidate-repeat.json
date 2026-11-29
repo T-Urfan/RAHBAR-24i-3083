@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-11-28T16:40:45.202112+00:00",
+  "first_status": "PARTIAL",
+  "second_status": "PARTIAL",
+  "delta_second_minus_first": {
+    "embedding.gap": 0.0,
+    "embedding.max_repeat_delta": 0.0,
+    "embedding.p95_seconds": 0.00711116000002221,
+    "generation.abstention_correctness": 0.0,
+    "generation.citation_validity": 0.0,
+    "generation.faithfulness": null,
+    "generation.latency_p50_seconds": 0.003273311999919315,
+    "generation.latency_p95_seconds": 0.00660082100012005,
+    "retrieval.MRR": 0.0,
+    "retrieval.nDCG@5": 0.0,
+    "retrieval.recall@3": 0.0,
+    "retrieval.recall@5": 0.0,
+    "robustness.recall@5_drop": 0.0
+  }
+}

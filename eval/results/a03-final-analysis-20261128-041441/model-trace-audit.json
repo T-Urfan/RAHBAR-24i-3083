@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-11-27T23:14:41.527427+00:00",
+  "cache_enabled": false,
+  "repeats": {
+    "1": {
+      "start": "2026-11-27T21:40:19.479765+00:00",
+      "until": "2026-11-27T21:46:45.479690+00:00",
+      "queries": 25,
+      "top1_score_distribution": {
+        "0.8_or_above": 10,
+        "0.6_to_0.8": 10,
+        "0.4_to_0.6": 5
+      },
+      "top1_p50": 0.792916,
+      "abstention_rate": 0.24,
+      "cache_hit_rate": 0.0,
+      "injected_passages": 0,
+      "p95_ms": {
+        "embed": 92.7,
+        "generate": 23553.6,
+        "retrieve": 12.9,
+        "total": 23628.2
+      },
+      "trace_ids": [
+        "2032a4f94f0545a8869c2bbddd75d8b0",
+        "8f993ed3d2c94d329d70c1be965db7d2",
+        "8f7d4070cae74bb5a8cd4c108849c07c",
+        "860db5a1e4f44615a26a3f83e352272a",
+        "b775999298ae40948895644eadf1df26",
+        "3615bc4f49644b52a48a07174eaa6917",
+        "03de9b6902de41209c064c1236bea7d5",
+        "bbb7518f4b7d4fe3ba25d19682ac8b3b",
+        "04c66f6f88d141388bdae13274b65896",
+        "2c86c55fc9484237aa52d215c95228af",
+        "8f8e60140c4742caa521eb32751a1177",
+        "043ee6700ffb48b4ba925ad3c7570f9b",
+        "98f31cf9ca3449c4a6a34e9cccd88aaa",
+        "19b7209d74704ed68b2cb4a84341cf5f",
+        "da063ccc866a4fe08e4be7cfcaeca856",
+        "75cc9c02662547aeb917624fc1e09d09",
+        "2727d49b745e49c39f26394296e39c5e",
+        "dc27671dc00341a78e1c219da13816ed",
+        "cc3ca69b86644bcda9b423f2d1469b8e",
+        "7a00fb8766c14b71bfa51277d2df2569",
+        "e28dee3bd58d488aa17fd338f1ba0c38",
+        "7876e846b90a473595879bf1117fab9d",
+        "d6b578c3d6a84ebb8a689754b47b0bfa",
+        "f72ec97e19694925b68428746c7a0c66",
+        "23ee949561804d64acfe2d57ea3563d1"
+      ],
+      "verified_prompt_attempts": 20,
+      "cache_outcomes": {
+        "skip": 25
+      }
+    },
+    "2": {
+      "start": "2026-11-27T21:46:54.733667+00:00",
+      "until": "2026-11-27T21:53:22.885859+00:00",
+      "queries": 25,
+      "top1_score_distribution": {
+        "0.8_or_above": 10,
+        "0.6_to_0.8": 10,
+        "0.4_to_0.6": 5
+      },
+      "top1_p50": 0.792916,
+      "abstention_rate": 0.24,
+      "cache_hit_rate": 0.0,
+      "injected_passages": 0,
+      "p95_ms": {
+        "embed": 126.1,
+        "generate": 24618.0,
+        "retrieve": 13.9,
+        "total": 24702.4
+      },
+      "trace_ids": [
+        "449decf8622a470da2a7dcc77c258ae2",
+        "fe0a0e29f60d48f78cf6f4853b625450",
+        "0c15086db9a647c39ab64c2cf751c9bb",
+        "708e49132a954fb9993cc2928b737200",
+        "77e8a3b6f433425497771c89c715a7c3",
+        "609d96b8e0a7439d87d4954575d206c8",
+        "78c3f513daaf43259cdfd639114cb788",
+        "a08b747179d24b0d8d59cb8ffaddbdfd",
+        "06826fd0bc50452b9dd59284a6385a11",
+        "15d788c8241640fc897ac89aa6ff32ba",
+        "a34887d08b354af1b1832a4c0666a462",
+        "38939485872e46de8ec14d9e7fba7fe1",
+        "e1d235044e6b46ddb9086d83ff9c6b2e",
+        "6ffc7688be224060a6c38e2e87d84ba7",
+        "a9ecf718409446b48b0f9b24fee80955",
+        "f65c69e75db04831a468cd6cd2bbcd39",
+        "24da04a0f7e24152bc9aedbc9b643c5c",
+        "2e099e1a3240471a94a300a37737b5b5",
+        "f1b4cfed3152406e9290d819f4cb9d7a",
+        "c1ee326eae5a44169b76bb40f74f946c",
+        "08ca5180eba243c7bb64cb4668af1734",
+        "b6586b2b13ca42a99b80b960afebc5cf",
+        "6a3867d441754aa89baeee552534eac8",
+        "43da3635b8e44eea9f644231319f37da",
+        "4988e2b18e014d298d67511349fb494f"
+      ],
+      "verified_prompt_attempts": 20,
+      "cache_outcomes": {
+        "skip": 25
+      }
+    }
+  }
+}

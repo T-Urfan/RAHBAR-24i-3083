@@ -1,0 +1,317 @@
+{
+  "mode": "real Nomic native-Chroma retrieval only",
+  "top_k": 5,
+  "sample_ids": [
+    "a3-equipment",
+    "a3-studio",
+    "a3-bursary",
+    "a3-garden",
+    "a3-printing",
+    "a3-parking",
+    "a3-lab",
+    "a3-library",
+    "a3-transit",
+    "a3-fieldwork",
+    "a3-practice",
+    "a3-alt-equipment",
+    "a3-alt-studio",
+    "a3-alt-bursary",
+    "a3-hard-1",
+    "a3-hard-2",
+    "a3-hard-3",
+    "a3-hard-4",
+    "a3-hard-5"
+  ],
+  "stages": {
+    "before": {
+      "collection": "a03-master-ingest-v20261127t225123566903-745f37",
+      "metrics": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      "questions": 19,
+      "rows": [
+        {
+          "id": "a3-equipment",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-studio",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-bursary",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-garden",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-printing",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-parking",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-lab",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-library",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-transit",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-fieldwork",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-practice",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-equipment",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-studio",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-bursary",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-1",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-2",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-3",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-4",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-5",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        }
+      ]
+    },
+    "after": {
+      "collection": "a03-master-ingest-v20261127t225208344099-492cac",
+      "metrics": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0,
+        "nDCG@5": 1.0
+      },
+      "questions": 19,
+      "rows": [
+        {
+          "id": "a3-equipment",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-studio",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-bursary",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-garden",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-printing",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-parking",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-lab",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-library",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-transit",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-fieldwork",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-practice",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-equipment",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-studio",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-alt-bursary",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-1",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-2",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-3",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-4",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        },
+        {
+          "id": "a3-hard-5",
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "MRR": 1.0,
+          "nDCG@5": 1.0
+        }
+      ]
+    }
+  }
+}

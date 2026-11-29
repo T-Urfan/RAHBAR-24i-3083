@@ -117,6 +117,11 @@ class IndexBuild:
         log("collection created", collection=self.name, embed_model=self.embed_model,
             dimension=dimension)
 
+    def create_empty(self, dimension: int) -> None:
+        if self.collection is not None or dimension < 1:
+            raise IndexBuildError('cannot initialize empty collection with this state')
+        self._create(dimension)
+
     def add(self, chunks: list[Chunk], vectors: list[list[float]]) -> int:
         """Write one batch of chunks with their vectors. Returns rows written so far."""
         if len(chunks) != len(vectors):
@@ -191,10 +196,11 @@ class Activation:
     removed: tuple[str, ...]
 
 
-def activate(build: IndexBuild) -> Activation:
+def activate(build: IndexBuild, *, allow_empty: bool = False,
+             collect_old: bool = True) -> Activation:
     """Verify the new collection, then repoint the API at it. Nothing the API can
     see changes until the single ``modify`` call on the pointer."""
-    if build.collection is None or build.written == 0:
+    if build.collection is None or (build.written == 0 and not allow_empty):
         raise IndexBuildError("refusing to activate an empty index")
     count = int(build.collection.count())
     if count != build.written:
@@ -223,7 +229,7 @@ def activate(build: IndexBuild) -> Activation:
 
     keep = {build.name} | ({str(previous)} if previous else set())
     try:
-        removed = gc(build.client, base, keep, older_than=build.index_version)
+        removed = gc(build.client, base, keep, older_than=build.index_version) if collect_old else ()
     except Exception as exc:   # housekeeping after activation must never fail the run
         log("gc failed; old collections are left for the next run", error=str(exc))
         removed = ()

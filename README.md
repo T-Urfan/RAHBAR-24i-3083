@@ -12,7 +12,7 @@ superseded one, and says "the documents I have do not cover this" when they don'
 on Kubernetes: an indexer Job writes the vector store, three API replicas read it, and a CI
 gate fails the build when retrieval quality drops.
 
-CS4032 Software Construction & Development, Assignment 02. Solo project.
+CS4032 Software Construction & Development, Assignment 02. The instructor approved use of the same student's two GitHub accounts. Actual account activity is recorded as it occurs.
 
 ![RAHBAR answering from the documents and declining an absent topic](docs/images/ui-answer.png)
 
@@ -35,7 +35,7 @@ The design in one sentence: **indexing runs once, and again when the documents c
 querying runs on every question**, so they are different workloads ([ADR 0001](docs/adr/0001-indexer-as-job.md)).
 More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Measured results
+## Historical A02 results
 
 From `eval/results.json` (21 golden questions over 9 documents, 279 PDF pages, 41 of them
 OCR'd; llama3.2:3b on a laptop CPU):
@@ -146,8 +146,11 @@ For the chat page add `127.0.0.1 rahbar.local` to your hosts file and open http:
 **7. Delete a pod; nothing breaks.**
 
 ```bash
-kubectl -n rahbar delete pod -l app.kubernetes.io/name=api --wait=false
-kubectl -n rahbar get endpoints api            # the Service keeps at least 2 ready IPs
+# Run on the verified disposable cluster after all three API replicas are ready.
+api_pod=$(kubectl -n rahbar get pods -l app.kubernetes.io/name=api -o jsonpath='{.items[0].metadata.name}')
+kubectl -n rahbar delete pod "$api_pod" --wait=false
+kubectl -n rahbar get endpointslice -l kubernetes.io/service-name=api
+kubectl -n rahbar rollout status deployment/api
 kubectl -n rahbar delete pod chroma-0          # comes back as chroma-0 on the same PVC
 ```
 
@@ -178,10 +181,13 @@ On Windows, `scripts/dev.ps1` has the same targets as the Makefile (`install`, `
 ## Tests and CI
 
 ```bash
-cd api && pytest -q --cov=app          # 139 tests, 98% coverage, stub provider, no network
-cd indexer && pytest -q                # 128 tests; the real-OCR one needs tesseract on PATH
-pytest -q eval                         # 11 tests of the evaluation functions
-python eval/run_eval.py --api http://127.0.0.1 --host rahbar.local   # the section 5.4 gate
+(cd api && pytest -q --cov=app --cov-fail-under=60)
+(cd indexer && pytest -q --cov=pipeline --cov-fail-under=60)
+pytest -q eval corpus
+(cd indexer && REQUIRE_TESSERACT=1 pytest -q tests/test_extract.py -k real_ocr)
+ruff check api indexer eval corpus
+(cd api && mypy app)
+(cd indexer && mypy pipeline)
 python scripts/check_submission.py
 ```
 
@@ -194,10 +200,31 @@ the fixture corpus, then `eval/run_eval.py` through the Ingress with the gate. `
 the commit SHA → deploy to an ephemeral cluster, `kubectl rollout status`, smoke test.
 `main` is protected: pull request, passing CI and one approval required.
 
+Run the A02 gate against the deployed real-corpus stack. Choose a new output path for each run
+to preserve the archived baseline and results:
+
+```console
+python eval/run_eval.py --api http://127.0.0.1 --host rahbar.local --out eval/a02-run.json
+```
+
+Exit `0` is a pass, `1` is a regression, and `2` signals incomplete or invalid inputs
+or a failed API request. The built-in stub retriever is suitable for a loopback UI and API smoke
+test. It does not index the golden corpus. See [fresh A02 verification](docs/A02-VERIFICATION.md)
+for the measured local results and the outstanding Kubernetes and CI/CD evidence.
+
 ## The corpus
 
 Public FAST-NUCES documents, not committed: `corpus/MANIFEST.md` lists each URL with its
-SHA-256, and `corpus/fetch.py` downloads them (`python corpus/fetch.py`, then `--verify`).
+SHA-256. Fetch into the ignored data directory and verify it against the committed manifest:
+
+```console
+python corpus/fetch.py --dest corpus/raw
+python corpus/fetch.py --verify --dest corpus/raw --manifest corpus/MANIFEST.md
+```
+
+The fetcher writes its generated manifest inside `corpus/raw/` with that command.
+The real-corpus init container checks the bytes against the manifest built into its image
+before the indexer can start. Review any upstream changes before updating the recorded hashes.
 It has two versions of the academic rules (Aug 2023, superseded; Jun 2026), a scanned PDF,
 fee and grade tables, long definitions, exact clause numbers and fees, and one topic left
 out on purpose: hostels. See [docs/CORPUS.md](docs/CORPUS.md).
@@ -237,3 +264,25 @@ if the index was built with another model ([ADR 0004](docs/adr/0004-llm-provider
 | [AI-USAGE.md](docs/AI-USAGE.md) | what AI wrote, and what was changed |
 | [VIVA-GUIDE.md](docs/VIVA-GUIDE.md) | how every part works, and the questions to expect |
 | [WORKLOG.md](docs/WORKLOG.md) | what was done, with the commands and results |
+
+
+## Assignment 03 RAGOps
+
+The [A03 verification guide](docs/A03-VERIFICATION.md) lists the commands for
+Parts A through E. The [Kubernetes runbook](k8s/README.md) covers Part F.
+An isolated Minikube run completed ingestion and two real-model evaluation repeats
+for each baseline and candidate on both batches. It also captured persistent
+traces, a ConfigMap gate check, and rollout undo. The [cluster evidence](eval/results/a03-cluster-evaluation-20261128-192957/)
+and [named thirteen-page report with terminal screenshots](output/pdf/RAHBAR-A03-Taha-Urfan-24I-3083.pdf)
+record the results. The corrected golden set includes eight student-supplied
+questions and eight reviewed synthetic questions. Four fresh cluster runs use
+the same golden hash. The gate remains closed because those new model answers
+still require separate manual faithfulness assessment.
+
+The A02 evaluator continues to use `eval/golden.yaml`. A03 uses
+`eval/golden.jsonl`, the fixtures in `eval/a03-data/` and its own release
+policy. The A03 PDF report is under `output/pdf/`.
+
+
+The [assignment acceptance matrix](docs/ASSIGNMENT-ACCEPTANCE.md) links the current
+measured evidence, portable runbooks and outstanding human input.

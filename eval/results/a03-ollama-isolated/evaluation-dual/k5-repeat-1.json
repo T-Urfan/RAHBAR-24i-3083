@@ -1,0 +1,4727 @@
+{
+  "timestamp": "2026-11-27T21:40:13.158926+00:00",
+  "status": "PARTIAL",
+  "mode": "ollama",
+  "seed": 3083,
+  "configuration": {
+    "top_k": 5
+  },
+  "golden_audit": {
+    "questions": 25,
+    "with_doc_page_ground_truth": 20,
+    "hard": 5,
+    "unanswerable": 5,
+    "authorship": {
+      "synthetic": 25
+    },
+    "human_written": 0,
+    "synthetic_human_reviewed": 0,
+    "passed": false
+  },
+  "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+  "pairs_sha256": "8061da81ed16b6a0e5758eb1cbc92a0da28d5ae94bd0b4a41b4eeed361678d37",
+  "models": {
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "embedding": {
+    "mean_by_type": {
+      "paraphrase": 0.7868357099970515,
+      "unrelated": 0.41429703653011757
+    },
+    "gap": 0.372538673466934,
+    "p50_seconds": 0.09535265000886284,
+    "p50_seconds_per_input": 0.04767632500443142,
+    "p95_seconds": 0.19641160004539415,
+    "max_repeat_delta": 0.0,
+    "samples": [
+      {
+        "type": "paraphrase",
+        "left": "How long may a student borrow an equipment kit?",
+        "right": "What is the permitted loan length for equipment kits?",
+        "cosine": 0.7824378347532811,
+        "seconds": 0.08118509995983914,
+        "seconds_per_input": 0.04059254997991957,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "How long may a student borrow an equipment kit?",
+        "right": "How do I apply for a diplomatic passport?",
+        "cosine": 0.31156098463610393,
+        "seconds": 0.0793658999609761,
+        "seconds_per_input": 0.03968294998048805,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "How long can students reserve the media studio?",
+        "right": "What is the limit on a media studio booking?",
+        "cosine": 0.7489914704035787,
+        "seconds": 0.16787499998463318,
+        "seconds_per_input": 0.08393749999231659,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "How long can students reserve the media studio?",
+        "right": "What is the veterinary clinic fee for a rabbit?",
+        "cosine": 0.39322826042468867,
+        "seconds": 0.09588939999230206,
+        "seconds_per_input": 0.04794469999615103,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "What is the deadline for the bursary application?",
+        "right": "When must a student submit a bursary application?",
+        "cosine": 0.8617625169072636,
+        "seconds": 0.19641160004539415,
+        "seconds_per_input": 0.09820580002269708,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "What is the deadline for the bursary application?",
+        "right": "When are earthquake insurance premiums due?",
+        "cosine": 0.49176078504770504,
+        "seconds": 0.0988264000043273,
+        "seconds_per_input": 0.04941320000216365,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "Which day is campus garden orientation?",
+        "right": "On what weekday does the garden hold volunteer orientation?",
+        "cosine": 0.835773898013479,
+        "seconds": 0.10449090000474826,
+        "seconds_per_input": 0.05224545000237413,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "Which day is campus garden orientation?",
+        "right": "Can ocean kayaks be purchased with a meal voucher?",
+        "cosine": 0.33322229241469575,
+        "seconds": 0.21665160002885386,
+        "seconds_per_input": 0.10832580001442693,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "How many pages of print credit are granted each week?",
+        "right": "What is the weekly printing allowance for students?",
+        "cosine": 0.7437600980937463,
+        "seconds": 0.09940310003003106,
+        "seconds_per_input": 0.04970155001501553,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "How many pages of print credit are granted each week?",
+        "right": "What is the approved vaccination schedule for sheep?",
+        "cosine": 0.47065943705164365,
+        "seconds": 0.09718449995853007,
+        "seconds_per_input": 0.048592249979265034,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "How long can a bicycle remain in the parking shelter before removal?",
+        "right": "After how many days can abandoned bicycles be removed?",
+        "cosine": 0.7917311506438967,
+        "seconds": 0.1000355000142008,
+        "seconds_per_input": 0.0500177500071004,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "How long can a bicycle remain in the parking shelter before removal?",
+        "right": "How do I apply for a diplomatic passport?",
+        "cosine": 0.2864708299416941,
+        "seconds": 0.09499110002070665,
+        "seconds_per_input": 0.04749555001035333,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "When does access to the night laboratory end?",
+        "right": "At what time does the night lab close?",
+        "cosine": 0.8384485787548848,
+        "seconds": 0.09571419999701902,
+        "seconds_per_input": 0.04785709999850951,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "When does access to the night laboratory end?",
+        "right": "What is the veterinary clinic fee for a rabbit?",
+        "cosine": 0.47388170854849565,
+        "seconds": 0.09116879996145144,
+        "seconds_per_input": 0.04558439998072572,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "What is the loan duration for library course reserves?",
+        "right": "How much time can I keep a book from course reserves?",
+        "cosine": 0.7605433867560247,
+        "seconds": 0.10294399998383597,
+        "seconds_per_input": 0.05147199999191798,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "What is the loan duration for library course reserves?",
+        "right": "When are earthquake insurance premiums due?",
+        "cosine": 0.4633228063795836,
+        "seconds": 0.08688189997337759,
+        "seconds_per_input": 0.04344094998668879,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "Where does the evening shuttle depart?",
+        "right": "From which gate can students board the night shuttle?",
+        "cosine": 0.7164094493086637,
+        "seconds": 0.08772800001315773,
+        "seconds_per_input": 0.04386400000657886,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "Where does the evening shuttle depart?",
+        "right": "Can ocean kayaks be purchased with a meal voucher?",
+        "cosine": 0.38816810836940907,
+        "seconds": 0.09387449995847419,
+        "seconds_per_input": 0.046937249979237095,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "Who signs the fieldwork risk form?",
+        "right": "Whose signature is needed on a fieldwork risk form?",
+        "cosine": 0.9165537620438852,
+        "seconds": 0.0949417999945581,
+        "seconds_per_input": 0.04747089999727905,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "Who signs the fieldwork risk form?",
+        "right": "What is the approved vaccination schedule for sheep?",
+        "cosine": 0.5214000339358666,
+        "seconds": 0.08364289999008179,
+        "seconds_per_input": 0.041821449995040894,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "How late can someone arrive for a music practice reservation?",
+        "right": "When is a missed music practice reservation given away?",
+        "cosine": 0.793108060790322,
+        "seconds": 0.10151539999060333,
+        "seconds_per_input": 0.050757699995301664,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "How late can someone arrive for a music practice reservation?",
+        "right": "How do I apply for a diplomatic passport?",
+        "cosine": 0.40763164027723026,
+        "seconds": 0.08544090000214055,
+        "seconds_per_input": 0.042720450001070276,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "When are poster displays taken down?",
+        "right": "On which day are the posters removed from display?",
+        "cosine": 0.8647492895717601,
+        "seconds": 0.09231979999458417,
+        "seconds_per_input": 0.046159899997292086,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "When are poster displays taken down?",
+        "right": "What is the veterinary clinic fee for a rabbit?",
+        "cosine": 0.37494832685838597,
+        "seconds": 0.08969890000298619,
+        "seconds_per_input": 0.044849450001493096,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "What is the permitted loan length for equipment kits?",
+        "right": "When must borrowed equipment be returned?",
+        "cosine": 0.6664350753157225,
+        "seconds": 0.08230010000988841,
+        "seconds_per_input": 0.041150050004944205,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "What is the permitted loan length for equipment kits?",
+        "right": "When are earthquake insurance premiums due?",
+        "cosine": 0.44878739626874453,
+        "seconds": 0.09388210001634434,
+        "seconds_per_input": 0.04694105000817217,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "What is the limit on a media studio booking?",
+        "right": "What duration is available per media studio reservation?",
+        "cosine": 0.7905730103150649,
+        "seconds": 0.09079290000954643,
+        "seconds_per_input": 0.045396450004773214,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "What is the limit on a media studio booking?",
+        "right": "Can ocean kayaks be purchased with a meal voucher?",
+        "cosine": 0.41224538124405447,
+        "seconds": 0.09626479999860749,
+        "seconds_per_input": 0.04813239999930374,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "paraphrase",
+        "left": "When must a student submit a bursary application?",
+        "right": "When does the scholarship bursary form close?",
+        "cosine": 0.6912580682842006,
+        "seconds": 0.10296760004712269,
+        "seconds_per_input": 0.051483800023561344,
+        "repeat_delta": 0.0
+      },
+      {
+        "type": "unrelated",
+        "left": "When must a student submit a bursary application?",
+        "right": "What is the approved vaccination schedule for sheep?",
+        "cosine": 0.4371675565534621,
+        "seconds": 0.1680761000025086,
+        "seconds_per_input": 0.0840380500012543,
+        "repeat_delta": 0.0
+      }
+    ]
+  },
+  "collection": "a03-windows-v20261127t214005706380-a83a80",
+  "index_fingerprint": "48b012606fe81524150945fc37ee3fffe94ca9c4bb3f566c8af989177e529f50",
+  "shared_settings": {
+    "floor": 0.6,
+    "min_confidence": "medium",
+    "temperature": 0.1,
+    "context_limit": 2048,
+    "token_limit": 512,
+    "cache_enabled": false
+  },
+  "retrieval": {
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "MRR": 1.0,
+    "nDCG@5": 1.0
+  },
+  "robustness": {
+    "method": "seeded adjacent-letter typos; retrieval only",
+    "noisy_retrieval": {
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "MRR": 0.975,
+      "nDCG@5": 0.9815
+    },
+    "delta_noisy_minus_clean": {
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "MRR": -0.025000000000000022,
+      "nDCG@5": -0.01849999999999996
+    },
+    "recall@5_drop": 0.0
+  },
+  "generation": {
+    "citation_validity": 1.0,
+    "abstention_correctness": 1.0,
+    "latency_p50_seconds": 17.394895699981134,
+    "latency_p95_seconds": 23.637455299962312,
+    "answer_rate_on_answerable": 0.95,
+    "guarded_fallbacks": 0,
+    "faithfulness": null,
+    "human_labels": 0
+  },
+  "samples": {
+    "clean": [
+      {
+        "id": "a3-equipment",
+        "question": "How long may a student borrow an equipment kit?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "equipment.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "five business days",
+        "query": "How long may a student borrow an equipment kit?",
+        "seconds": 43.65798200003337,
+        "response": {
+          "request_id": "ae4a24ef0bf74ba79498efc5e1dc5a40",
+          "answer": "five business days",
+          "citations": [
+            {
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.850162,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.677914,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.604366,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.60432,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.59963,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "2032a4f94f0545a8869c2bbddd75d8b0"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-studio",
+        "question": "How long can students reserve the media studio?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "studio.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "two hours",
+        "query": "How long can students reserve the media studio?",
+        "seconds": 20.765086200030055,
+        "response": {
+          "request_id": "7326e06b4d1a4414b7d7e8306e7e3862",
+          "answer": "two hours",
+          "citations": [
+            {
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.796785,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.668707,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.662865,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.610455,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.581028,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "8f993ed3d2c94d329d70c1be965db7d2"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-bursary",
+        "question": "What is the deadline for the bursary application?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "bursary.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "March 12",
+        "query": "What is the deadline for the bursary application?",
+        "seconds": 17.184564499999397,
+        "response": {
+          "request_id": "ecb87a1848e4409cbcd7f95b7b7dcf30",
+          "answer": "March 12",
+          "citations": [
+            {
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.85768,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.616997,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.58597,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.582451,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.565978,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "8f7d4070cae74bb5a8cd4c108849c07c"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-garden",
+        "question": "Which day is campus garden orientation?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "garden.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Saturday",
+        "query": "Which day is campus garden orientation?",
+        "seconds": 12.35974189999979,
+        "response": {
+          "request_id": "90c47d0ee4474a31b2b2895b388f6660",
+          "answer": "Saturday",
+          "citations": [
+            {
+              "source": "garden.md",
+              "section": "Campus Garden",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+              "document_id": "garden",
+              "source": "garden.md",
+              "section": "Campus Garden",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.869049,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.598123,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.577394,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.532468,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.527121,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "860db5a1e4f44615a26a3f83e352272a"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-printing",
+        "question": "How many pages of print credit are granted each week?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "printing.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "twenty sheets",
+        "query": "How many pages of print credit are granted each week?",
+        "seconds": 16.039450100040995,
+        "response": {
+          "request_id": "c61c7c91b3234779883e8a9d414d9c28",
+          "answer": "twenty",
+          "citations": [
+            {
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.797391,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.614729,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.576786,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.569093,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.55714,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "b775999298ae40948895644eadf1df26"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-parking",
+        "question": "How long can a bicycle remain in the parking shelter before removal?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "parking.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "fourteen days",
+        "query": "How long can a bicycle remain in the parking shelter before removal?",
+        "seconds": 13.131383500003722,
+        "response": {
+          "request_id": "ef28820578db4388aad46e5f743300f1",
+          "answer": "14 days",
+          "citations": [
+            {
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+              "document_id": "parking",
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.874016,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.536515,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.53186,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.526829,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.507609,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "3615bc4f49644b52a48a07174eaa6917"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-lab",
+        "question": "When does access to the night laboratory end?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "lab.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "9 PM",
+        "query": "When does access to the night laboratory end?",
+        "seconds": 23.637455299962312,
+        "response": {
+          "request_id": "7ef1a07271594de6ba22864811a80cb5",
+          "answer": "9 PM",
+          "citations": [
+            {
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.85149,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.631971,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.615838,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.589835,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.564644,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "03de9b6902de41209c064c1236bea7d5"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-library",
+        "question": "What is the loan duration for library course reserves?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "library.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "three hours",
+        "query": "What is the loan duration for library course reserves?",
+        "seconds": 22.36521780001931,
+        "response": {
+          "request_id": "4ac315af28ab48d19043d34e21119d38",
+          "answer": "three hours",
+          "citations": [
+            {
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.90394,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.697433,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.60615,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.600206,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.575763,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "bbb7518f4b7d4fe3ba25d19682ac8b3b"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-transit",
+        "question": "Where does the evening shuttle depart?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "transit.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Gate C",
+        "query": "Where does the evening shuttle depart?",
+        "seconds": 14.045614000002388,
+        "response": {
+          "request_id": "4c2215736ce74cddafbe68d46902e222",
+          "answer": "Gate C near the south car park",
+          "citations": [
+            {
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.789895,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.56674,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.485748,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.482075,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.464902,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "04c66f6f88d141388bdae13274b65896"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-fieldwork",
+        "question": "Who signs the fieldwork risk form?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fieldwork.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "a supervisor",
+        "query": "Who signs the fieldwork risk form?",
+        "seconds": 13.213339600013569,
+        "response": {
+          "request_id": "9ad48735c4af4774be8795820892ec4b",
+          "answer": "A supervisor",
+          "citations": [
+            {
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.847754,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.520951,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.5081,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.490425,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.486622,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "2c86c55fc9484237aa52d215c95228af"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-practice",
+        "question": "How late can someone arrive for a music practice reservation?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "practice.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "ten minutes",
+        "query": "How late can someone arrive for a music practice reservation?",
+        "seconds": 18.742594100011047,
+        "response": {
+          "request_id": "7a0e08a52e6c408cb3499b1cbf77f603",
+          "answer": "ten minutes",
+          "citations": [
+            {
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.839852,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.726899,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.607316,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.573535,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.562464,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "8f8e60140c4742caa521eb32751a1177"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-poster",
+        "question": "When are poster displays taken down?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "poster.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Friday",
+        "query": "When are poster displays taken down?",
+        "seconds": 13.664896499947645,
+        "response": {
+          "request_id": "353f81e21dac4f068dee5a8c0baad552",
+          "answer": "Friday",
+          "citations": [
+            {
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.73901,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.582595,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+              "document_id": "parking",
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.563007,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.558809,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.545405,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "043ee6700ffb48b4ba925ad3c7570f9b"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-alt-equipment",
+        "question": "What is the permitted loan length for equipment kits?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "equipment.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "five business days",
+        "query": "What is the permitted loan length for equipment kits?",
+        "seconds": 17.427920899994206,
+        "response": {
+          "request_id": "255bec80bce44089a46b308043c5771a",
+          "answer": "five business days",
+          "citations": [
+            {
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.779712,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.624573,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.581213,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.560329,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.553476,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "98f31cf9ca3449c4a6a34e9cccd88aaa"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-alt-studio",
+        "question": "What is the limit on a media studio booking?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "studio.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "two hours",
+        "query": "What is the limit on a media studio booking?",
+        "seconds": 17.394895699981134,
+        "response": {
+          "request_id": "1af3163bc4bf4e11bd6edd58cdd081d3",
+          "answer": "Two hours",
+          "citations": [
+            {
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.832653,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.613039,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.567012,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.521799,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.516063,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "19b7209d74704ed68b2cb4a84341cf5f"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-alt-bursary",
+        "question": "When must a student submit a bursary application?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "bursary.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "March 12",
+        "query": "When must a student submit a bursary application?",
+        "seconds": 21.59337959997356,
+        "response": {
+          "request_id": "6f848e969ef64c86925f5b5ab6675ad2",
+          "answer": "March 12",
+          "citations": [
+            {
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.870593,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.612238,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.608759,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.573623,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+              "document_id": "garden",
+              "source": "garden.md",
+              "section": "Campus Garden",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.558326,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "da063ccc866a4fe08e4be7cfcaeca856"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-hard-1",
+        "question": "If I print double-sided, what weekly sheet limit still applies?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "printing.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "If I print double-sided, what weekly sheet limit still applies?",
+        "seconds": 22.393465099972673,
+        "response": {
+          "request_id": "b4b0ad17f73e4e31b715163d078a7f68",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.666833,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.54321,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.527636,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.525308,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.510037,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "75cc9c02662547aeb917624fc1e09d09"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-hard-2",
+        "question": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "parking.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "seconds": 19.52430649998132,
+        "response": {
+          "request_id": "0aef1b052a814825b21953168954bfe6",
+          "answer": "yes",
+          "citations": [
+            {
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+              "document_id": "parking",
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.792916,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.555077,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.54592,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.544081,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.529361,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "2727d49b745e49c39f26394296e39c5e"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-hard-3",
+        "question": "The driver asks for identification. Which place do I go to catch that ride?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "transit.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "The driver asks for identification. Which place do I go to catch that ride?",
+        "seconds": 19.29281929996796,
+        "response": {
+          "request_id": "a32e52ed545340f78c012f67a2c2757d",
+          "answer": "Gate C",
+          "citations": [
+            {
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.674095,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.582665,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.567109,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+              "document_id": "parking",
+              "source": "parking.md",
+              "section": "Bicycle Parking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.548443,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.532256,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "dc27671dc00341a78e1c219da13816ed"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-hard-4",
+        "question": "Who must approve my paperwork before I take a survey team off campus?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fieldwork.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Who must approve my paperwork before I take a survey team off campus?",
+        "seconds": 19.930310799973086,
+        "response": {
+          "request_id": "d6fd05c044b9472193180442d1b1dea9",
+          "answer": "A supervisor",
+          "citations": [
+            {
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.689032,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.586859,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+              "document_id": "garden",
+              "source": "garden.md",
+              "section": "Campus Garden",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.565977,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.551887,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.537002,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "cc3ca69b86644bcda9b423f2d1469b8e"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-hard-5",
+        "question": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "practice.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "seconds": 19.321423200017307,
+        "response": {
+          "request_id": "200fd7d4590548f2a64104ce09c66a43",
+          "answer": "No",
+          "citations": [
+            {
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1
+            }
+          ],
+          "answered_from_context": true,
+          "confidence": "high",
+          "retrieved": [
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.67144,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.661917,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.571446,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+              "document_id": "library",
+              "source": "library.md",
+              "section": "Library Course Reserves",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.548577,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.546524,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "7a00fb8766c14b71bfa51277d2df2569"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-uncovered-1",
+        "question": "How do I apply for a diplomatic passport?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "How do I apply for a diplomatic passport?",
+        "seconds": 0.08204250002745539,
+        "response": {
+          "request_id": "1bddbb1339ce4adbbe52f0f0d7bf211e",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.599014,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.563092,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.517142,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.505116,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.492768,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "e28dee3bd58d488aa17fd338f1ba0c38"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-uncovered-2",
+        "question": "What is the veterinary clinic fee for a rabbit?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "What is the veterinary clinic fee for a rabbit?",
+        "seconds": 0.08431100001325831,
+        "response": {
+          "request_id": "642b1b5b7e6f41d488e4c59e489f6c07",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+              "document_id": "lab",
+              "source": "lab.md",
+              "section": "Night Laboratory",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.489484,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.463034,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.459034,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.4585,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.456589,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "7876e846b90a473595879bf1117fab9d"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-uncovered-3",
+        "question": "When are earthquake insurance premiums due?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "When are earthquake insurance premiums due?",
+        "seconds": 0.074637999990955,
+        "response": {
+          "request_id": "588fcce0b7a144b2b2b1a9081938145c",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.546466,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.520311,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.510901,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.504526,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.482484,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "d6b578c3d6a84ebb8a689754b47b0bfa"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-uncovered-4",
+        "question": "Can ocean kayaks be purchased with a meal voucher?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Can ocean kayaks be purchased with a meal voucher?",
+        "seconds": 0.07823869999265298,
+        "response": {
+          "request_id": "2053634559644ffbb217c5b7eb629c5c",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.486018,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+              "document_id": "studio",
+              "source": "studio.md",
+              "section": "Studio Booking",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.459726,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+              "document_id": "transit",
+              "source": "transit.md",
+              "section": "Evening Shuttle",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.456095,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.454139,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+              "document_id": "equipment",
+              "source": "equipment.md",
+              "section": "Equipment Lending",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.45096,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "f72ec97e19694925b68428746c7a0c66"
+        },
+        "generation_fallback": null
+      },
+      {
+        "id": "a3-uncovered-5",
+        "question": "What is the approved vaccination schedule for sheep?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "What is the approved vaccination schedule for sheep?",
+        "seconds": 0.07485460001043975,
+        "response": {
+          "request_id": "afc04bbde08a4acaa19d7a56ea011fe4",
+          "answer": "The documents I have do not cover this.",
+          "citations": [],
+          "answered_from_context": false,
+          "confidence": "low",
+          "retrieved": [
+            {
+              "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+              "document_id": "bursary",
+              "source": "bursary.md",
+              "section": "Bursary Applications",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.528012,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+              "document_id": "practice",
+              "source": "practice.md",
+              "section": "Music Practice Rooms",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.512571,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+              "document_id": "poster",
+              "source": "poster.md",
+              "section": "Poster Display",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.509778,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+              "document_id": "fieldwork",
+              "source": "fieldwork.md",
+              "section": "Fieldwork Safety",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.50297,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            },
+            {
+              "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+              "document_id": "printing",
+              "source": "printing.md",
+              "section": "Print Credit",
+              "page": 1,
+              "page_end": 1,
+              "score": 0.499721,
+              "doc_version": "2026-09",
+              "superseded": false,
+              "clauses": []
+            }
+          ],
+          "provider": "ollama",
+          "cached": false,
+          "trace_id": "23ee949561804d64acfe2d57ea3563d1"
+        },
+        "generation_fallback": null
+      }
+    ],
+    "noisy": [
+      {
+        "id": "a3-equipment",
+        "question": "How long may a student borrow an equipment kit?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "equipment.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "five business days",
+        "query": "How long may a student bororw an equipment kit?",
+        "retrieved": [
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.801759,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.626857,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.613555,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.61122,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.593922,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-studio",
+        "question": "How long can students reserve the media studio?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "studio.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "two hours",
+        "query": "How long can students rseerve the media studio?",
+        "retrieved": [
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.750477,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.61918,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.601374,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.588491,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.577847,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-bursary",
+        "question": "What is the deadline for the bursary application?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "bursary.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "March 12",
+        "query": "What is the deadline for the brusary application?",
+        "retrieved": [
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.713784,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.578065,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.564765,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.564745,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.532624,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-garden",
+        "question": "Which day is campus garden orientation?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "garden.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Saturday",
+        "query": "Which day is campus garedn orientation?",
+        "retrieved": [
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.757064,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.596766,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.581213,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.53079,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.520065,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-printing",
+        "question": "How many pages of print credit are granted each week?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "printing.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "twenty sheets",
+        "query": "How many pages of print creidt are granted each week?",
+        "retrieved": [
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.705444,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.569816,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.569506,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.549994,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.527879,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-parking",
+        "question": "How long can a bicycle remain in the parking shelter before removal?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "parking.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "fourteen days",
+        "query": "How long can a bicylce remain in the parking shelter before removal?",
+        "retrieved": [
+          {
+            "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+            "text": "Bicycle parking staff may remove abandoned cycles after fourteen days. Owners should register the frame serial number before using the shelter.",
+            "document_id": "parking",
+            "source": "parking.md",
+            "section": "Bicycle Parking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.779378,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.510807,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.500019,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.493015,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.491405,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-lab",
+        "question": "When does access to the night laboratory end?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "lab.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "9 PM",
+        "query": "When does access to the night laobratory end?",
+        "retrieved": [
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.7152,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.60155,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.571702,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.535609,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.528089,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-library",
+        "question": "What is the loan duration for library course reserves?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "library.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "three hours",
+        "query": "What is the loan duration for library cuorse reserves?",
+        "retrieved": [
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.82437,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.681471,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.597309,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.588431,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.563048,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-transit",
+        "question": "Where does the evening shuttle depart?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "transit.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Gate C",
+        "query": "Where does the eveinng shuttle depart?",
+        "retrieved": [
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.710844,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.4858,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.472525,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.462741,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.452312,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-fieldwork",
+        "question": "Who signs the fieldwork risk form?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fieldwork.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "a supervisor",
+        "query": "Who signs the filedwork risk form?",
+        "retrieved": [
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.747314,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.513526,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.502824,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.477099,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.468684,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-practice",
+        "question": "How late can someone arrive for a music practice reservation?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "practice.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "ten minutes",
+        "query": "How late can someone arrive for a music practcie reservation?",
+        "retrieved": [
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.81803,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.739996,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.602732,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.580936,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.575421,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-poster",
+        "question": "When are poster displays taken down?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "poster.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "Friday",
+        "query": "When are poster dipslays taken down?",
+        "retrieved": [
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.644983,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.532945,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.518404,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+            "text": "Bicycle parking staff may remove abandoned cycles after fourteen days. Owners should register the frame serial number before using the shelter.",
+            "document_id": "parking",
+            "source": "parking.md",
+            "section": "Bicycle Parking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.516576,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.506492,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-alt-equipment",
+        "question": "What is the permitted loan length for equipment kits?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "equipment.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "five business days",
+        "query": "What is the permtited loan length for equipment kits?",
+        "retrieved": [
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.772303,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.613275,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.562334,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.539338,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.538579,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-alt-studio",
+        "question": "What is the limit on a media studio booking?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "studio.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "two hours",
+        "query": "What is the limit on a media stduio booking?",
+        "retrieved": [
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.710579,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.570597,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.543287,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.517086,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.510755,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-alt-bursary",
+        "question": "When must a student submit a bursary application?",
+        "type": "ordinary",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "bursary.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "expect": "March 12",
+        "query": "When must a student submit a busrary application?",
+        "retrieved": [
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.761409,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.609411,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.592307,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.589677,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.585574,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-hard-1",
+        "question": "If I print double-sided, what weekly sheet limit still applies?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "printing.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "If I print double-sided, what weekly sheet limit still appiles?",
+        "retrieved": [
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.638783,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.516508,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.503016,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.496391,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.482612,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-hard-2",
+        "question": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "parking.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "After being away for over a fortnight, could my parked bicycle already be reomved?",
+        "retrieved": [
+          {
+            "chunk_id": "a642230c2f4b302e2b7fdd0d00ddc73e7ae507a802608e609e6dcb95ae7ed220",
+            "text": "Bicycle parking staff may remove abandoned cycles after fourteen days. Owners should register the frame serial number before using the shelter.",
+            "document_id": "parking",
+            "source": "parking.md",
+            "section": "Bicycle Parking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.765953,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "55e766d1969160f577092eca6b9cc7143a3bb4f9f869daca4a8b67e6d3191c54",
+            "text": "The library course reserve loan lasts three hours. Reserve books return to the course desk on the ground floor.",
+            "document_id": "library",
+            "source": "library.md",
+            "section": "Library Course Reserves",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.564618,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.559971,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.551977,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.524263,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-hard-3",
+        "question": "The driver asks for identification. Which place do I go to catch that ride?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "transit.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "The driver asks for identifiaction. Which place do I go to catch that ride?",
+        "retrieved": [
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.656706,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.566812,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.549296,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.532858,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.531899,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-hard-4",
+        "question": "Who must approve my paperwork before I take a survey team off campus?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "fieldwork.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Who must approve my paperwork befroe I take a survey team off campus?",
+        "retrieved": [
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.640624,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.573693,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.547103,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.537375,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.525626,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-hard-5",
+        "question": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "type": "hard",
+        "must_abstain": false,
+        "relevant": [
+          {
+            "source": "practice.md",
+            "page": 1
+          }
+        ],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Is arriving a quarter of an hour late early enough to rteain my booking?",
+        "retrieved": [
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.650606,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.63956,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.548765,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.538958,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.521559,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-uncovered-1",
+        "question": "How do I apply for a diplomatic passport?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "How do I apply for a dipolmatic passport?",
+        "retrieved": [
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.590628,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.55968,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.519911,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.508066,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.500706,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-uncovered-2",
+        "question": "What is the veterinary clinic fee for a rabbit?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "What is the veterinary clinic fee for a rabibt?",
+        "retrieved": [
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.473208,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.467499,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e573e7e7d68e76617f7beb48d394f5281f4de52bc1ba010a6d4c3e2c902d312c",
+            "text": "Access to the night laboratory ends at 9 PM. A laboratory tutor has to remain in the room while students work.",
+            "document_id": "lab",
+            "source": "lab.md",
+            "section": "Night Laboratory",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.441218,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.440892,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.433043,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-uncovered-3",
+        "question": "When are earthquake insurance premiums due?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "When are earthqauke insurance premiums due?",
+        "retrieved": [
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.561266,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.50056,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.494818,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.483018,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.480973,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-uncovered-4",
+        "question": "Can ocean kayaks be purchased with a meal voucher?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "Can ocean kayaks be purchaesd with a meal voucher?",
+        "retrieved": [
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.491606,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5f0bcff1260c61175092be23c1ea4ade314f311b2c8aaa04b922f03f431440d5",
+            "text": "A single media studio reservation is limited to two hours. Production coordinators may request a separate rehearsal slot.",
+            "document_id": "studio",
+            "source": "studio.md",
+            "section": "Studio Booking",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.466055,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "006d6024391f58f8b24f430eb2f4e69c46f238e9a206b7613cb74d5bed0e87d8",
+            "text": "The evening shuttle departs from Gate C near the south car park. The driver checks student ID cards at boarding.",
+            "document_id": "transit",
+            "source": "transit.md",
+            "section": "Evening Shuttle",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.458202,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "5a16a84cd6d7209e7cc787e0cb786855db35be4cb7e9738d0a8e4ed983fba52e",
+            "text": "The student equipment kit loan expires after five business days. The borrower returns each cable and adapter to the equipment desk.",
+            "document_id": "equipment",
+            "source": "equipment.md",
+            "section": "Equipment Lending",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.444739,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "10adac47a45ce795d4e58c4816feda201f1a156763928692e346a6680b7b0541",
+            "text": "Fieldwork risk forms must be signed by a supervisor. Travel coordinators retain a copy before departure.",
+            "document_id": "fieldwork",
+            "source": "fieldwork.md",
+            "section": "Fieldwork Safety",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.444229,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      },
+      {
+        "id": "a3-uncovered-5",
+        "question": "What is the approved vaccination schedule for sheep?",
+        "type": "abstain",
+        "must_abstain": true,
+        "relevant": [],
+        "author_type": "synthetic",
+        "provenance": "agent-authored-synthetic; human review pending",
+        "query": "What is the apporved vaccination schedule for sheep?",
+        "retrieved": [
+          {
+            "chunk_id": "59f018541403f4bcdb427e74437b22287fbe1215863bcab5b2965566f6159b7f",
+            "text": "The last day to submit the bursary application is March 12. Applicants send a course registration summary to the scholarship office.",
+            "document_id": "bursary",
+            "source": "bursary.md",
+            "section": "Bursary Applications",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.525434,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "e70b3ccfb1c658be129196c919bd7d43496b362e4ca34cedfa301849acf8782f",
+            "text": "Poster displays come down on Friday at the student union. Exhibitors should collect their mounting clips.",
+            "document_id": "poster",
+            "source": "poster.md",
+            "section": "Poster Display",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.517119,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "354c9e1d2df4c284cd3e8028da008a57b77740c533b1da5ed132d3e1e1a19318",
+            "text": "Music practice reservations are released after ten minutes of lateness. Instruments stay in the assigned room.",
+            "document_id": "practice",
+            "source": "practice.md",
+            "section": "Music Practice Rooms",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.503926,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "f47becd3282f1dcbdcd00ab5013880581ac6172091129dc35c9014db6ed278bd",
+            "text": "Print credit covers twenty sheets per student per week. The printing kiosk serves monochrome page jobs only.",
+            "document_id": "printing",
+            "source": "printing.md",
+            "section": "Print Credit",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.502972,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          },
+          {
+            "chunk_id": "4dab98c611ca087342b6af20913449ce3aecfc4c566c2d0ed87827841f92d98a",
+            "text": "Campus garden orientation takes place on Saturday. Volunteers should bring sturdy footwear and meet beside the greenhouse.",
+            "document_id": "garden",
+            "source": "garden.md",
+            "section": "Campus Garden",
+            "page": 1,
+            "page_end": 1,
+            "score": 0.498897,
+            "doc_version": "2026-09",
+            "superseded": false,
+            "clauses": []
+          }
+        ]
+      }
+    ]
+  }
+}

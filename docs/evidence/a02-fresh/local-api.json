@@ -1,0 +1,69 @@
+{
+  "scope": "loopback Uvicorn + real HTTP, built-in stub retriever and provider",
+  "health_http": 200,
+  "health_body": {
+    "status": "alive"
+  },
+  "ready_http": 200,
+  "ready_body": {
+    "status": "ready",
+    "checks": {
+      "chroma": "skipped (RETRIEVER=stub)",
+      "redis": "skipped (REDIS_HOST is not set)"
+    }
+  },
+  "ui_http": 200,
+  "ask_http": 200,
+  "response": {
+    "request_id": "a02-local-http",
+    "answer": "(stub) A model would answer here from 3 passages. The first one says: This is a stub passage. RAHBAR will answer from your real corpus once the indexer Job and the Chroma retriever are in place.",
+    "citations": [
+      {
+        "source": "stub-handbook.pdf",
+        "section": "1.1 About the stub",
+        "page": 1
+      }
+    ],
+    "answered_from_context": true,
+    "confidence": "medium",
+    "retrieved": [
+      {
+        "chunk_id": "stub-001",
+        "source": "stub-handbook.pdf",
+        "section": "1.1 About the stub",
+        "page": 1,
+        "page_end": null,
+        "score": 0.91,
+        "doc_version": null,
+        "superseded": false,
+        "clauses": []
+      },
+      {
+        "chunk_id": "stub-002",
+        "source": "stub-handbook.pdf",
+        "section": "1.2 What the stub returns",
+        "page": 1,
+        "page_end": null,
+        "score": 0.84,
+        "doc_version": null,
+        "superseded": false,
+        "clauses": []
+      },
+      {
+        "chunk_id": "stub-003",
+        "source": "stub-handbook.pdf",
+        "section": "1.3 Switching to Chroma",
+        "page": 2,
+        "page_end": null,
+        "score": 0.77,
+        "doc_version": null,
+        "superseded": false,
+        "clauses": []
+      }
+    ],
+    "provider": "stub",
+    "cached": false
+  },
+  "invalid_question_http": 422,
+  "metrics_http": 200
+}

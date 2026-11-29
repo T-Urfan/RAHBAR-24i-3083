@@ -1,0 +1,146 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "ragops-eval-reviewed-1",
+    "namespace": "rahbar-handoff-a03"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "activeDeadlineSeconds": 7200,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app.kubernetes.io/name": "ragops-evaluator",
+          "app.kubernetes.io/part-of": "rahbar"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "command": [
+              "python",
+              "-m",
+              "eval.a03_job"
+            ],
+            "env": [
+              {
+                "name": "JOB_RUN",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.name"
+                  }
+                }
+              },
+              {
+                "name": "A03_GOLDEN",
+                "value": "/reviewed-golden/golden.jsonl"
+              }
+            ],
+            "envFrom": [
+              {
+                "configMapRef": {
+                  "name": "rahbar-config"
+                }
+              },
+              {
+                "configMapRef": {
+                  "name": "ragops-release"
+                }
+              }
+            ],
+            "image": "rahbar-eval:a03-handoff",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "eval",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "384Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "128Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/results",
+                "name": "results"
+              },
+              {
+                "mountPath": "/traces",
+                "name": "traces",
+                "readOnly": true
+              },
+              {
+                "name": "reviewed-golden",
+                "mountPath": "/reviewed-golden",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": false,
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "fsGroup": 10001,
+          "fsGroupChangePolicy": "OnRootMismatch",
+          "runAsGroup": 10001,
+          "runAsNonRoot": true,
+          "runAsUser": 10001,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "terminationGracePeriodSeconds": 30,
+        "volumes": [
+          {
+            "configMap": {
+              "defaultMode": 420,
+              "name": "ragops-policy"
+            },
+            "name": "policy"
+          },
+          {
+            "name": "results",
+            "persistentVolumeClaim": {
+              "claimName": "ragops-results"
+            }
+          },
+          {
+            "name": "traces",
+            "persistentVolumeClaim": {
+              "claimName": "ragops-traces"
+            }
+          },
+          {
+            "name": "reviewed-golden",
+            "configMap": {
+              "name": "a03-golden-human-reviewed"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

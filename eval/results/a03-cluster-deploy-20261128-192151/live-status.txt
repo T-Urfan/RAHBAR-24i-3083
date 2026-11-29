@@ -1,0 +1,26 @@
+﻿NAME                                 READY   STATUS      RESTARTS        AGE
+pod/api-56b86bf9fc-4vhsp             0/1     Running     2 (3m14s ago)   3m40s
+pod/api-56b86bf9fc-6xzzf             0/1     Running     2 (3m14s ago)   3m40s
+pod/api-56b86bf9fc-tdz2f             0/1     Running     2 (3m16s ago)   3m40s
+pod/api-candidate-7479f97cc5-r7tx4   0/1     Running     2 (3m15s ago)   3m40s
+pod/api-df9bd656b-cq2jb              0/1     Running     0               13s
+pod/chroma-0                         1/1     Running     0               3m40s
+pod/ingest-a-1-wbxhb                 0/1     Error       0               3m31s
+pod/ingest-a-unchanged-mnnf8         0/1     Completed   0               21s
+pod/ingest-b-1-2plwl                 0/1     Completed   0               12s
+pod/ragops-files                     1/1     Running     1 (4m5s ago)    34m
+pod/redis-55c877bcfd-gkcg9           1/1     Running     0               3m40s
+pod/ui-54c6896f48-g5ljm              1/1     Running     0               3m40s
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/corpus           Bound    pvc-86f58dee-e0b0-4ce3-99ef-2028e1f113fd   1Gi        RWO            standard       <unset>                 3m40s
+persistentvolumeclaim/data-chroma-0    Bound    pvc-7b033fad-2c02-4aa3-9e02-4b5185628f0b   2Gi        RWO            standard       <unset>                 3m40s
+persistentvolumeclaim/ragops-lake      Bound    pvc-c504918d-0688-4e0a-9aa3-33065ac1f9c7   2Gi        RWO            standard       <unset>                 34m
+persistentvolumeclaim/ragops-results   Bound    pvc-5ac66f41-2cb4-4b9d-b2d8-f3225714ddf9   1Gi        RWO            standard       <unset>                 34m
+persistentvolumeclaim/ragops-traces    Bound    pvc-188b1c5a-cca8-4de0-8179-5d04e0ac0721   1Gi        RWO            standard       <unset>                 34m
+persistentvolumeclaim/redis-data       Bound    pvc-2722fb42-2ad6-402a-8f7d-4ae6b1473e05   1Gi        RWO            standard       <unset>                 3m40s
+
+NAME                           STATUS     COMPLETIONS   DURATION   AGE
+job.batch/ingest-a-1           Failed     0/1           3m31s      3m31s
+job.batch/ingest-a-unchanged   Complete   1/1           7s         21s
+job.batch/ingest-b-1           Complete   1/1           11s        12s

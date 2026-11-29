@@ -75,6 +75,7 @@ class Settings:
     chroma_host: str = "chroma"
     chroma_port: int = 8000
     collection: str = "rahbar"
+    pinned_collection: str = ""
     pointer_ttl_seconds: float = 10.0   # how long a resolved active-index name is reused
 
     # Semantic cache. Empty REDIS_HOST means "no Redis" (local stub runs); the
@@ -120,6 +121,7 @@ def get_settings() -> Settings:
         chroma_host=_str("CHROMA_HOST", "chroma"),
         chroma_port=_int("CHROMA_PORT", 8000, minimum=1),
         collection=_str("CHROMA_COLLECTION", "rahbar"),
+        pinned_collection=_str('CHROMA_PINNED_COLLECTION', ''),
         pointer_ttl_seconds=_float("POINTER_TTL_SECONDS", 10.0, low=0.0),
         redis_host=_str("REDIS_HOST", ""),
         redis_port=_int("REDIS_PORT", 6379, minimum=1),

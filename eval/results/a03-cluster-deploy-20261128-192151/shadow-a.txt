@@ -1,0 +1,3 @@
+﻿{"ts": "2026-11-28T14:26:21Z", "logger": "rahbar.indexer", "msg": "collection created", "collection": "ragops-candidate-v20261128t142621359012-24012c", "embed_model": "nomic-embed-text", "dimension": 768}
+{"ts": "2026-11-28T14:26:23Z", "logger": "rahbar.indexer", "msg": "index activated", "active": "ragops-candidate-v20261128t142621359012-24012c", "previous": null, "count": 12, "embed_model": "nomic-embed-text", "dimension": 768}
+ragops-candidate-v20261128t142621359012-24012c

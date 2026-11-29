@@ -1,0 +1,6 @@
+INFO:     Started server process [37484]
+INFO:     Waiting for application startup.
+{"ts": "2026-11-27T19:55:03Z", "level": "WARNING", "logger": "rahbar.readiness", "msg": "not ready", "request_id": "-", "failed": ["chroma", "redis"], "checks": {"chroma": "unreachable: ValueError: Could not connect to a Chroma server. Are you sure it is running?", "redis": "unreachable: TimeoutError: Timeout connecting to server"}}
+{"ts": "2026-11-27T19:55:03Z", "level": "INFO", "logger": "rahbar.api", "msg": "api started", "request_id": "-", "retriever": "chroma", "llm_provider": "ollama-host", "embed_model": "nomic-embed-text", "top_k": 5, "relevance_floor": 0.6, "cache_threshold": 0.95, "temperature": 0.2, "llm_model": "llama3.2:3b", "ready": false, "checks": {"chroma": "unreachable: ValueError: Could not connect to a Chroma server. Are you sure it is running?", "redis": "unreachable: TimeoutError: Timeout connecting to server"}}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:64358 (Press CTRL+C to quit)

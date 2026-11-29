@@ -1,0 +1,736 @@
+{
+  "timestamp": "2026-11-27T20:42:13.065883+00:00",
+  "method": "lexical TF cosine; separate from Ollama evaluation",
+  "threshold": 0.4,
+  "sample_sha256": "8bf06cd053997b00806cbdf1df57ac8cb5b80821e37ddcc273c604192226d611",
+  "before": {
+    "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+    "rows": [
+      {
+        "query": "How long may a student borrow an equipment kit?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-equipment",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How long can students reserve the media studio?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-studio",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the deadline for the bursary application?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-bursary",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Which day is campus garden orientation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-garden",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How many pages of print credit are granted each week?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-printing",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How long can a bicycle remain in the parking shelter before removal?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-parking",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When does access to the night laboratory end?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-lab",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the loan duration for library course reserves?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-library",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Where does the evening shuttle depart?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-transit",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Who signs the fieldwork risk form?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-fieldwork",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How late can someone arrive for a music practice reservation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-practice",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When are poster displays taken down?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-poster",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the permitted loan length for equipment kits?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-equipment",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the limit on a media studio booking?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-studio",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When must a student submit a bursary application?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-bursary",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "If I print double-sided, what weekly sheet limit still applies?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-1",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-2",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "The driver asks for identification. Which place do I go to catch that ride?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-3",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Who must approve my paperwork before I take a survey team off campus?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-4",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-5",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "On what weekday does the garden hold volunteer orientation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-garden",
+        "similarity": 0.447214,
+        "covered": true
+      },
+      {
+        "query": "What is the weekly printing allowance for students?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-1",
+        "similarity": 0.19245,
+        "covered": false
+      },
+      {
+        "query": "After how many days can abandoned bicycles be removed?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-2",
+        "similarity": 0.272166,
+        "covered": false
+      },
+      {
+        "query": "At what time does the night lab close?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-lab",
+        "similarity": 0.25,
+        "covered": false
+      },
+      {
+        "query": "How much time can I keep a book from course reserves?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-library",
+        "similarity": 0.4,
+        "covered": true
+      },
+      {
+        "query": "From which gate can students board the night shuttle?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-transit",
+        "similarity": 0.288675,
+        "covered": false
+      },
+      {
+        "query": "Whose signature is needed on a fieldwork risk form?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-fieldwork",
+        "similarity": 0.612372,
+        "covered": true
+      },
+      {
+        "query": "When is a missed music practice reservation given away?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-practice",
+        "similarity": 0.5,
+        "covered": true
+      },
+      {
+        "query": "Do lecture recordings have captions from accessibility services?",
+        "group": "uncovered",
+        "topic": "accessibility",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Who receives lecture video captioning requests?",
+        "group": "uncovered",
+        "topic": "accessibility",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "When is cafeteria food scrap compost collected?",
+        "group": "uncovered",
+        "topic": "compost",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Which day is pickup for food scrap compost caddies?",
+        "group": "uncovered",
+        "topic": "compost",
+        "closest_id": "a3-garden",
+        "similarity": 0.204124,
+        "covered": false
+      },
+      {
+        "query": "Can I replace my own 3D printer nozzle?",
+        "group": "uncovered",
+        "topic": "repair",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Who handles 3D printer nozzle maintenance?",
+        "group": "uncovered",
+        "topic": "repair",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Does outdoor sport continue during a lightning alert?",
+        "group": "uncovered",
+        "topic": "weather",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "What should athletes do when a lightning alert is issued?",
+        "group": "uncovered",
+        "topic": "weather",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "How many digits are in the parcel locker pickup code?",
+        "group": "uncovered",
+        "topic": "parcel",
+        "closest_id": "a3-printing",
+        "similarity": 0.154303,
+        "covered": false
+      },
+      {
+        "query": "Do parcel locker pickups require a collection code?",
+        "group": "uncovered",
+        "topic": "parcel",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Which room hosts the language exchange workshop?",
+        "group": "uncovered",
+        "topic": "language",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Where is the language exchange conversation workshop held?",
+        "group": "uncovered",
+        "topic": "language",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      }
+    ],
+    "coverage_rate": 0.6,
+    "by_group": {
+      "in-domain": 0.8571428571428571,
+      "uncovered": 0.0
+    },
+    "below_threshold": 16,
+    "uncovered_by_topic": {
+      "accessibility": [
+        "Do lecture recordings have captions from accessibility services?",
+        "Who receives lecture video captioning requests?"
+      ],
+      "compost": [
+        "When is cafeteria food scrap compost collected?",
+        "Which day is pickup for food scrap compost caddies?"
+      ],
+      "existing-policy": [
+        "What is the weekly printing allowance for students?",
+        "After how many days can abandoned bicycles be removed?",
+        "At what time does the night lab close?",
+        "From which gate can students board the night shuttle?"
+      ],
+      "language": [
+        "Which room hosts the language exchange workshop?",
+        "Where is the language exchange conversation workshop held?"
+      ],
+      "parcel": [
+        "How many digits are in the parcel locker pickup code?",
+        "Do parcel locker pickups require a collection code?"
+      ],
+      "repair": [
+        "Can I replace my own 3D printer nozzle?",
+        "Who handles 3D printer nozzle maintenance?"
+      ],
+      "weather": [
+        "Does outdoor sport continue during a lightning alert?",
+        "What should athletes do when a lightning alert is issued?"
+      ]
+    },
+    "median_nearest": 0.8061860000000001
+  },
+  "after": {
+    "golden_sha256": "c5f3ed60c3ce0231d76ed225f4c416efdc5940a7ba5325f2e4e28492b89f5f32",
+    "rows": [
+      {
+        "query": "How long may a student borrow an equipment kit?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-equipment",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How long can students reserve the media studio?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-studio",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the deadline for the bursary application?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-bursary",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Which day is campus garden orientation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-garden",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How many pages of print credit are granted each week?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-printing",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How long can a bicycle remain in the parking shelter before removal?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-parking",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When does access to the night laboratory end?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-lab",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the loan duration for library course reserves?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-library",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Where does the evening shuttle depart?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-transit",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Who signs the fieldwork risk form?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-fieldwork",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "How late can someone arrive for a music practice reservation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-practice",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When are poster displays taken down?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-poster",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the permitted loan length for equipment kits?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-equipment",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "What is the limit on a media studio booking?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-studio",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "When must a student submit a bursary application?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-alt-bursary",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "If I print double-sided, what weekly sheet limit still applies?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-1",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "After being away for over a fortnight, could my parked bicycle already be removed?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-2",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "The driver asks for identification. Which place do I go to catch that ride?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-3",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Who must approve my paperwork before I take a survey team off campus?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-4",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "Is arriving a quarter of an hour late early enough to retain my booking?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-5",
+        "similarity": 1.0,
+        "covered": true
+      },
+      {
+        "query": "On what weekday does the garden hold volunteer orientation?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-garden",
+        "similarity": 0.447214,
+        "covered": true
+      },
+      {
+        "query": "What is the weekly printing allowance for students?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-1",
+        "similarity": 0.19245,
+        "covered": false
+      },
+      {
+        "query": "After how many days can abandoned bicycles be removed?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-hard-2",
+        "similarity": 0.272166,
+        "covered": false
+      },
+      {
+        "query": "At what time does the night lab close?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-lab",
+        "similarity": 0.25,
+        "covered": false
+      },
+      {
+        "query": "How much time can I keep a book from course reserves?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-library",
+        "similarity": 0.4,
+        "covered": true
+      },
+      {
+        "query": "From which gate can students board the night shuttle?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-transit",
+        "similarity": 0.288675,
+        "covered": false
+      },
+      {
+        "query": "Whose signature is needed on a fieldwork risk form?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-fieldwork",
+        "similarity": 0.612372,
+        "covered": true
+      },
+      {
+        "query": "When is a missed music practice reservation given away?",
+        "group": "in-domain",
+        "topic": "existing-policy",
+        "closest_id": "a3-practice",
+        "similarity": 0.5,
+        "covered": true
+      },
+      {
+        "query": "Do lecture recordings have captions from accessibility services?",
+        "group": "uncovered",
+        "topic": "accessibility",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Who receives lecture video captioning requests?",
+        "group": "uncovered",
+        "topic": "accessibility",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "When is cafeteria food scrap compost collected?",
+        "group": "uncovered",
+        "topic": "compost",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Which day is pickup for food scrap compost caddies?",
+        "group": "uncovered",
+        "topic": "compost",
+        "closest_id": "a3-garden",
+        "similarity": 0.204124,
+        "covered": false
+      },
+      {
+        "query": "Can I replace my own 3D printer nozzle?",
+        "group": "uncovered",
+        "topic": "repair",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Who handles 3D printer nozzle maintenance?",
+        "group": "uncovered",
+        "topic": "repair",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Does outdoor sport continue during a lightning alert?",
+        "group": "uncovered",
+        "topic": "weather",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "What should athletes do when a lightning alert is issued?",
+        "group": "uncovered",
+        "topic": "weather",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "How many digits are in the parcel locker pickup code?",
+        "group": "uncovered",
+        "topic": "parcel",
+        "closest_id": "a3-printing",
+        "similarity": 0.154303,
+        "covered": false
+      },
+      {
+        "query": "Do parcel locker pickups require a collection code?",
+        "group": "uncovered",
+        "topic": "parcel",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Which room hosts the language exchange workshop?",
+        "group": "uncovered",
+        "topic": "language",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      },
+      {
+        "query": "Where is the language exchange conversation workshop held?",
+        "group": "uncovered",
+        "topic": "language",
+        "closest_id": "a3-transit",
+        "similarity": 0.0,
+        "covered": false
+      }
+    ],
+    "coverage_rate": 0.6,
+    "by_group": {
+      "in-domain": 0.8571428571428571,
+      "uncovered": 0.0
+    },
+    "below_threshold": 16,
+    "uncovered_by_topic": {
+      "accessibility": [
+        "Do lecture recordings have captions from accessibility services?",
+        "Who receives lecture video captioning requests?"
+      ],
+      "compost": [
+        "When is cafeteria food scrap compost collected?",
+        "Which day is pickup for food scrap compost caddies?"
+      ],
+      "existing-policy": [
+        "What is the weekly printing allowance for students?",
+        "After how many days can abandoned bicycles be removed?",
+        "At what time does the night lab close?",
+        "From which gate can students board the night shuttle?"
+      ],
+      "language": [
+        "Which room hosts the language exchange workshop?",
+        "Where is the language exchange conversation workshop held?"
+      ],
+      "parcel": [
+        "How many digits are in the parcel locker pickup code?",
+        "Do parcel locker pickups require a collection code?"
+      ],
+      "repair": [
+        "Can I replace my own 3D printer nozzle?",
+        "Who handles 3D printer nozzle maintenance?"
+      ],
+      "weather": [
+        "Does outdoor sport continue during a lightning alert?",
+        "What should athletes do when a lightning alert is issued?"
+      ]
+    },
+    "median_nearest": 0.8061860000000001
+  },
+  "minimum_coverage": 0.85,
+  "passed": false
+}

@@ -42,6 +42,7 @@ switch ($Target) {
     "test" {      # stubs and fakes only: no cluster, no model, no network
         Invoke-Step "api" { & $Py -m pytest -q }
         Invoke-Step "indexer" { & $Py -m pytest -q }
+        Invoke-Step "." { & $Py -m pytest -q eval corpus }
     }
     "cov" {       # the CI gate: at least 60% on the app package
         Invoke-Step "api" { & $Py -m pytest -q --cov=app --cov-report=term-missing --cov-fail-under=60 }

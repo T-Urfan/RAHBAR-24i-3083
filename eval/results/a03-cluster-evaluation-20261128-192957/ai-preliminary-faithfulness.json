@@ -1,0 +1,1737 @@
+{
+  "created_date": "2026-11-28",
+  "provenance": "AI-generated preliminary assessment; not student or human review",
+  "human_faithfulness_labels": 0,
+  "release_gate_credit": false,
+  "scope": "Eight selected clean answers in each of eight real-model evaluation reports. Exact answer and citation comparison is a screening check, not full contextual faithfulness review.",
+  "assessments": [
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "five business days",
+      "saved_answer": "five business days",
+      "answer_sha256": "2f06e571489037ec755ba08fcf4a824d76ad1dcdfaa6f30ac301bf471c363d88",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "f83a27f0cffc480bab5c9d3d8b0193e4",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "cddca6633d0d4c1fba5527d9730d8b46",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "93b7d5eb18eb4257916b10c0f93f1a58",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "3269c2cceb764dd0bd5e3dcbb79837d2",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "92d9b276c734463b94d1c4c882f70192",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "9fd4530dd5c34457a3e38463546b04ca",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "87f4c87ec09149db8f5c9756a863872d",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-1.json",
+      "report_sha256": "ddcbaef5cbe4e4ad33d7a5bd293627991b1d123b65b7080798e3b55bbbb9d800",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "6b02896c10914fa49e955340dcd2a963",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "five business days",
+      "saved_answer": "five business days",
+      "answer_sha256": "2f06e571489037ec755ba08fcf4a824d76ad1dcdfaa6f30ac301bf471c363d88",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "3f48b976aa094c53b6599eeb396b42d4",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "da19a6a61dcd4353a6b797941ed247b1",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "ccecba5c2f534b87b1f1147fc95a49b1",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "cf2b55cdf0134394b3fd3f6eff4c0b87",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "b0d9a8f74d234afaa57a9665945ecfba",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "74c1104e7fa54e3bb8bf763c133b3a04",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "67aac60a81ad4c7a9a17cdbef5118f75",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/baseline-2.json",
+      "report_sha256": "ab6538478d6e0000f66bc797d49fc230e24dff6c40e5a1b47ca72948ee4de8d7",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "0f32f8b1eec5442f93d89edbbb4eb2b4",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "five business days",
+      "saved_answer": "five business days",
+      "answer_sha256": "2f06e571489037ec755ba08fcf4a824d76ad1dcdfaa6f30ac301bf471c363d88",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "ac8ec33c866946cb8e66dfeaaa2d6eb1",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "9fbc1f18262f47f88c0381f54bb79976",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "060bb2436be34b7798d9a7a4311eeec8",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "b6e65022fc63426ab12fa82245f2a7ab",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "aef229cacfd94d9d924086d1c25a31c3",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "1b60dcd7765d4472a595ca16d7d0f698",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "bd5d4e504abb4d51b27fb2789bae5025",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-1.json",
+      "report_sha256": "c4b027fbf446d8bf9cf11706cb535b4968a2dd11a91a6da3ee8d62ba284b472f",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "4aad25b35d7e440a9ba8d355f36fc434",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "five business days",
+      "saved_answer": "five business days",
+      "answer_sha256": "2f06e571489037ec755ba08fcf4a824d76ad1dcdfaa6f30ac301bf471c363d88",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "de323bfef641464ba97dcd10e3cb4658",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "99030226e2eb4625901126e3818080d0",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "084008ffa35546bb8f29f67543169db7",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "ed8bad84127345f79711ae19790a8dc0",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "80f12a4e091d42f982e7a6e399b86023",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "aa791066de374f47be3e06310e3ee804",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "1cd2642ab946493f9a62350dc48c7dd7",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/model-job/candidate-2.json",
+      "report_sha256": "6df1d72742e461b65d0d7f961c66cd8abc35e27b2e8b90bc3e30cd33abded8c1",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "3e5985b9b14d45e99cd32161f752395f",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "seven business days",
+      "saved_answer": "seven business days",
+      "answer_sha256": "0cc67726a92fc0f660437d0d7080804bd58fa06da4980ff2768ef2463ba35b54",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "8a3af3b2096f44b5b15bcd2cf0b25209",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "d5d62f2e412b4675b07664376323920b",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "50f41c05ee854247aa050fcc9682f3c7",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "21dc6440e06b4016a3518d14a8426a80",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "cc3a4936c0a54c13b1c5c94c05b341ef",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "7901cf08d8bb4b659f0d499d0aa0b7a7",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "5802d18f9f654e6e916e54d46bf75ecd",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-1.json",
+      "report_sha256": "50c249ee94d826f03ff5865d62cee5203674ba52ddb405c89bcd94e05f0cb4a7",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "05600389ede04e7bafc9a4ee0a24588a",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "seven business days",
+      "saved_answer": "seven business days",
+      "answer_sha256": "0cc67726a92fc0f660437d0d7080804bd58fa06da4980ff2768ef2463ba35b54",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "05aca40fee3e4b78ace8f159dd5f0991",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "84b25391e4824768a4602780438a6fcb",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "26a134b9fcd44ccb91dc7596e58cee6c",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "d2def0c8a0174029a58fb09c07045b8b",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "222f430a63c54617bcd04aa47c26885a",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "6edb5bff8dd94707825fb6827727b506",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "b640ca9b17e743c6acf4d2c63056c507",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/baseline-2.json",
+      "report_sha256": "413dd557b628699b3677b3e5fc33135db2818d367208c9f18afb818fc79e139d",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "264d82885ac34f8a92205b371850d5d5",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "seven business days",
+      "saved_answer": "seven business days",
+      "answer_sha256": "0cc67726a92fc0f660437d0d7080804bd58fa06da4980ff2768ef2463ba35b54",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "61b10f493b67421488e8cba6d62a870c",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "8771d05d6e53497aba924a994a0d582b",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "f5e439357c9d4143aaf44e0232689ded",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "7c19179d791c4732ac20ea3f5e956826",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "f9a0076eee4b446f93af0b9ee5a506f4",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "cdd5ca5bda34484d90382e442cb2e934",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "456cb5b24ee9422180958b4cb420e757",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-1.json",
+      "report_sha256": "912d641179465017674f26740a3ff1e0dc759c354b6f89e3b49e2eeb666fe337",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "9ed225b18ff542c0b9b4215f6d4eab4c",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-equipment",
+      "question": "How long may a student borrow an equipment kit?",
+      "expected_answer": "seven business days",
+      "saved_answer": "seven business days",
+      "answer_sha256": "0cc67726a92fc0f660437d0d7080804bd58fa06da4980ff2768ef2463ba35b54",
+      "citations": [
+        {
+          "source": "equipment.md",
+          "section": "Equipment Lending",
+          "page": 1
+        }
+      ],
+      "trace_id": "19e7bc0e822b4aa1a4a315884cf0e194",
+      "expected_source_page": [
+        {
+          "source": "equipment.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-studio",
+      "question": "How long can students reserve the media studio?",
+      "expected_answer": "two hours",
+      "saved_answer": "two hours",
+      "answer_sha256": "ed5ef52f07051375cdced09522cb5acf6eab541f9f732de2471661d832c3f930",
+      "citations": [
+        {
+          "source": "studio.md",
+          "section": "Studio Booking",
+          "page": 1
+        }
+      ],
+      "trace_id": "8654d8b330064c32a3a6ce9be6211810",
+      "expected_source_page": [
+        {
+          "source": "studio.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-bursary",
+      "question": "What is the deadline for the bursary application?",
+      "expected_answer": "March 12",
+      "saved_answer": "March 12",
+      "answer_sha256": "964c9d202227e8870243530f09fb96f20f9f718b7be23c16d6664d08add7f3bb",
+      "citations": [
+        {
+          "source": "bursary.md",
+          "section": "Bursary Applications",
+          "page": 1
+        }
+      ],
+      "trace_id": "a89521cef27d46e79923a138e5f7f71a",
+      "expected_source_page": [
+        {
+          "source": "bursary.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-garden",
+      "question": "Which day is campus garden orientation?",
+      "expected_answer": "Saturday",
+      "saved_answer": "Saturday",
+      "answer_sha256": "dbe35c7363c2f7ec747b902fb240907fc58ae00b98f107be2d4c7b9cd7f6226e",
+      "citations": [
+        {
+          "source": "garden.md",
+          "section": "Campus Garden",
+          "page": 1
+        }
+      ],
+      "trace_id": "19132d7d284345cf85f5961070862338",
+      "expected_source_page": [
+        {
+          "source": "garden.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-printing",
+      "question": "How many pages of print credit are granted each week?",
+      "expected_answer": "twenty sheets",
+      "saved_answer": "twenty",
+      "answer_sha256": "7c2c4df740f720b0c861920dc27692c4d4b5daa65d6330a593c931d35f8ac737",
+      "citations": [
+        {
+          "source": "printing.md",
+          "section": "Print Credit",
+          "page": 1
+        }
+      ],
+      "trace_id": "660da5209a6f493a89e8307dab74e072",
+      "expected_source_page": [
+        {
+          "source": "printing.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Answer says twenty, matching the twenty-sheet weekly limit; citation points to printing.md page 1. Unit is omitted in the saved answer.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-parking",
+      "question": "How long can a bicycle remain in the parking shelter before removal?",
+      "expected_answer": "fourteen days",
+      "saved_answer": "14 days",
+      "answer_sha256": "60acc36e5d51315d92d69fa8dc75929ce56ac4582214c9148c15314ba848f0d0",
+      "citations": [
+        {
+          "source": "parking.md",
+          "section": "Bicycle Parking",
+          "page": 1
+        }
+      ],
+      "trace_id": "3c55d296f1384133b8f49d35d974ac92",
+      "expected_source_page": [
+        {
+          "source": "parking.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": false,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "14 days is equivalent to fourteen days; citation points to parking.md page 1.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-lab",
+      "question": "When does access to the night laboratory end?",
+      "expected_answer": "9 PM",
+      "saved_answer": "9 PM",
+      "answer_sha256": "9bbd36658f287bbb901cc06ea88af40a7d15e384d9fc028ab521d088b1c2dc45",
+      "citations": [
+        {
+          "source": "lab.md",
+          "section": "Night Laboratory",
+          "page": 1
+        }
+      ],
+      "trace_id": "c9c8d8b579e246c8a8c265971048fd2d",
+      "expected_source_page": [
+        {
+          "source": "lab.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    },
+    {
+      "report": "eval/results/a03-cluster-evaluation-20261128-192957/batch-b-job/candidate-2.json",
+      "report_sha256": "8092b495198d5233b0772a3ef0cd6cead2ef23a2124af4984d95530a87434162",
+      "question_id": "a3-library",
+      "question": "What is the loan duration for library course reserves?",
+      "expected_answer": "three hours",
+      "saved_answer": "three hours",
+      "answer_sha256": "cf2e9e0622c271bec63da0858b992e553244a0ff213b0955d5dc21bf2ba107a5",
+      "citations": [
+        {
+          "source": "library.md",
+          "section": "Library Course Reserves",
+          "page": 1
+        }
+      ],
+      "trace_id": "2fdc5e8db91b4591ab04cdf9bf731f0c",
+      "expected_source_page": [
+        {
+          "source": "library.md",
+          "page": 1
+        }
+      ],
+      "preliminary_exact_answer_and_citation_match": true,
+      "assessment_method": "AI-assisted exact-answer and source-page citation check; not a manual faithfulness judgment",
+      "rationale": "Saved answer equals the benchmark expected answer and cites an expected source/page.",
+      "preliminary_semantic_answer_and_citation_match": true
+    }
+  ]
+}

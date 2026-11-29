@@ -29,4 +29,8 @@ htmlcov/
 
 # Local scratch
 *.log
+!/docs/evidence/a02-fresh/*.log
 .DS_Store
+
+# Portable transfer artifacts are generated locally.
+/output/submission/

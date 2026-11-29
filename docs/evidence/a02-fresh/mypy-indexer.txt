@@ -1,0 +1,5 @@
+Working directory: indexer
+Command: "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\Scripts\python.exe" -B -m mypy --cache-dir "D:\Semester 5\Software Construction and Development\24i3083_Assignment\24i3083_Assignment\rahbar-fresh\.venv\mypy-indexer" pipeline
+Exit: 0
+
+Success: no issues found in 11 source files

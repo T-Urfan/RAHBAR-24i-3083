@@ -58,8 +58,8 @@ jobs:
         run: cd api && pytest -q -rs --cov=app --cov-report=term --cov-fail-under=60
       - name: pytest indexer (coverage gate 60%)
         run: cd indexer && pytest -q -rs --cov=pipeline --cov-report=term --cov-fail-under=60
-      - name: pytest eval
-        run: pytest -q -rs eval
+      - name: pytest eval and corpus
+        run: python -m pytest -q -rs eval corpus
 
   # The real OCR test, with the native Tesseract binary. Tesseract comes from conda-forge,
   # not from the runner's Ubuntu apt mirrors (their DNS failed on our CI runs).
@@ -191,7 +191,20 @@ jobs:
             kind load docker-image $image:ci --name rahbar
           done
       - name: Apply the manifests
-        run: kubectl apply -k k8s/overlays/ci
+        run: |
+          # The ingress controller can be available before its webhook accepts requests.
+          for attempt in $(seq 1 30); do
+            if output=$(kubectl apply -k k8s/overlays/ci 2>&1); then
+              printf '%s\n' "$output"
+              exit 0
+            fi
+            printf '%s\n' "$output" >&2
+            if ! grep -Fq 'failed calling webhook "validate.nginx.ingress.kubernetes.io"' <<<"$output"; then
+              exit 1
+            fi
+            if [ "$attempt" -lt 30 ]; then sleep 5; fi
+          done
+          exit 1
       - name: Wait for the data tier
         run: |
           diagnose() {

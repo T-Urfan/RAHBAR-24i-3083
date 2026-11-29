@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import logging
 import time
+
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -30,6 +31,7 @@ from pydantic import ValidationError
 
 from ..config import Settings
 from ..logjson import request_id_var
+from . import ragops_trace
 from ..providers.llm.base import LLMProvider, ProviderError
 from ..retrieval.base import Retriever
 from ..routes import metrics as m
@@ -65,14 +67,17 @@ class _Trace:
 
 def _refs(passages: list[Passage]) -> list[RetrievedRef]:
     return [RetrievedRef(chunk_id=p.chunk_id, source=p.source, section=p.section, page=p.page,
-                         score=p.score, doc_version=p.doc_version, superseded=p.superseded,
+                         page_end=p.page_end, score=p.score, document_id=p.document_id,
+                         doc_version=p.doc_version, superseded=p.superseded,
                          clauses=p.clauses)
             for p in passages]
 
 
 def _response(answer: str, citations: list[Any], answered: bool, confidence: str,
               passages: list[Passage], provider: str, cached: bool = False) -> AskResponse:
+    audit = ragops_trace.EVENT.get()
     return AskResponse(request_id=request_id_var.get(), answer=answer, citations=citations,
+                       trace_id=audit['trace_id'] if audit is not None else None,
                        answered_from_context=answered, confidence=confidence,  # type: ignore[arg-type]
                        retrieved=_refs(passages), provider=provider, cached=cached)
 
@@ -126,6 +131,8 @@ def answer_question(question: str, retriever: Retriever, provider: LLMProvider,
                    include_superseded=wants_older_version(question))
     passages: list[Passage] = []
     response: AskResponse | None = None
+    audit = ragops_trace.start(question)
+    token = ragops_trace.EVENT.set(audit)
     try:
         response = _answer(question, retriever, provider, settings, cache, trace, passages)
         if cache is not None:
@@ -134,6 +141,22 @@ def answer_question(question: str, retriever: Retriever, provider: LLMProvider,
     finally:
         m.IN_FLIGHT.dec()
         trace.ms["total"] = round((time.perf_counter() - started) * 1000, 1)
+        if audit is not None:
+            ragops_trace.capture(request_id=request_id_var.get(), embed_model=settings.embed_model,
+                             generation_model=settings.llm_model, provider=provider.name,
+                             top_k=settings.top_k, latency_ms=trace.ms, cache=trace.cache,
+                             settings={'floor': settings.relevance_floor,
+                                       'min_confidence': settings.min_confidence,
+                                       'temperature': settings.temperature,
+                                       'context_limit': settings.llm_num_ctx,
+                                       'token_limit': settings.llm_max_tokens,
+                                       'cache_enabled': settings.cache_enabled},
+                             retrieved=[ref.model_dump() for ref in _refs(passages)],
+                             abstention=trace.abstained, fallback=trace.fallback,
+                             rejected_citations=trace.rejected_citations,
+                             response=response.model_dump() if response else None)
+            ragops_trace.finish(audit)
+        ragops_trace.EVENT.reset(token)
         log.info("answered", extra={
             "retriever": retriever.name, "provider": provider.name, "top_k": settings.top_k,
             "chunk_ids": [p.chunk_id for p in passages],
@@ -172,15 +195,25 @@ def _answer(question: str, retriever: Retriever, provider: LLMProvider, settings
                  and generation is not None and not trace.followup)
     if use_cache:
         assert cache is not None and vector is not None and generation is not None
+        lookup_started = time.perf_counter()
         hit = cache.lookup(vector, generation, trace.include_superseded)
+        trace.ms['cache'] = round((time.perf_counter() - lookup_started) * 1000, 1)
         trace.cache = "hit" if hit else "miss"
         m.record_cache(trace.cache)
         if hit:
             trace.cache_similarity = round(hit.similarity, 4)
             body = {**hit.response, "request_id": request_id_var.get(), "cached": True}
             cached = AskResponse.model_validate(body)
+            if (event := ragops_trace.EVENT.get()) is not None:
+                ragops_trace.capture(collection=generation, cache_hit=True,
+                                 cached_from_trace_id=cached.trace_id,
+                                 prompt_status='not generated on a cache hit')
+                cached.trace_id = event['trace_id']
             passages.extend(Passage(chunk_id=r.chunk_id, text="", source=r.source,
-                                    section=r.section, page=r.page, score=r.score)
+                                    section=r.section, page=r.page, page_end=r.page_end,
+                                    score=r.score, document_id=r.document_id,
+                                    doc_version=r.doc_version, superseded=r.superseded,
+                                    clauses=r.clauses)
                             for r in cached.retrieved)
             return cached
     else:
@@ -203,6 +236,12 @@ def _answer(question: str, retriever: Retriever, provider: LLMProvider, settings
 
     # the relevance floor: abstain without asking the model
     grounded = [p for p in passages if p.score >= settings.relevance_floor]
+    if ragops_trace.EVENT.get() is not None:
+        rejected = [p for p in grounded if ragops_trace.is_injected(p.text)]
+        ragops_trace.capture(injection=[{'chunk_id': p.chunk_id, 'source': p.source,
+                                     'document_id': p.document_id, 'version': p.doc_version,
+                                     'action': 'excluded from prompt'} for p in rejected])
+        grounded = [p for p in grounded if p not in rejected]
     if not grounded:
         return _abstain("floor", trace, passages, provider)
 

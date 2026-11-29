@@ -336,3 +336,40 @@ python scripts/check_submission.py
 
 Diagnosis order for anything broken: `kubectl get pods`, then `kubectl describe pod`
 (Events), then `kubectl logs` (add `--previous` for a crashed container).
+
+## Fresh A02 verification questions
+
+**Why validate the corpus twice?** The download writes a manifest that describes what arrived. The tracked reference pins the bytes that were evaluated. The Kubernetes fetch init container compares to that independent reference before the indexer can publish a collection.
+
+**Why can the evaluator return 2?** A candidate only earns a gated score after the question IDs and measurement samples match the intended dataset. Result 2 flags incomplete data or a failed API request. Result 1 means the measured candidate missed a release threshold.
+
+**What did Windows prove?** All nine corpus hashes, real scanned-page OCR, 501 extracted chunks, automated suites, static manifest schemas, and HTTP behavior on loopback. The browser screenshot labels the stub provider. These runs do not establish live Kubernetes behavior or model-backed golden results. See [verification and raw evidence](A02-VERIFICATION.md).
+
+
+## A03 Windows viva
+
+- **How is publication atomic?** The writer verifies metadata and payloads before chunking,
+  stages a versioned collection, verifies counts by document ID, and moves the active pointer
+  after verification. An unchanged document reuses stored vectors.
+- **What happens to a corrupt upload or stale replacement?** The ingestion working copy moves
+  to quarantine. A rejected replacement preserves the previous active document. Omission
+  from the authoritative manifest explicitly withdraws the document.
+- **How do you prove deleted and superseded versions stay out of current retrieval?** Look at
+  the active counts and names in the Batch B JSON. The old snapshot remains available for
+  rollback. The archive restore validates the original SHA-256 and republishes it under a new
+  version.
+- **What is the release experiment?** Baseline and candidate share a content fingerprint and
+  generation configuration. Top k changes from 5 to 6. The gate compares both reviewed
+  repeats. Missing or incomparable data blocks approval.
+- **What does the injection trace prove?** Chroma ranked the planted chunk first. The
+  retrieval guard excluded it before the prompt was transmitted. The provider command
+  returned a 404 because the generation model was absent. The guard evidence is genuine
+  and the model result remains pending.
+- **Why did coverage and recall move in different directions?** Coverage measures how many
+  simulated queries resemble labeled questions. Retrieval recall measures how many labeled
+  source passages appear in the top k. Adding unrelated but similar policies can dilute
+  retrieval while adding new labels increases coverage.
+- **What do the Kubernetes objects do?** The writer Job and CronJob ingest, PVCs preserve
+  the data lake and evidence, ConfigMap holds the policy, the shadow Deployment isolates
+  the candidate, and the readiness plus rolling strategy guards traffic. Explain the
+  distinction between static schema validation and runtime evidence.

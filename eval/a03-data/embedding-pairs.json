@@ -1,0 +1,152 @@
+[
+  {
+    "type": "paraphrase",
+    "left": "How long may a student borrow an equipment kit?",
+    "right": "What is the permitted loan length for equipment kits?"
+  },
+  {
+    "type": "unrelated",
+    "left": "How long may a student borrow an equipment kit?",
+    "right": "How do I apply for a diplomatic passport?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "How long can students reserve the media studio?",
+    "right": "What is the limit on a media studio booking?"
+  },
+  {
+    "type": "unrelated",
+    "left": "How long can students reserve the media studio?",
+    "right": "What is the veterinary clinic fee for a rabbit?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "What is the deadline for the bursary application?",
+    "right": "When must a student submit a bursary application?"
+  },
+  {
+    "type": "unrelated",
+    "left": "What is the deadline for the bursary application?",
+    "right": "When are earthquake insurance premiums due?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "Which day is campus garden orientation?",
+    "right": "On what weekday does the garden hold volunteer orientation?"
+  },
+  {
+    "type": "unrelated",
+    "left": "Which day is campus garden orientation?",
+    "right": "Can ocean kayaks be purchased with a meal voucher?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "How many pages of print credit are granted each week?",
+    "right": "What is the weekly printing allowance for students?"
+  },
+  {
+    "type": "unrelated",
+    "left": "How many pages of print credit are granted each week?",
+    "right": "What is the approved vaccination schedule for sheep?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "How long can a bicycle remain in the parking shelter before removal?",
+    "right": "After how many days can abandoned bicycles be removed?"
+  },
+  {
+    "type": "unrelated",
+    "left": "How long can a bicycle remain in the parking shelter before removal?",
+    "right": "How do I apply for a diplomatic passport?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "When does access to the night laboratory end?",
+    "right": "At what time does the night lab close?"
+  },
+  {
+    "type": "unrelated",
+    "left": "When does access to the night laboratory end?",
+    "right": "What is the veterinary clinic fee for a rabbit?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "What is the loan duration for library course reserves?",
+    "right": "How much time can I keep a book from course reserves?"
+  },
+  {
+    "type": "unrelated",
+    "left": "What is the loan duration for library course reserves?",
+    "right": "When are earthquake insurance premiums due?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "Where does the evening shuttle depart?",
+    "right": "From which gate can students board the night shuttle?"
+  },
+  {
+    "type": "unrelated",
+    "left": "Where does the evening shuttle depart?",
+    "right": "Can ocean kayaks be purchased with a meal voucher?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "Who signs the fieldwork risk form?",
+    "right": "Whose signature is needed on a fieldwork risk form?"
+  },
+  {
+    "type": "unrelated",
+    "left": "Who signs the fieldwork risk form?",
+    "right": "What is the approved vaccination schedule for sheep?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "How late can someone arrive for a music practice reservation?",
+    "right": "When is a missed music practice reservation given away?"
+  },
+  {
+    "type": "unrelated",
+    "left": "How late can someone arrive for a music practice reservation?",
+    "right": "How do I apply for a diplomatic passport?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "When are poster displays taken down?",
+    "right": "On which day are the posters removed from display?"
+  },
+  {
+    "type": "unrelated",
+    "left": "When are poster displays taken down?",
+    "right": "What is the veterinary clinic fee for a rabbit?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "What is the permitted loan length for equipment kits?",
+    "right": "When must borrowed equipment be returned?"
+  },
+  {
+    "type": "unrelated",
+    "left": "What is the permitted loan length for equipment kits?",
+    "right": "When are earthquake insurance premiums due?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "What is the limit on a media studio booking?",
+    "right": "What duration is available per media studio reservation?"
+  },
+  {
+    "type": "unrelated",
+    "left": "What is the limit on a media studio booking?",
+    "right": "Can ocean kayaks be purchased with a meal voucher?"
+  },
+  {
+    "type": "paraphrase",
+    "left": "When must a student submit a bursary application?",
+    "right": "When does the scholarship bursary form close?"
+  },
+  {
+    "type": "unrelated",
+    "left": "When must a student submit a bursary application?",
+    "right": "What is the approved vaccination schedule for sheep?"
+  }
+]

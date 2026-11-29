@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-11-28T14:30:35.397620+00:00",
+  "first_status": "BLOCKED",
+  "second_status": "BLOCKED",
+  "delta_second_minus_first": {
+    "embedding.gap": null,
+    "embedding.max_repeat_delta": null,
+    "embedding.p95_seconds": null,
+    "generation.abstention_correctness": null,
+    "generation.citation_validity": null,
+    "generation.faithfulness": null,
+    "generation.latency_p50_seconds": null,
+    "generation.latency_p95_seconds": null,
+    "retrieval.MRR": null,
+    "retrieval.nDCG@5": null,
+    "retrieval.recall@3": null,
+    "retrieval.recall@5": null,
+    "robustness.recall@5_drop": null
+  }
+}

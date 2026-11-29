@@ -1,0 +1,116 @@
+{
+  "scope": "real corpus: extraction, Tesseract OCR, cleaning, and chunking before embedding",
+  "documents": 9,
+  "elapsed_seconds": 103.694,
+  "chunk_size": 400,
+  "chunk_overlap": 50,
+  "amplification": 1.028,
+  "summary": {
+    "chunks": 501,
+    "source_words": 64078,
+    "stored_words": 65901,
+    "ocr_pages": 41,
+    "tables": 23
+  },
+  "per_document": [
+    {
+      "source": "undergraduate-academic-rules-aug-2023.pdf",
+      "doc_version": "2023-08",
+      "superseded": true,
+      "chunks": 20,
+      "source_words": 4662,
+      "stored_words": 4954,
+      "ocr_pages": 24,
+      "tables": 0,
+      "seconds": 38.651
+    },
+    {
+      "source": "academic-rules-handbook-jun-2026.pdf",
+      "doc_version": "2026-06",
+      "superseded": false,
+      "chunks": 59,
+      "source_words": 8573,
+      "stored_words": 8725,
+      "ocr_pages": 5,
+      "tables": 6,
+      "seconds": 10.613
+    },
+    {
+      "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+      "doc_version": "2026",
+      "superseded": false,
+      "chunks": 31,
+      "source_words": 3175,
+      "stored_words": 3175,
+      "ocr_pages": 0,
+      "tables": 0,
+      "seconds": 2.141
+    },
+    {
+      "source": "student-handbook-jun-2026.pdf",
+      "doc_version": "2026-06",
+      "superseded": false,
+      "chunks": 40,
+      "source_words": 10345,
+      "stored_words": 11161,
+      "ocr_pages": 4,
+      "tables": 6,
+      "seconds": 11.196
+    },
+    {
+      "source": "annual-report-2019-20.pdf",
+      "doc_version": "2019-20",
+      "superseded": false,
+      "chunks": 56,
+      "source_words": 6914,
+      "stored_words": 7065,
+      "ocr_pages": 0,
+      "tables": 7,
+      "seconds": 6.569
+    },
+    {
+      "source": "annual-report-2023-24.pdf",
+      "doc_version": "2023-24",
+      "superseded": false,
+      "chunks": 270,
+      "source_words": 27349,
+      "stored_words": 27635,
+      "ocr_pages": 0,
+      "tables": 4,
+      "seconds": 18.82
+    },
+    {
+      "source": "fee-structure-page.html",
+      "doc_version": "2026-27",
+      "superseded": false,
+      "chunks": 8,
+      "source_words": 538,
+      "stored_words": 538,
+      "ocr_pages": 0,
+      "tables": 0,
+      "seconds": 0.019
+    },
+    {
+      "source": "grading-page.html",
+      "doc_version": "2026",
+      "superseded": false,
+      "chunks": 6,
+      "source_words": 765,
+      "stored_words": 765,
+      "ocr_pages": 0,
+      "tables": 0,
+      "seconds": 0.021
+    },
+    {
+      "source": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+      "doc_version": "2022-05",
+      "superseded": false,
+      "chunks": 11,
+      "source_words": 1757,
+      "stored_words": 1883,
+      "ocr_pages": 8,
+      "tables": 0,
+      "seconds": 15.663
+    }
+  ]
+}
