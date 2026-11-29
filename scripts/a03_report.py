@@ -416,7 +416,7 @@ def main() -> int:
           "review and live cluster evidence remain pending.")
     p("Screenshot appendix", "Heading2")
     if args.cluster_evidence:
-        p("Four terminal screenshots are attached. Saved commands, Job logs and JSON "
+        p("The A–F terminal screenshot appendix is attached. Saved commands, Job logs and JSON "
           "reports are under eval/results/a03-cluster-evaluation-20261128-192957."
           if final_review else
           "The required uncropped terminal screenshots are pending. Saved commands, Job "
@@ -610,18 +610,27 @@ def main() -> int:
 
     if args.screenshots_dir:
         screenshots = (
-            ("a03-cluster-live.png", "Live cluster workloads and persistent volumes",
-             ("The restarted Minikube node was ready; the API had 3/3 replicas, the "
-              "candidate 1/1, and all listed PVCs were bound.")),
-            ("a03-evaluation-gate.png", "Corrected-set evaluation and gate",
-             ("Four real-model runs shared the corrected golden hash. The evaluator Job "
-              "exited failed because the new answers lack manual faithfulness labels.")),
-            ("a03-rollout-trace.png", "Rollout history and saved rollback trace",
-             ("The live Deployment retained rollout history. The saved rollback response "
-              "answered seven business days and identified its trace ID.")),
-            ("a03-network-policy.png", "NetworkPolicy allow and deny probe",
-             ("An evaluator-labelled pod received HTTP 200 from the API readiness "
-              "endpoint. An untrusted pod timed out under the default-deny policy.")),
+            ("a03-a1-verification.png", "A1 — Batch B verification", "Per-document checks, pass/fail values, and reasons from the saved verification report."),
+            ("a03-a2-unchanged.png", "A2 — Unchanged corpus rerun", "The unchanged rerun embedded zero chunks."),
+            ("a03-b-evaluation.png", "B — Three evaluation levels", "Module, component, and end-to-end metrics for four corrected-set runs."),
+            ("a03-c-gate.png", "C — Release gate", "Initial failure and reviewed, passing gate decisions."),
+            ("a03-d1-trace-part-1.png", "D1 — Full trace, part 1", "Exact saved trace JSON, characters 1–2005."),
+            ("a03-d1-trace-part-2.png", "D1 — Full trace, part 2", "Exact saved trace JSON, characters 2006–4010."),
+            ("a03-d1-trace-part-3.png", "D1 — Full trace, part 3", "Exact saved trace JSON, characters 4011–6016."),
+            ("a03-d2-prompt-system-1.png", "D2 — Reconstructed system prompt, part 1", "The system message saved in the trace."),
+            ("a03-d2-prompt-system-2.png", "D2 — Reconstructed system prompt, part 2", "Continuation of the system message saved in the trace."),
+            ("a03-d2-prompt-system-3.png", "D2 — Reconstructed system prompt, part 3", "Continuation of the system message saved in the trace."),
+            ("a03-d2-prompt-system-4.png", "D2 — Reconstructed system prompt, part 4", "Final portion of the system message saved in the trace."),
+            ("a03-d2-prompt-user.png", "D2 — Reconstructed user prompt", "The retrieved passage and user question sent to the model."),
+            ("a03-e-coverage.png", "E — Coverage before and after", "Measured coverage before and after the Batch B correction."),
+            ("a03-f1-cluster-resources-a.png", "F1 — Kubernetes resources, part 1", "Live kubectl resource listing."),
+            ("a03-f1-cluster-resources-b.png", "F1 — Kubernetes resources, part 2", "Live kubectl resource listing continued."),
+            ("a03-f1-cluster-resources-c.png", "F1 — Kubernetes resources, part 3", "Live kubectl resource listing continued."),
+            ("a03-f2-job-logs.png", "F2 — Completed Job logs", "Ingestion and evaluation Job logs from the live cluster."),
+            ("a03-f3-configmap-gate.png", "F3 — Strict ConfigMap and failed gate", "Live gate failure after a stricter policy edit."),
+            ("a03-f3-configmap-restored.png", "F3 — Restored ConfigMap and passing gate", "The original policy and passing reviewed gate."),
+            ("a03-f4-rollout-undo-command.png", "F4 — API rollout and undo", "Live rollout, undo, and API query."),
+            ("a03-f4-rollout-undo-trace.png", "F4 — Trace after rollback", "The response trace identifies the served collection and embedding model."),
         )
         for filename, title, caption in screenshots:
             path = args.screenshots_dir / filename
