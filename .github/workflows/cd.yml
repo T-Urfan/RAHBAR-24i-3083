@@ -42,7 +42,7 @@ jobs:
         run: |
           (cd api && pytest -q -rs --cov=app --cov-fail-under=60)
           (cd indexer && pytest -q -rs --cov=pipeline --cov-fail-under=60)
-          pytest -q -rs eval corpus
+          python -m pytest -q -rs eval corpus
 
   # Same as ci.yml: Tesseract from conda-forge, the real scanned-PDF OCR test must run.
   ocr:
