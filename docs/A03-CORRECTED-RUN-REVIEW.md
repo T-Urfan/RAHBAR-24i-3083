@@ -1,6 +1,6 @@
 # A03 corrected-set answer review worksheet
 
-These are **new** real-model answers. The earlier Taha Urfan review applies to an older baseline only. The four templates now contain AI-assisted draft decisions and reasons, based on the saved answer and exact prompt context for each trace. They are **not human labels**. The evaluator rejects them while `review_provenance` is `ai_draft` or `human_confirmed` is `false`.
+These are **new** real-model answers. The earlier Taha Urfan review applies to an older baseline only. The four templates began as AI-assisted draft decisions based on the saved answer and exact prompt context for each trace. Taha confirmed reviewing all 32 on 29 November 2026. The evaluator validated each set against its own saved report, and both corrected-set release gates passed.
 
 ## How Taha can complete this review
 

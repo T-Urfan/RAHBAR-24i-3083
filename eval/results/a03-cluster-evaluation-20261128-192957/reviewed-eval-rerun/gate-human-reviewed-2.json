@@ -1,0 +1,156 @@
+{
+  "timestamp": "2026-11-29T14:01:09.489344+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "metric": "embedding.gap",
+      "passed": true,
+      "baseline": 0.3725693046199975,
+      "candidate": 0.3725693046199975,
+      "limits": {
+        "min": 0.1,
+        "max_drop": 0.02
+      },
+      "failed": []
+    },
+    {
+      "metric": "embedding.max_repeat_delta",
+      "passed": true,
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "limits": {
+        "max": 0.0001
+      },
+      "failed": []
+    },
+    {
+      "metric": "embedding.p95_seconds",
+      "passed": true,
+      "baseline": 0.041814923999481834,
+      "candidate": 0.062394032000156585,
+      "limits": {
+        "max": 30.0
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.abstention_correctness",
+      "passed": true,
+      "baseline": 0.9231,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.8,
+        "max_drop": 0.1
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.citation_validity",
+      "passed": true,
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "limits": {
+        "min": 0.95,
+        "max_drop": 0.02
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.faithfulness",
+      "passed": true,
+      "baseline": 0.875,
+      "candidate": 0.875,
+      "limits": {
+        "min": 0.85,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "generation.latency_p95_seconds",
+      "passed": true,
+      "baseline": 1.8209647209996547,
+      "candidate": 2.8299073770003815,
+      "limits": {
+        "max": 120.0
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.MRR",
+      "passed": true,
+      "baseline": 0.95,
+      "candidate": 0.95,
+      "limits": {
+        "min": 0.6,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.nDCG@5",
+      "passed": true,
+      "baseline": 0.95,
+      "candidate": 0.95,
+      "limits": {
+        "min": 0.65,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.recall@3",
+      "passed": true,
+      "baseline": 0.95,
+      "candidate": 0.95,
+      "limits": {
+        "min": 0.65,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "retrieval.recall@5",
+      "passed": true,
+      "baseline": 0.95,
+      "candidate": 0.95,
+      "limits": {
+        "min": 0.75,
+        "max_drop": 0.05
+      },
+      "failed": []
+    },
+    {
+      "metric": "robustness.recall@5_drop",
+      "passed": true,
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "limits": {
+        "max": 0.15
+      },
+      "failed": []
+    }
+  ],
+  "errors": [],
+  "candidate_configuration": {
+    "top_k": 6
+  },
+  "collection": "ragops-candidate-b-v20261128t163451243657-f07f02",
+  "baseline_collection": "ragops-live-v20261128t142544372639-76b67a",
+  "baseline_configuration": {
+    "top_k": 5
+  },
+  "index_fingerprint": "f4cdd01cf3deb7d11eae15029b3f4a983937766c9fd45811372f22efee5049f7",
+  "models": {
+    "nomic-embed-text": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "shared_settings": {
+    "floor": 0.6,
+    "min_confidence": "medium",
+    "temperature": 0.1,
+    "context_limit": 4096,
+    "token_limit": 512,
+    "cache_enabled": false
+  }
+}
