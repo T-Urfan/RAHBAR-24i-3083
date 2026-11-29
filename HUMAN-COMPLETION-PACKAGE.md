@@ -169,10 +169,10 @@ of evidence collection. Full qualification and live acceptance remain separate.
 
 | ID | Item for the user, group member or instructor | Confirmation or evidence link |
 |---|---|---|
-| G1 | Actual group members' names and roll numbers for the A03 first page. Confirm who will attend and explain the project at the demo, including any instructor-approved exception. | ____ |
-| G2 | Actual contribution of each person, with verified files or commit/PR links where available. Confirm truthful Git attribution and the A03 contribution table. | ____ |
+| G1 | A03 identity and demo attendance. Taha Urfan (24I-3083) reports working solo; confirm whether the instructor has accepted a solo submission where the handout calls for a pair. | Solo identity supplied; instructor exception not documented. |
+| G2 | Record Taha's actual contributions with verified files or commit/PR links. Do not invent a second student's contribution because two GitHub accounts were used. | Contribution details need Taha's confirmation. |
 | G3 | Confirm AI use. Identify the tools, work they shaped, what the students changed or verified and why. Integrate the confirmed A02 disclosure into `docs/AI-USAGE.md`. A03 calls for a two- to three-line report statement. | ____ |
-| G4 | The recorded instructor-approved second-account arrangement is two accounts belonging to one user. If the handout's two-person or contribution requirement needs a separate exception, provide its confirmed scope. | ____ |
+| G4 | The recorded second-account arrangement uses two accounts belonging to Taha. This does not satisfy a two-person contribution requirement; supply the instructor's decision on any solo exception. | Instructor decision not documented. |
 | G5 | Confirm A02 protected-main PR review by an actual authorized reviewer and successful CI requirements. Confirm the corpus nomination PR if recorded. Supply genuine red-to-green PR evidence, the successful CD run and SHA-tagged Docker Hub links once available. Confirm instructor access if the repository is private. | ____ |
 | G6 | Confirm any needed instructor-approved extension or accepted submission availability, given the A02 handout's published deadline. Confirm the actual team submission owner and repository/CI/image links when ready. | ____ |
 | G7 | When prerequisites exist, give separate explicit permission for the top-k 6 retry, any live disposable cluster mutation, and any external GitHub, registry or submission action. Name the operation and target context/account. The candidate also requires sustained 4.5 GiB admission. | ____ |

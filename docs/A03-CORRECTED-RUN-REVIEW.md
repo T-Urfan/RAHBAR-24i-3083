@@ -2,6 +2,15 @@
 
 These are **new** real-model answers. The earlier Taha Urfan review applies to an older baseline only. A reviewer must inspect each run's retrieved prompt evidence before deciding Supported or Unsupported. Blank templates are not human labels.
 
+## How Taha can complete this review
+
+1. Open each of the four `docs/human-input/a03-corrected-rerun-*-template.json` files. Each file contains eight saved answers from one run.
+2. For each row, open its `trace_file`, find the exact `trace_id`, and read the context in `prompt_attempts[0].messages[-1].content`. Compare the saved answer and citation with that context and the cited policy. The same answer text in another run still needs its own context check.
+3. Set `faithful` to the JSON boolean `true` only if the answer is fully supported; otherwise use `false`. Set `reviewer` to `Taha Urfan`, `review_date` to the actual review date, and `rationale` to one short source-based reason. Keep the answer hash, citations and trace ID unchanged.
+4. Save all four files and tell Codex to validate them and rerun the release gate. Taha is the sole student reviewer; no second student's review is claimed.
+
+Using two GitHub accounts does not establish a two-person group. If the handout requires a pair, confirm any solo-submission exception with the instructor separately.
+
 | Run | ID | Question | Saved answer | Citation | Trace ID | Decision and reason |
 |---|---|---|---|---|---|---|
 | baseline-1 | `a3-equipment` | How long may a student borrow an equipment kit? | seven business days | equipment.md p.1 | `a43c0aa549d44507a685e0620c4c5a0b` | ____ |

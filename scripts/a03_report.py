@@ -104,8 +104,9 @@ def main() -> int:
     p("Kubernetes verification draft" if args.cluster_evidence else
       "Windows verification report", "Heading1")
     if args.analysis_evidence:
-        p("Pages 2 through 6 preserve the historical local diagnostic. See pages 7 and 8 "
-          "for current model evidence, coverage analysis and remaining blockers.")
+        p("The early pages preserve the historical local diagnostic. Later pages "
+          "show model evidence, coverage analysis, the cluster rerun, screenshots "
+          "and remaining blockers.")
     if args.student_name and args.roll_number:
         p(f"Student: {args.student_name}  |  Roll number: {args.roll_number}")
     else:
@@ -160,11 +161,13 @@ def main() -> int:
              ("Kubernetes Jobs verified 12 initial chunks, zero on unchanged rerun, "
              "five quarantines and deletion. Archive restore passed locally.")],
             ["B  Offline evaluation", "PARTIAL",
-             ("Eight real-model cluster runs completed across both batches. "
-             "Student authorship and manual faithfulness remain pending.")],
+             ("Eight real-model runs across both batches and four corrected-set "
+              "runs completed. Eight student-supplied questions and an older "
+              "baseline review are recorded; fresh-run reviews remain pending.")],
             ["C  Candidate release", "PARTIAL",
              ("Top-k 6 qualified on measured metrics, but the release gate rejected "
-             "missing human evidence. Bad rollout and undo were exercised.")],
+              "missing faithfulness labels for the new runs. Bad rollout and undo "
+              "were exercised.")],
             ["D  Trace and guardrail", "PASS locally",
              ("Cluster trace, prompt reconstruction, injection exclusion and "
              "time-window summary captured.")],
@@ -175,8 +178,9 @@ def main() -> int:
              ("Deployments, StatefulSet, PVCs, Jobs, ConfigMap check, metrics "
              "and rollout undo verified. Passing release gate is pending.")],
             ["G  Submission", "PARTIAL",
-             ("Member details, contribution facts, human reviews and "
-             "terminal screenshot appendix pending.")],
+             ("Taha reports working solo with two GitHub accounts. Any pair "
+              "exception needs instructor confirmation. Fresh-run human reviews "
+              "and a passing gate remain pending; screenshots are attached.")],
         ]
     table(["Requirement", "Status", "Observed result or acceptance gap"], status_rows,
           [154, 92, 257])
@@ -370,9 +374,11 @@ def main() -> int:
           "PVC survival, gate ConfigMap A/B comparison, resource measurements and rollout/undo "
           "have no live evidence. Resource requests and limits are initial budgets.")
     p("Contribution record", "Heading2")
-    p("The approved two-account workflow is documented in the project history. "
-      "Individual contribution details for both students still require confirmation. "
-      "The human review records are attributed to Taha Urfan.")
+    p("Taha Urfan (24I-3083) reports working solo and using two GitHub accounts "
+      "to demonstrate the account workflow. This does not establish a two-person "
+      "team or a second student contribution. Any exception to a pair requirement "
+      "requires instructor confirmation. The recorded human reviews are attributed "
+      "to Taha Urfan.")
     p("AI use", "Heading2")
     if args.cluster_evidence:
         p("Codex assisted with implementation, synthetic fixtures, cluster test execution "

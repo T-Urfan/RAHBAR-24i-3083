@@ -1,11 +1,11 @@
 # AI usage
 
-This is a solo project. One AI tool was used throughout: **Claude Code** (Anthropic), running
+This is a solo project. The earlier implementation used **Claude Code** (Anthropic), running
 Claude Opus 5.5 and, briefly, Claude Haiku 4.5, as a coding agent in the terminal and VS Code. It
 read the handout and the starter kit, wrote code, ran commands and tests on the development
-machine, and drafted documents. Every commit that contains its work carries a
-`Co-Authored-By: Claude` trailer, so `git log` shows exactly which commits it shaped. The
-only commit without one is the unmodified starter kit.
+machine, and drafted documents. Earlier commits carrying its work used a
+`Co-Authored-By: Claude` trailer. Later Codex work is disclosed below; Git commit
+attribution alone does not identify all AI assistance.
 
 | Phase | What the AI wrote or shaped | What was changed afterwards, and why |
 | --- | --- | --- |
@@ -28,4 +28,4 @@ each part with the file to open.
 
 ## 28 November 2026 - Codex assistance
 
-Codex implemented and tested the A02 evaluator and corpus fixes in the fresh checkout, recorded the actual Windows and loopback evidence, and drafted the A02 local verification report. The report separates this work from the archived project results and the pending live deployment. The instructor-approved GitHub arrangement uses two accounts belonging to the same student. No new commit, review, or contribution is attributed to either account for this work.
+Codex implemented and tested A02 evaluator and corpus fixes in the fresh checkout, recorded Windows and loopback evidence, and drafted the A02 local verification report. It subsequently prepared A03 synthetic fixtures, code and evaluation changes, ran local and Kubernetes checks, recorded the student-supplied human review decisions, and generated the named A03 PDF with terminal screenshots. The two GitHub accounts belong to one student; they do not represent a second group member. The submitted A03 branch attributes the new commits to Taha Urfan, and the report discloses Codex assistance.
