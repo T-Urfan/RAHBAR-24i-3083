@@ -284,6 +284,7 @@ def main() -> int:
       "grounded answers and the sample is small. Labels are bound to the answer hash and citations. "
       "The synthetic golden questions still need group authorship and human review evidence.")
 
+    d_e_start = len(story)
     page("PARTS D AND E", "Tracing and coverage")
     p("The private JSONL trace stores the exact messages, input, selected context, model "
       "parameters, citations and guardrail actions. Kubernetes stdout projects structured "
@@ -318,6 +319,8 @@ def main() -> int:
           "question in each of six uncovered topics and removes the deleted poster question. "
           "Novel-topic coverage rose while in-domain coverage fell by one query. The separate "
           "model-backed Batch B drift and Part B root-cause demonstrations are pending.")
+    if final_review:
+        del story[d_e_start:]  # Current D/E evidence is summarized on the later audit page.
 
     page("RAGOPS FIGURE 3  /  TABLE 2", "Lifecycle and quality mapping")
     lifecycle_rows = [
@@ -590,6 +593,11 @@ def main() -> int:
           "and every cache outcome was a skip under the evaluation configuration.")
         if args.cluster_evidence:
             p("The later Kubernetes run completed four real-model evaluations on Batch A "
+              "and four on Batch B. The corrected-set runs above have 32 confirmed answer "
+              "reviews and two passing gates. The planted instruction was retrieved but "
+              "excluded from the prompt; the exact prompt and guardrail action are in the "
+              "saved JSONL trace." if final_review else
+              "The later Kubernetes run completed four real-model evaluations on Batch A "
               "and four on Batch B. Student-supplied questions and eight original baseline "
               "human answer reviews are now recorded. The corrected-set rerun above still "
               "requires its own manual faithfulness review.")
