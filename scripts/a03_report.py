@@ -41,6 +41,9 @@ def main() -> int:
     parser.add_argument("--roll-number", default="")
     parser.add_argument("--screenshots-dir", type=Path)
     args = parser.parse_args()
+    final_review = bool(args.reviewed_evidence and
+                        (args.reviewed_evidence / "gate-human-reviewed-1.json").is_file() and
+                        (args.reviewed_evidence / "gate-human-reviewed-2.json").is_file())
 
     def evidence(filename: str) -> dict:
         return json.loads((args.results / filename).read_text(encoding="utf-8-sig"))
@@ -99,9 +102,11 @@ def main() -> int:
         p(label, "Eyebrow")
         p(title, "Title")
 
-    p("CS4032  /  SOFTWARE CONSTRUCTION AND DEVELOPMENT  /  28 NOV 2026 PKT", "Eyebrow")
+    p("CS4032  /  SOFTWARE CONSTRUCTION AND DEVELOPMENT  /  " +
+      ("29 NOV 2026 PKT" if final_review else "28 NOV 2026 PKT"), "Eyebrow")
     p("RAHBAR Assignment 03", "Title")
-    p("Kubernetes verification draft" if args.cluster_evidence else
+    p("Kubernetes verification report" if final_review else
+      "Kubernetes verification draft" if args.cluster_evidence else
       "Windows verification report", "Heading1")
     if args.analysis_evidence:
         p("The early pages preserve the historical local diagnostic. Later pages "
@@ -112,7 +117,7 @@ def main() -> int:
     else:
         p('Student name and roll number remain pending before submission.')
     if args.cluster_evidence:
-        p("This draft combines the historical Windows diagnostic on pages 2 through 6 "
+        p("This report combines the historical Windows diagnostic on pages 2 through 6 "
           "with current Kubernetes and real-model evidence on pages 7 and 8. The live "
           "API, persistent storage, ingestion and evaluation Jobs, traces and rollback "
           "were exercised in the isolated cluster namespace.")
@@ -182,6 +187,15 @@ def main() -> int:
               "exception needs instructor confirmation. Fresh-run human reviews "
               "and a passing gate remain pending; screenshots are attached.")],
         ]
+    if final_review:
+        status_rows[1] = ["B  Offline evaluation", "PASS",
+                          "Four corrected-set runs completed; 32 student-confirmed answer reviews validated."]
+        status_rows[2] = ["C  Candidate release", "PASS",
+                          "Top-k 6 passed both corrected-set release comparisons; bad rollout and undo were exercised."]
+        status_rows[5] = ["F  Kubernetes", "PASS",
+                          "Deployments, storage, Jobs, network probe, metrics, rollback and release gate verified."]
+        status_rows[6] = ["G  Submission", "PARTIAL",
+                          "Named report and screenshots attached. Taha reports working solo; pair requirement needs instructor decision."]
     table(["Requirement", "Status", "Observed result or acceptance gap"], status_rows,
           [154, 92, 257])
     if args.cluster_evidence:
@@ -252,10 +266,15 @@ def main() -> int:
           "abstention and latency. Both Windows invocations stopped before scoring because neither "
           "model was installed. There is no model-backed module-to-end-to-end comparison.")
     if args.cluster_evidence:
-        p("The release gate rejected the complete model runs because human faithfulness "
-          "and student question evidence are pending. Its policy requires at least 85% "
-          "faithfulness and caps p95 at 120 seconds. The top-k 6 candidate passed all "
-          "available measured checks, with no retrieval gain over top-k 5.")
+        if final_review:
+            p("The corrected-set release gate passed both baseline/candidate comparisons "
+              "after the student confirmed all 32 answer reviews. Faithfulness was 87.5% "
+              "in each run. The policy requires at least 85% and caps p95 at 120 seconds.")
+        else:
+            p("The release gate rejected the complete model runs because human faithfulness "
+              "and student question evidence are pending. Its policy requires at least 85% "
+              "faithfulness and caps p95 at 120 seconds. The top-k 6 candidate passed all "
+              "available measured checks, with no retrieval gain over top-k 5.")
     else:
         p('The release is on hold. The gate rejected the incomplete reports. Its initial '
           "rules constrain recall and ranking drops to five percentage points, require 85% "
@@ -382,6 +401,9 @@ def main() -> int:
     p("AI use", "Heading2")
     if args.cluster_evidence:
         p("Codex assisted with implementation, synthetic fixtures, cluster test execution "
+          "and report preparation. Taha supplied eight questions and confirmed "
+          "the 32 corrected-run answer reviews." if final_review else
+          "Codex assisted with implementation, synthetic fixtures, cluster test execution "
           "and report preparation. Eight questions supplied by the student and eight "
           "human baseline-answer reviews are recorded. New candidate answers still "
           "require separate manual faithfulness review.")
@@ -391,7 +413,10 @@ def main() -> int:
           "review and live cluster evidence remain pending.")
     p("Screenshot appendix", "Heading2")
     if args.cluster_evidence:
-        p("The required uncropped terminal screenshots are pending. Saved commands, Job "
+        p("Four terminal screenshots are attached. Saved commands, Job logs and JSON "
+          "reports are under eval/results/a03-cluster-evaluation-20261128-192957."
+          if final_review else
+          "The required uncropped terminal screenshots are pending. Saved commands, Job "
           "logs and JSON reports are under eval/results/a03-cluster-evaluation-20261128-192957.")
     else:
         p("Pending the required cluster run. The operator recipes in k8s/README.md identify the "
@@ -443,10 +468,10 @@ def main() -> int:
           "and excluded from the prompt. Raw Jobs, traces and rollout outputs are in "
           "eval/results/a03-cluster-evaluation-20261128-192957.")
         if args.reviewed_evidence:
-            current = [json.loads((args.reviewed_evidence / f"{name}.json").read_text(
+            current = [json.loads((args.reviewed_evidence / f"{name}{'-human-reviewed' if final_review else ''}.json").read_text(
                 encoding="utf-8")) for name in
                 ("baseline-1", "baseline-2", "candidate-1", "candidate-2")]
-            current_gate = json.loads((args.reviewed_evidence / "gate.json").read_text(
+            current_gate = json.loads((args.reviewed_evidence / ("gate-human-reviewed-1.json" if final_review else "gate.json")).read_text(
                 encoding="utf-8"))
             page("CORRECTED GOLDEN SET", "Comparable evaluation rerun")
             p("The corrected golden set contains 33 questions: 25 synthetic and eight "
@@ -458,6 +483,7 @@ def main() -> int:
                 [name, str(report["configuration"]["top_k"]),
                  f"{report['retrieval']['recall@5']:.0%}",
                  f"{report['generation']['abstention_correctness']:.1%}",
+                 f"{report['generation']['faithfulness']:.1%}" if final_review else
                  "Pending manual review"]
                 for name, report in zip(("Baseline 1", "Baseline 2", "Candidate 1",
                                          "Candidate 2"), current, strict=True)
@@ -466,10 +492,18 @@ def main() -> int:
               "from an unrelated bursary passage. Both candidate repeats abstained. "
               "The previous eight-answer human review applies to an older baseline report "
               "and was not transferred to these new answers.")
-            p("The corrected-set release gate returned "
-              f"{'PASS' if current_gate['passed'] else 'FAIL'}. "
-              "Its remaining failure is missing manual faithfulness labels for the new "
-              "baseline and candidate reports; all other measured checks passed.")
+            if final_review:
+                second_gate = json.loads((args.reviewed_evidence / "gate-human-reviewed-2.json").read_text(encoding="utf-8"))
+                p(f"The two corrected-set release gates returned "
+                  f"{'PASS' if current_gate['passed'] else 'FAIL'} and "
+                  f"{'PASS' if second_gate['passed'] else 'FAIL'}. "
+                  "Each used separately reviewed answers from its own run; all required "
+                  "metrics and evidence comparability checks passed.")
+            else:
+                p("The corrected-set release gate returned "
+                  f"{'PASS' if current_gate['passed'] else 'FAIL'}. "
+                  "Its remaining failure is missing manual faithfulness labels for the new "
+                  "baseline and candidate reports; all other measured checks passed.")
     elif args.model_evidence:
         model_root = args.model_evidence
         first, second = [

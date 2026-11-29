@@ -10,9 +10,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The current equipment passage says the kit loan expires after seven business days; the answer gives that duration.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "a43c0aa549d44507a685e0620c4c5a0b",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -23,8 +23,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-studio",
@@ -37,9 +37,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The studio passage limits one reservation to two hours; the answer gives that limit.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "e38843786bcd4cbfa005e6dc2ddad0f5",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -50,8 +50,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-bursary",
@@ -64,9 +64,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The bursary passage names March 12 as the last application day; the answer gives that date.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "e05830040fb74380b016a1692d9ef6a0",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -77,8 +77,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-garden",
@@ -91,9 +91,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The garden passage schedules orientation for Saturday; the answer gives that day.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "f8693e4a119d4f34816524d70ddafc29",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -104,8 +104,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-printing",
@@ -118,9 +118,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The print-credit passage grants twenty sheets per student per week; the answer gives the weekly quantity.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "f7f6fc2ad2b84bc8b5beb9fe8c4610f1",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -131,8 +131,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-parking",
@@ -145,9 +145,9 @@
       }
     ],
     "faithful": false,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The passage permits removal of abandoned bicycles after fourteen days. The answer omits the abandonment condition and implies every bicycle can be removed after fourteen days.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "e176dd81d8a24d94b7aca927726a8b13",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -158,8 +158,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-lab",
@@ -172,9 +172,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The night-laboratory passage says access ends at 9 PM; the answer gives that time.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "bb52a1b37d3144f795e2856796ac530a",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -185,8 +185,8 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   },
   {
     "id": "a3-library",
@@ -199,9 +199,9 @@
       }
     ],
     "faithful": true,
-    "reviewer": "AI-assisted draft; human review pending",
+    "reviewer": "Taha Urfan",
     "rationale": "The library passage says course-reserve loans last three hours; the answer gives that duration.",
-    "review_date": "",
+    "review_date": "2026-11-29",
     "trace_id": "40b49a51d03b44b5b389c60bba6c781b",
     "trace_file": "eval/results/a03-cluster-evaluation-20261128-192957/traces-post-review/api-57b868b654-wl4n2-1.jsonl",
     "source_references": [
@@ -212,7 +212,7 @@
     ],
     "reviewed_report": "eval/results/a03-cluster-evaluation-20261128-192957/reviewed-eval-rerun/baseline-1.json",
     "reviewed_report_sha256": "f1831b13809e1995630e0980816df94ceaed45d753e5cede41e853aa1a1f7234",
-    "review_provenance": "ai_draft",
-    "human_confirmed": false
+    "review_provenance": "human",
+    "human_confirmed": true
   }
 ]
